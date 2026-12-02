@@ -62,7 +62,7 @@
     </header>
 
     <h1>Datenschutzerklärung</h1>
-    <p class="stand">Stand: 28.11.2026 · Gilt für die mobile App „ObjektDex“, die Auftraggeber-Ansicht (Lese-Link) und diese Website.</p>
+    <p class="stand">Stand: 02.12.2026 · Gilt für die mobile App „ObjektDex“, die Auftraggeber-Ansicht (Lese-Link) und diese Website.</p>
 
     <h2>1. Verantwortlicher</h2>
     <p>
@@ -153,9 +153,27 @@
       der App). Rückmeldungen bewahren wir auf, solange wir sie für Bearbeitung und Weiterentwicklung brauchen; auf Wunsch
       löschen wir sie jederzeit (E-Mail an datenschutz@dexware.app).</p>
 
+    <h3>i) Rechnungen aus dem Leistungsnachweis (Pro)</h3>
+    <p>Inhaber und Verwalter eines Betriebs können aus dem Leistungsnachweis eine Rechnung erstellen (in der App oder im
+      Dashboard). Dafür speichern wir in Ihrem Konto: die <strong>Firmendaten für Rechnungen</strong> (Name und Anschrift
+      des Betriebs, optional Telefon und E-Mail, Steuernummer bzw. UID-Nummer/USt-IdNr./MWST-Nummer, Kleinunternehmer ja/nein,
+      Bankverbindung mit IBAN, BIC, Bank und Kontoinhaber, Zahlungsziel, Fußzeile, nächste Rechnungsnummer), je Objekt den
+      <strong>Rechnungsempfänger</strong> (Name, Anschrift, optional UID-Nummer) und die Preise sowie jede
+      <strong>erstellte Rechnung und Stornorechnung</strong> mit Nummer, Datum, Leistungszeitraum, Positionen, Beträgen,
+      Empfänger, Storno-Grund und der Anlage „Leistungsnachweis“ (Datum, Uhrzeit und Dauer der abgerechneten Einsätze, die
+      Leistungen, der Name unter „Dokumentiert von“ und der Prüfcode). Gespeichert wird außerdem, wer die Rechnung erstellt
+      hat und wann. Erstellte Rechnungen werden unveränderlich gespeichert und mit einem Prüfcode (SHA-256) versehen;
+      korrigieren lässt sich eine Rechnung nur durch eine Stornorechnung.</p>
+    <p>Das PDF entsteht auf Ihrem Gerät bzw. in Ihrem Browser. Den Versand übernehmen Sie selbst (z. B. per E-Mail) — wir
+      übermitteln keine Rechnungen an Dritte. Mit Bankverbindung (Deutschland, Österreich) enthält die Rechnung einen
+      Zahlungs-QR-Code (EPC/GiroCode) mit Empfängername, IBAN, BIC, Betrag und Rechnungsnummer; er wird beim Erstellen
+      des PDF berechnet und an keinen Dienst gesendet. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO. Für die Daten Ihrer
+      Auftraggeber und Beschäftigten auf der Rechnung ist Ihr Betrieb Verantwortlicher; wir verarbeiten sie als
+      Auftragsverarbeiter (<a href="avv.html">AVV</a>).</p>
+
     <h2>4. Auftragsverarbeiter &amp; Empfänger</h2>
     <ul>
-      <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Anmeldung, Dateispeicher; Datenregion EU/Frankfurt; EU-Standardvertragsklauseln) — speichert Konto-, Objekt-, Einsatz- und Mängeldaten sowie Fotos.</li>
+      <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Anmeldung, Dateispeicher; Datenregion EU/Frankfurt; EU-Standardvertragsklauseln) — speichert Konto-, Objekt-, Einsatz- und Mängeldaten, Rechnungen sowie Fotos.</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) — Versand der Anmelde-, Bestätigungs- und Passwort-Mails; erhält E-Mail-Adresse und Mailinhalt. Verarbeitung in der EU.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA) — Verwaltung des Kaufstatus; erhält die Kauf-Kennung (SHA-256 der E-Mail) und die Kaufbelege der Stores. Übermittlung in die USA auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.</li>
       <li><strong>Google</strong> (nur bei Nutzung der Google-Anmeldung) — Authentifizierung; wir erhalten E-Mail-Adresse und Namen.</li>
@@ -174,6 +192,12 @@
       als SHA-256-Prüfwert, ohne Namen oder E-Mail-Adressen) bleibt bis zu zwei Jahre erhalten, damit ein Code nicht durch
       Löschen und Neuanlegen mehrfach eingelöst werden kann (Art. 6 Abs. 1 lit. f DSGVO). Gesetzliche Aufbewahrungspflichten
       bleiben unberührt.</p>
+    <p><strong>Rechnungen:</strong> Erstellte Rechnungen, Stornorechnungen und die Firmendaten für Rechnungen bleiben
+      gespeichert, solange der Betrieb in ObjektDex besteht, und werden mit der Löschung des Betriebs (Konto-Löschung des
+      letzten Mitglieds) vollständig entfernt. Löscht ein Verwalter sein Konto, bleiben die Rechnungen beim Betrieb; nur der
+      Verweis auf sein Konto wird entfernt. Für Rechnungen gelten für Ihren Betrieb gesetzliche Aufbewahrungsfristen (je
+      nach Land in der Regel 7 bis 10 Jahre). Diese Aufbewahrung liegt bei Ihnen: Laden Sie Ihre Rechnungen vor der
+      Konto-Löschung als PDF herunter — die App weist beim Löschen darauf hin.</p>
 
     <h2>6. Ihre Rechte</h2>
     <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und

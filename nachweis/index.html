@@ -132,6 +132,10 @@
       const v = await res.json();
       if (!v || v.ok !== true) {
         if (v && v.reason === 'revoked') return state('Link nicht mehr gültig', 'Dieser Link wurde vom Dienstleister widerrufen. Bitte frag dort nach einem neuen Link.');
+        if (v && v.reason === 'paused') {
+          const wer = v.org && typeof v.org.name === 'string' && v.org.name.trim() ? v.org.name.trim() : 'dem Dienstleister';
+          return state('Nachweis gerade pausiert', `Dieser Link ist derzeit pausiert. Die Einsätze sind gespeichert, nichts wurde gelöscht. Bitte wende dich an ${wer}.`);
+        }
         return state('Link unbekannt', 'Diesen Link gibt es nicht. Bitte prüfe, ob er vollständig kopiert wurde.');
       }
       render(v, false);

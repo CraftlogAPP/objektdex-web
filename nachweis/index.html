@@ -53,6 +53,13 @@
     .op .s { font-weight: 700; }
     .op .m { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 2px; }
     .op .note { font-size: 14px; margin-top: 4px; }
+    .chk { font-size: 14px; margin-top: 6px; background: var(--soft); border: 1px solid var(--border); border-radius: 10px; padding: 6px 10px; }
+    .chk summary { cursor: pointer; }
+    .chk ul { list-style: none; margin: 6px 0 2px; padding: 0; }
+    .chk li { padding: 3px 0 3px 22px; text-indent: -22px; }
+    .chk li .z { display: inline-block; text-indent: 0; font-weight: 800; width: 22px; color: var(--muted); }
+    .chk li.good .z { color: var(--green); } .chk li.bad .z, .chk li.bad { color: var(--amber); }
+    .chk .cm { color: var(--muted); }
     .op.canceled .s, .op.canceled .t { text-decoration: line-through; color: var(--muted); }
     .tag { display: inline-block; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
     .tag.red { background: var(--red-soft); color: var(--red); }
@@ -103,6 +110,26 @@
   const dayKey = (iso) => new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso));
   const monthName = (d) => new Intl.DateTimeFormat('de-DE', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(String(d).slice(0, 10) + 'T12:00:00Z'));
   const CAD = { daily: 'Täglich', weekly: 'Wöchentlich', biweekly: 'Alle 14 Tage', monthly: 'Monatlich', on_demand: 'Nach Bedarf' };
+  // „monatlich“ alle n Monate (Checklisten-Runde 06.12.2026): month_interval kommt nur, wenn > 1
+  const INTERVALL = { 2: 'Alle 2 Monate', 3: 'Vierteljährlich', 6: 'Halbjährlich', 12: 'Jährlich' };
+  const turnus = (r) => (r.cadence === 'monthly' && INTERVALL[r.month_interval]) || CAD[r.cadence] || '';
+  // Abgehakte Checkliste eines Einsatzes: Zusammenfassung, aufklappbar jeder Punkt mit ✓ / ✗ / –
+  const checkHtml = (c) => {
+    const items = Array.isArray(c.items) ? c.items.filter((i) => i && typeof i.text === 'string') : [];
+    if (!items.length) return '';
+    const m = items.filter((i) => i.ok === false).length;
+    const offen = items.filter((i) => i.ok !== true && i.ok !== false).length;
+    const sum = [`${items.length} ${items.length === 1 ? 'Prüfpunkt' : 'Prüfpunkte'}`];
+    if (!m && !offen) sum.push('alle in Ordnung');
+    if (m) sum.push(`${m} ${m === 1 ? 'Mangel' : 'Mängel'}`);
+    if (offen) sum.push(`${offen} nicht geprüft`);
+    const zeile = (i) => {
+      const z = i.ok === true ? '✓' : i.ok === false ? '✗' : '–';
+      const was = i.ok === true ? '' : ` <span class="cm">– ${i.ok === false ? 'Mangel' : 'nicht geprüft'}${i.note ? ': ' + esc(i.note) : ''}</span>`;
+      return `<li class="${i.ok === false ? 'bad' : i.ok === true ? 'good' : ''}"><span class="z">${z}</span>${esc(i.text)}${was}</li>`;
+    };
+    return `<details class="chk"${m ? ' open' : ''}><summary><b>${esc(c.name || 'Checkliste')}</b> · ${esc(sum.join(' · '))}</summary><ul>${items.map(zeile).join('')}</ul></details>`;
+  };
 
   function sollIst(r) {
     if (r.soll == null) return { text: `${r.ist}× nach Bedarf`, cls: 'neutral' };
@@ -174,7 +201,7 @@
     const rows = (siTab === 'month' ? si.month : si.prev) || [];
     const siLabel = (from) => from ? monthName(from) : '';
     const siHtml = rows.length
-      ? rows.map((r) => { const x = sollIst(r); return `<div class="si"><span class="n">${esc(r.name)}</span><span class="pill ${x.cls}">${esc(x.text)}</span><span class="c">${esc(CAD[r.cadence] || '')}</span></div>`; }).join('')
+      ? rows.map((r) => { const x = sollIst(r); return `<div class="si"><span class="n">${esc(r.name)}</span><span class="pill ${x.cls}">${esc(x.text)}</span><span class="c">${esc(turnus(r))}</span></div>`; }).join('')
       : '<p class="empty">Keine Leistungen in diesem Zeitraum.</p>';
 
     // Einsätze nach Berliner Tag
@@ -197,6 +224,7 @@
             ${photos(o.photos)}
             ${o.canceled ? `<span class="tag red">storniert${o.cancel_reason ? ': ' + esc(o.cancel_reason) : ''}</span>` : ''}
           </div>
+          ${(Array.isArray(o.checks) ? o.checks : []).map(checkHtml).join('')}
           ${o.notes ? `<div class="note">${esc(o.notes)}</div>` : ''}
         </div>
       </div>`).join('')}</div>`).join('') : '<div class="card"><p class="empty">Im Zeitraum noch keine Einsätze.</p></div>';
@@ -255,6 +283,7 @@
         { name: 'Mülltonnen raus/rein', cadence: 'weekly', soll: 2, ist: 2 },
         { name: 'Kontrollgang', cadence: 'weekly', soll: 2, ist: 1 },
         { name: 'Zählerstände', cadence: 'monthly', soll: 0, ist: 0 },
+        { name: 'Objektbegehung mit Checkliste', cadence: 'monthly', month_interval: 3, soll: 0, ist: 0 },
       ],
       prev: [
         { name: 'Treppenhausreinigung', cadence: 'weekly', soll: 9, ist: 9 },
@@ -266,7 +295,8 @@
     operations: [
       { started_at: iso(1, 7, 10), ended_at: iso(1, 7, 35), services: ['Mülltonnen raus/rein'], by: 'Tom B.', gps: true, distance_m: 11, photos: ['storage:x/1.jpg'], notes: 'Tonnen wieder reingestellt, Deckel geschlossen.', canceled: false },
       { started_at: iso(2, 7, 10), ended_at: iso(2, 7, 42), services: ['Treppenhausreinigung'], by: 'Lena K.', gps: true, distance_m: 9, photos: [], notes: 'Treppenhaus nass gewischt, Fenster Podest 2. OG gereinigt.', canceled: false },
-      { started_at: iso(5, 7, 12), ended_at: iso(5, 7, 30), services: ['Kontrollgang'], by: 'Tom B.', gps: true, distance_m: 14, photos: ['storage:x/2.jpg', 'storage:x/3.jpg'], notes: '', canceled: false },
+      { started_at: iso(5, 7, 12), ended_at: iso(5, 7, 30), services: ['Kontrollgang'], by: 'Tom B.', gps: true, distance_m: 14, photos: ['storage:x/2.jpg', 'storage:x/3.jpg'], notes: '', canceled: false,
+        checks: [{ name: 'Objektbegehung', items: [{ text: 'Fluchtwege und Notausgänge frei', ok: true }, { text: 'Beleuchtung innen funktioniert', ok: true }, { text: 'Türen schließen selbstständig', ok: false, note: 'Haustür schließt nicht richtig' }, { text: 'Müllplatz ordentlich', ok: true }] }] },
       { started_at: iso(6, 7, 10), ended_at: iso(6, 7, 40), services: ['Treppenhausreinigung'], by: 'Lena K.', gps: true, distance_m: 8, photos: [], notes: '', canceled: false },
       { started_at: iso(8, 7, 15), ended_at: iso(8, 7, 25), services: ['Mülltonnen raus/rein'], by: 'Tom B.', gps: false, distance_m: null, photos: [], notes: '', canceled: true, cancel_reason: 'Falsches Objekt gewählt' },
     ],

@@ -1,6 +1,6 @@
 # ObjektDex
 
-> ObjektDex ist eine App von Dexware. Hausbetreuung und Reinigung belegen: Einsatz mit Zeit, Ort und Fotos, Leistungen mit Turnus, PDF mit Soll/Ist für die Hausverwaltung. Gratis für 2 Objekte. ObjektDex kommt bald zu Google Play.
+> ObjektDex ist eine App von Dexware. Hausbetreuung und Reinigung belegen: Einsatz mit Zeit, Ort und Fotos, Leistungen mit Turnus, PDF mit Soll/Ist für die Hausverwaltung. Gratis für 2 Objekte. Android-App bei Google Play. Pro 14,99 € im Monat oder 79,99 € im Jahr.
 
 Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Angaben auf https://objektdex.dexware.app/. Anbieter: Dexware (https://dexware.app/), Kontakt: support@dexware.app.
 
@@ -10,6 +10,15 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 - Einsatz mit einem Tipp: Fällige Leistungen sind vorgewählt, Fotos und Notiz dazu. Beginn, Ende und Standort hält die App fest, den Standort nur in diesem Moment. Mängel mit Foto melden, sie bleiben sichtbar, bis jemand sie erledigt.
 - PDF-Nachweis, auch im Funkloch: Je Objekt und Zeitraum: alle Einsätze mit Datum, Uhrzeit und Person, Soll/Ist je Leistung, Fotos, Mängel und Prüfcode. Ohne Netz wartet alles am Handy und geht mit der echten Uhrzeit raus.
 
+## Am PC im Dexware-Dashboard
+
+Was dein Team in der App erfasst, siehst du im Dexware-Dashboard am Computer — mit demselben Konto, ohne Installation.
+
+- Soll/Ist für alle Objekte: Je Monat und Leistung: wie oft sie laut Turnus fällig war und wie oft sie erledigt wurde, dazu der Anteil in Prozent.
+- Heute: Erledigt, überfällig, Einsätze der letzten 24 Stunden und offene Mängel auf einen Blick.
+- Nachweis-PDF: Je Objekt und Zeitraum: Soll/Ist, alle Einsätze mit Person und Prüfcode, Fotos und Mängel.
+- Excel rein und raus: Objekte aus einer Excel- oder CSV-Liste übernehmen, Einsätze als Excel-Liste mit Summen je Objekt und Leistung zum Abrechnen.
+
 ## Für wen
 
 Für Hausbetreuung, Reinigung & Grünpflege.
@@ -17,7 +26,11 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 ## Preise
 
 - Gratis (für immer): 2 Objekte mit allen Grundfunktionen; Heute, Einsätze, Mängel; PDF-Nachweis mit Hinweis „Gratis-Version“
-- Pro (monatlich oder jährlich — Preis im Store). Enthält: Unbegrenzt Objekte; Team bis 20 Mitarbeiter (größere Teams als Team-Stufe); Link für die Hausverwaltung; Runden: Kehr-, Mäh- und Kontrollrunden; Eigenes Logo im PDF
+- Pro: 14,99 € im Monat oder 79,99 € im Jahr, umgerechnet 6,67 € im Monat. Enthält: Unbegrenzt Objekte; Team bis 20 Mitarbeiter (größere Teams als Team-Stufe); Link für die Hausverwaltung; Runden: Kehr-, Mäh- und Kontrollrunden; Eigenes Logo im PDF
+- Stufen nach Teamgröße (ein Abo pro Betrieb, Mitarbeiter treten per Team-Code bei und brauchen kein eigenes Abo):
+  - Pro (bis 20 Mitarbeiter): 14,99 € im Monat · 79,99 € im Jahr
+  - Team (bis 50 Mitarbeiter): 24,99 € im Monat · 119,99 € im Jahr
+  - Team XL (bis 100 Mitarbeiter): 34,99 € im Monat · 159,99 € im Jahr
 - Preise inkl. MwSt., Abo jederzeit kündbar.
 
 ## Kurz beantwortet
@@ -25,14 +38,17 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 - Wird mein Team geortet? Nein, es gibt keine Dauer-Ortung. Der Standort wird nur in dem Moment erfasst, in dem jemand einen Einsatz dokumentiert — und nur, wenn er das erlaubt.
 - Was sieht die Hausverwaltung über den Link? Die Einsätze der letzten 90 Tage mit Leistungen, Uhrzeit, Notiz und Fotos, das Soll/Ist für diesen Monat und den Vormonat und die Mängel. Personen nur mit Vornamen und Anfangsbuchstaben des Nachnamens, keine Koordinaten.
 - Und im Winter? Für Räumen und Streuen gibt es WinterDex mit derselben Bedienung: Objekte, Strecken, Einsatz mit Uhrzeit, Standort und Foto, PDF-Nachweis.
-- Ist das eine Zeiterfassung? Nein. ObjektDex belegt Leistungen am Objekt. Für Lohnabrechnung, Angebote oder Rechnungen ist es nicht gedacht.
+- Ich nutze schon WinterDex. Muss ich alles neu anlegen? Nein. Im Dexware-Dashboard holt „Aus WinterDex übernehmen“ deine Objekte und Strecken nach ObjektDex: mit dem WinterDex-Konto anmelden, anhaken, anlegen.
+- Ist das eine Zeiterfassung? Nein. ObjektDex belegt Leistungen am Objekt. Für die Lohnabrechnung ist es nicht gedacht. Mit Pro kannst du aus dem Leistungsnachweis eine Rechnung erstellen.
 - Alle Antworten: https://objektdex.dexware.app/#faq
 
 ## Seiten
 
 - [Startseite](https://objektdex.dexware.app/): Funktionen, Preise, häufige Fragen
-- [Preise](https://objektdex.dexware.app/#preise): Gratis und Pro
+- [Preise](https://objektdex.dexware.app/#preise): Gratis, Pro und Stufen nach Teamgröße
 - [Häufige Fragen](https://objektdex.dexware.app/#faq)
+- [Dexware-Dashboard](https://dashboard.dexware.app/app/objektdex): am PC im Browser, mit demselben Konto
+- [Google Play](https://play.google.com/store/apps/details?id=com.objektdex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
 ## Ratgeber

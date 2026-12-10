@@ -77,7 +77,9 @@
     <ul>
       <li>Keine Werbung, kein Werbe-Tracking, kein Verkauf von Daten.</li>
       <li>Standort wird <strong>nur im Moment des Dokumentierens</strong> eines Einsatzes erfasst und <strong>während
-        einer selbst gestarteten Runde</strong> — sonst nie, und nie im Hintergrund ohne gestartete Runde.</li>
+        einer selbst gestarteten Runde</strong> — sonst nie, und nie im Hintergrund ohne gestartete Runde. Damit die App
+        ein Objekt in der Nähe anbieten kann, prüft sie beim Öffnen außerdem einmal <strong>nur auf dem Gerät</strong>, ob
+        Sie bei einem Ihrer Objekte sind (ohne Speichern, ohne Senden).</li>
       <li>Ihre Daten liegen in Ihrem Konto (EU-Rechenzentrum) und gehören Ihnen.</li>
       <li>Konto-Löschung jederzeit direkt in der App (Mehr → Einstellungen → Konto löschen).</li>
     </ul>
@@ -99,8 +101,12 @@
       Text, Fotos, Name und Zeitpunkt, ebenso wer sie wann als erledigt markiert hat. Zweck: Nachweis der erbrachten
       Leistungen gegenüber Auftraggebern. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO (berechtigtes Interesse an
       nachvollziehbarer Dokumentation).</p>
+    <p>Ein angefangener, noch nicht gespeicherter Einsatz (Fotos, Notiz, Mängel, abgehakte Leistungen, GPS-Stempel) wird
+      nur auf Ihrem Gerät zwischengespeichert, damit er nicht verloren geht, wenn das Handy die App beendet (z. B. bei
+      offener Kamera). Er wird beim Speichern, beim Verwerfen oder spätestens nach 6 Stunden auf dem Gerät gelöscht und
+      erst mit dem Speichern an uns übertragen.</p>
     <h3>d) Standort</h3>
-    <p>Der Standort wird in zwei Fällen verwendet:</p>
+    <p>Der Standort wird in drei Fällen verwendet:</p>
     <ul>
       <li><strong>Einsatz dokumentieren:</strong> Vor der ersten Abfrage erklärt die App, wofür. Danach wird beim Öffnen
         des Einsatzes einmalig die Position bestimmt (höchstens rund 20 Sekunden lang, bis sie genau genug ist) und
@@ -109,8 +115,14 @@
         (Positionen mit Uhrzeit und Genauigkeit), bis Sie die Runde beenden oder verwerfen — auch bei gesperrtem
         Bildschirm. Während der Aufzeichnung zeigt Android eine dauerhafte Benachrichtigung (Vordergrund-Dienst), iOS die
         blaue Standortanzeige.</li>
+      <li><strong>„Du bist bei …“ (Objekt in der Nähe):</strong> Haben Sie der App den genauen Standort bereits erlaubt,
+        liest sie beim Öffnen der Reiter „Heute“ und „Objekte“ sowie bei der Rückkehr in die App einmal die Position des
+        Geräts (zuerst die zuletzt bekannte Position, sonst eine neue Bestimmung von höchstens rund 8 Sekunden; höchstens
+        alle 20 Sekunden). Liegt ein heute noch offenes Objekt Ihres Betriebs in der Nähe (bis rund 150 m), zeigt die App
+        es oben zum Dokumentieren an. Die Position wird nur auf dem Gerät mit den Objekt-Adressen verglichen und weder
+        gespeichert noch an uns oder Dritte übermittelt. Ohne Standort-Erlaubnis fragt die App dafür nicht nach.</li>
     </ul>
-    <p>Außerhalb dieser beiden Fälle findet <strong>keine Ortung</strong> statt; die Erlaubnis „Standort immer“ wird nicht
+    <p>Außerhalb dieser drei Fälle findet <strong>keine Ortung</strong> statt; die Erlaubnis „Standort immer“ wird nicht
       verwendet. Ohne Standort-Erlaubnis bleibt die App nutzbar (Einsätze dann ohne GPS-Stempel). Nutzen Mitarbeiter eines
       Betriebs die App, informiert der Betrieb sie über den GPS-Stempel; aufgezeichnet wird nur, solange die Person
       selbst einen Einsatz dokumentiert bzw. eine Runde gestartet hat. Rechtsgrundlage: Art. 6 Abs. 1 lit. b und f DSGVO.</p>

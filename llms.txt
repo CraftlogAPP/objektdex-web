@@ -36,7 +36,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 ## Kurz beantwortet
 
 - Wird mein Team geortet? Nein, es gibt keine Dauer-Ortung. Der Standort wird nur in dem Moment erfasst, in dem jemand einen Einsatz dokumentiert — und nur, wenn er das erlaubt.
-- Was sieht die Hausverwaltung über den Link? Die Einsätze der letzten 90 Tage mit Leistungen, Uhrzeit, Notiz und Fotos, das Soll/Ist für diesen Monat und den Vormonat und die Mängel. Personen nur mit Vornamen und Anfangsbuchstaben des Nachnamens, keine Koordinaten.
+- Was sieht die Hausverwaltung über den Link? Die Einsätze der letzten 90 Tage mit Leistungen, Uhrzeit, Notiz, Fotos und abgehakten Checklisten, das Soll/Ist für diesen Monat und den Vormonat und die Mängel.
 - Und im Winter? Für Räumen und Streuen gibt es WinterDex mit derselben Bedienung: Objekte, Strecken, Einsatz mit Uhrzeit, Standort und Foto, PDF-Nachweis.
 - Ich nutze schon WinterDex. Muss ich alles neu anlegen? Nein. Im Dexware-Dashboard holt „Aus WinterDex übernehmen“ deine Objekte und Strecken nach ObjektDex: mit dem WinterDex-Konto anmelden, anhaken, anlegen.
 - Ist das eine Zeiterfassung? Nein. ObjektDex belegt Leistungen am Objekt. Für die Lohnabrechnung ist es nicht gedacht. Mit Pro kannst du aus dem Leistungsnachweis eine Rechnung erstellen.

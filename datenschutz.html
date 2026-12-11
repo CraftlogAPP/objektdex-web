@@ -212,9 +212,61 @@
       Auftraggeber und Beschäftigten auf der Rechnung ist Ihr Betrieb Verantwortlicher; wir verarbeiten sie als
       Auftragsverarbeiter (<a href="avv.html">AVV</a>).</p>
 
+    <h3>j) Wetter-Guide</h3>
+    <p>Im Winter zeigt die App oben im Reiter „Objekte“ den Wetter-Guide: ob an den Objekten Ihres Betriebs Glätte oder
+      Schneefall zu erwarten ist, mit Uhrzeiten und amtlichen Wetterwarnungen. Er ist von November bis März automatisch an,
+      im Oktober und April nur bei erwarteter Glätte bzw. amtlicher Warnung; unter „Mehr“ → „Einstellungen“ →
+      „Wetter-Guide“ lässt er sich auf dem Gerät auch auf „Immer an“ oder „Aus“ stellen (bei „Aus“ fragt die App keine
+      Wetterdaten ab). Der Wetter-Guide sendet keine Mitteilungen und nutzt nicht den Standort Ihres Geräts.</p>
+    <p>Für den Abruf sendet die App nur die Kennung Ihres Betriebs an unseren Server (Supabase, EU/Frankfurt). Dieser liest
+      die Kartenpunkte der aktiven Objekte (siehe Buchstabe b) und übermittelt an den Dexware-Wetterserver (Cloudflare
+      Workers; Datenbank bei Supabase, EU/Frankfurt; derselbe Wetterserver wie für WinterDex) nicht die genaue Lage, sondern
+      je Objekt nur die Mitte eines Teilfelds von etwa 110 × 110 m, in dem es liegt – mit einer laufenden Nummer und einem
+      nicht umkehrbaren Prüfwert (SHA-256) Ihres Betriebs, ohne Namen, Adressen oder Kennungen Ihrer Objekte oder Ihres
+      Betriebs; höchstens 200 Objekte je Betrieb und nur in Deutschland, Österreich und der Schweiz. Unser Server hält die
+      Antwort höchstens 60 Sekunden im Arbeitsspeicher und speichert davon nichts. Der Wetterserver ordnet jedes Teilfeld
+      einem Feld des Wetter-Rasters von etwa 1,1 × 1,1 km zu und speichert in eigenen Tabellen – getrennt von den Daten der
+      WinterDex-Betriebe – je Objekt nur das Rasterfeld (etwa 1,1 km), das Teilfeld (etwa 110 m), die laufende Nummer, den
+      Prüfwert Ihres Betriebs und den Zeitpunkt der letzten Abfrage, damit er für diese Rasterfelder laufend Wetterdaten
+      abruft; keine Koordinaten, keine Namen, keine Adressen und keine Kennungen Ihrer Objekte. Bei jeder Abfrage ersetzt er
+      die Liste Ihres Betriebs: Objekte, die Sie löschen oder pausieren oder deren Standort Sie entfernen, fallen beim
+      nächsten Abruf sofort weg. Fragt Ihr Betrieb 30 Tage lang nicht mehr ab, löscht er alle Angaben Ihres Betriebs
+      (täglich geprüft, auch im Sommer und wenn der Wetter-Guide ausgeschaltet ist). Aus diesen Angaben entstehen keine
+      Mitteilungen oder Weckrufe. Die Wetterdienste erhalten nur die Mitte des jeweiligen Rasterfelds, ohne Bezug zu
+      Ihrem Betrieb: GeoSphere Austria und Open-Meteo (an Open-Meteo zusätzlich eine auf 25 m gerundete Höhenangabe), der
+      Deutsche Wetterdienst für Orte in Deutschland je Rasterfeld nur einmal dessen
+      Mitte (zur Auffrischung gelegentlich erneut), damit Gemeinde und Höhenlage bekannt sind. MeteoSchweiz erhält keine
+      Ortsangaben; unser Server lädt dort eine Datei mit den Messwerten aller Stationen herunter. Vorhersagen und Messwerte
+      einzelner Wetterstationen lädt unser Server nur mit deren öffentlicher Kennung. Die Wetterdienste erhalten technisch
+      bedingt die IP-Adresse unseres Servers, nicht Ihre. Quellen der Wetterdaten sind GeoSphere Austria, der Deutsche
+      Wetterdienst, MeteoSchweiz und Open-Meteo (offene Daten unter der Lizenz
+      <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener">CC BY 4.0</a>, siehe
+      <a href="impressum.html">Impressum</a>); ausgewertet werden sie von Dexware, die genannten Stellen sind daran nicht
+      beteiligt.</p>
+    <p>Zurück an die App gehen die Wetterlage, die amtlichen Warnungen und je Objekt eine Glätte-Stufe; die Objektnamen
+      setzt erst die App auf dem Gerät ein. Den letzten Stand speichert die App auf dem Gerät; ohne Netz zeigt sie ihn
+      höchstens 12 Stunden lang an. Beim Abmelden löscht sie ihn. Der Wetter-Guide ist eine Hilfe ohne Gewähr; er
+      ersetzt nicht die Kontrolle vor Ort und entbindet nicht von der Räum- und Streupflicht. Rechtsgrundlage: Art. 6 Abs. 1
+      lit. b DSGVO.</p>
+
     <h2>4. Auftragsverarbeiter &amp; Empfänger</h2>
     <ul>
-      <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Anmeldung, Dateispeicher; Datenregion EU/Frankfurt; EU-Standardvertragsklauseln) — speichert Konto-, Objekt-, Einsatz- und Mängeldaten, Rechnungen sowie Fotos.</li>
+      <li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur; Datenbank, Anmeldung, Dateispeicher; Datenregion EU/Frankfurt; EU-Standardvertragsklauseln) — speichert Konto-, Objekt-, Einsatz- und Mängeldaten, Rechnungen sowie Fotos; führt die Server-Funktion des Wetter-Guides aus (ebenfalls EU/Frankfurt) und speichert auf dem Dexware-Wetterserver die Rasterfelder (Buchstabe j).</li>
+      <li><strong>Cloudflare</strong> (Cloudflare, Inc., USA; Server/Workers; EU-Standardvertragsklauseln) — technische Verarbeitung der Wetter-Anfragen des Wetter-Guides (je Objekt nur die Mitte eines Teilfelds von etwa 110 × 110 m mit laufender Nummer und Prüfwert des Betriebs) und der zeitgesteuerten Wetterdaten-Abrufe (Buchstabe j).</li>
+      <li><strong>GeoSphere Austria</strong> (Bundesanstalt für Geologie, Geophysik, Klimatologie und Meteorologie, Wien;
+        eigenständig verantwortlich) — Wetterdaten und amtliche Wetterwarnungen; erhält von unserem Server ausschließlich auf
+        etwa 1 km gerundete Koordinaten ohne Namen, Adressen oder Kennungen; Messwerte von Wetterstationen ruft unser Server
+        nur mit deren öffentlicher Kennung ab (Buchstabe j).</li>
+      <li><strong>Open-Meteo</strong> — Wetterdaten; erhält von unserem Server ausschließlich auf etwa 1 km gerundete
+        Koordinaten und eine auf 25 m gerundete Höhenangabe, ohne Namen, Adressen oder Kennungen (Buchstabe j).</li>
+      <li><strong>Deutscher Wetterdienst</strong> (Bundesoberbehörde, Offenbach am Main, Deutschland; eigenständig
+        verantwortlich) — Wetterdaten und Zuordnung zur Gemeinde für Orte in Deutschland; erhält von unserem Server
+        ausschließlich je Rasterfeld einmal dessen Mitte (auf etwa 1 km gerundet) ohne Namen, Adressen oder Kennungen;
+        Vorhersagen und Messwerte lädt unser Server ohne Ortsangabe herunter, je Wetterstation nur mit deren öffentlicher
+        Kennung (Buchstabe j).</li>
+      <li><strong>MeteoSchweiz</strong> (Bundesamt für Meteorologie und Klimatologie, Zürich; eigenständig verantwortlich) —
+        aktuelle Messwerte der Wetterstationen für Orte in der Schweiz; unser Server lädt eine Datei für alle Stationen
+        herunter, MeteoSchweiz erhält keine Angaben zu Ihren Orten (Buchstabe j).</li>
       <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) — Versand der Anmelde-, Bestätigungs- und Passwort-Mails; erhält E-Mail-Adresse und Mailinhalt. Verarbeitung in der EU.</li>
       <li><strong>Resend</strong> (Plus Five Five, Inc., USA) — Versand der Wochen- und Monatsübersichten per E-Mail; erhält E-Mail-Adresse und Mailinhalt. EU-Standardvertragsklauseln.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA) — Verwaltung des Kaufstatus; erhält die Kauf-Kennung (SHA-256 der E-Mail) und die Kaufbelege der Stores. Übermittlung in die USA auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.</li>
@@ -232,7 +284,8 @@
     <h2>5. Speicherdauer</h2>
     <p>Ihre Daten bleiben gespeichert, solange Ihr Konto besteht. Die Einsatz-Dokumentation ist bewusst unveränderlich
       angelegt (Nachweiszweck); mit der Konto-Löschung wird sie vollständig entfernt. Widerrufene Auftraggeber-Links zeigen
-      sofort keine Daten mehr. Ausnahme Empfehlungsprogramm: Der Protokolleintrag (Betriebs- und Konto-Kennungen, Kauf-Kennung
+      sofort keine Daten mehr. Wetter-Guide: Gelöschte oder pausierte Objekte fallen auf dem Dexware-Wetterserver beim nächsten
+      Abruf sofort weg; nach 30 Tagen ohne Abfrage werden alle Angaben des Betriebs gelöscht (Buchstabe j). Ausnahme Empfehlungsprogramm: Der Protokolleintrag (Betriebs- und Konto-Kennungen, Kauf-Kennung
       als SHA-256-Prüfwert, ohne Namen oder E-Mail-Adressen) bleibt bis zu zwei Jahre erhalten, damit ein Code nicht durch
       Löschen und Neuanlegen mehrfach eingelöst werden kann (Art. 6 Abs. 1 lit. f DSGVO). Gesetzliche Aufbewahrungspflichten
       bleiben unberührt.</p>

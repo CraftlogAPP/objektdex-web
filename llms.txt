@@ -31,6 +31,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
   - Pro (bis 20 Mitarbeiter): 14,99 € im Monat · 79,99 € im Jahr
   - Team (bis 50 Mitarbeiter): 24,99 € im Monat · 119,99 € im Jahr
   - Team XL (bis 100 Mitarbeiter): 34,99 € im Monat · 159,99 € im Jahr
+- Ganzjahres-Paket WinterDex + ObjektDex: ein Abo für Pro in beiden Apps, 27,99 € im Monat oder 119,99 € im Jahr (einzeln zusammen 149,98 € im Jahr); Team bis 50 Mitarbeiter je App 43,99 € im Monat oder 179,99 € im Jahr. Kombi-Preis für Jahreskunden der anderen App, solange deren Jahresabo läuft: ObjektDex Pro 49,99 € im Jahr (Team 79,99 €) für WinterDex-Jahreskunden, WinterDex Pro 39,99 € im Jahr (Team 59,99 €) für ObjektDex-Jahreskunden. Abschluss in der WinterDex- oder ObjektDex-App über Google Play; das Paket (nicht der Kombi-Preis) gibt es auch im Dexware-Dashboard im Browser (Zahlung über Paddle); gilt für das Konto mit derselben E-Mail-Adresse in beiden Apps.
 - Preise inkl. MwSt., Abo jederzeit kündbar.
 
 ## Kurz beantwortet
@@ -39,6 +40,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 - Was sieht die Hausverwaltung über den Link? Die Einsätze der letzten 90 Tage mit Leistungen, Uhrzeit, Notiz, Fotos und abgehakten Checklisten, das Soll/Ist für diesen Monat und den Vormonat und die Mängel.
 - Und im Winter? Für Räumen und Streuen gibt es WinterDex mit derselben Bedienung: Objekte, Strecken, Einsatz mit Uhrzeit, Standort und Foto, PDF-Nachweis.
 - Ich nutze schon WinterDex. Muss ich alles neu anlegen? Nein. Im Dexware-Dashboard holt „Aus WinterDex übernehmen“ deine Objekte und Strecken nach ObjektDex: mit dem WinterDex-Konto anmelden, anhaken, anlegen.
+- Ich brauche WinterDex und ObjektDex – gibt es ein Paket? Ja: Das Ganzjahres-Paket schaltet WinterDex Pro und ObjektDex Pro mit einem Abo frei – 119,99 € im Jahr (einzeln zusammen 149,98 €) oder 27,99 € im Monat, als Team bis 50 Mitarbeiter je App 179,99 € im Jahr oder 43,99 € im Monat.
 - Ist das eine Zeiterfassung? Nein. ObjektDex belegt Leistungen am Objekt. Für die Lohnabrechnung ist es nicht gedacht. Mit Pro kannst du aus dem Leistungsnachweis eine Rechnung erstellen.
 - Alle Antworten: https://objektdex.dexware.app/#faq
 

@@ -1,0 +1,432 @@
+{
+ "_zweck": "Sprachseiten /<code>/: Überschriften und kurze Fragen & Antworten (Fakten wie Store-Text und Datenschutz; keine Preise, kein Wetter-Guide, keine Rechnungen, keine Pakete). Begriffe: Glossar objektdex-international/werkzeug/glossar-od.md. Erzeugt die Seiten: node tools/sprachseiten.js",
+ "en": {
+  "funktionen": "What ObjektDex does",
+  "faq": "Questions about ObjektDex",
+  "kontakt": "Contact and support",
+  "rechtliches": "Legal",
+  "sprachwahl": "Language",
+  "fragen": [
+   [
+    "Does ObjektDex track where my staff are all the time?",
+    "No. The location is only saved at the moment a job is logged and during a round that you start yourself. Without location permission the app keeps working – jobs are then saved without a GPS stamp."
+   ],
+   [
+    "What does the property manager see?",
+    "With Pro you share a read-only link per property: the latest jobs, planned vs. done and defects in the browser, without an account. People appear only with first name and initial, and you can revoke the link at any time."
+   ],
+   [
+    "Can a saved job be changed afterwards?",
+    "No. Every job gets the server time and a verification code on arrival. Corrections are only possible as a cancellation with a reason by the owner – the entry stays visible."
+   ],
+   [
+    "Does the app work without signal?",
+    "Yes. Jobs, photos and defects stay on the phone and are sent as soon as you are back online."
+   ],
+   [
+    "What does ObjektDex cost?",
+    "2 properties are free with all basic features. Pro is available monthly or yearly, and there are Team tiers for larger teams. Google Play shows the price in your currency."
+   ],
+   [
+    "Where is my data stored?",
+    "In the EU. You can delete your account at any time in the app (More → Settings → Delete account)."
+   ]
+  ]
+ },
+ "fr": {
+  "funktionen": "Ce que fait ObjektDex",
+  "faq": "Questions sur ObjektDex",
+  "kontakt": "Contact et assistance",
+  "rechtliches": "Informations juridiques",
+  "sprachwahl": "Langue",
+  "fragen": [
+   [
+    "ObjektDex suit-il en permanence la position de mes équipes ?",
+    "Non. La position n’est enregistrée qu’au moment où une intervention est enregistrée et pendant une ronde que vous lancez vous-même. Sans autorisation de localisation, l’application continue de fonctionner – les interventions sont alors enregistrées sans tampon GPS."
+   ],
+   [
+    "Que voit le gestionnaire immobilier ?",
+    "Avec Pro, vous partagez un lien en lecture seule par site : les dernières interventions, le prévu / réalisé et les défauts dans le navigateur, sans compte. Les personnes n’apparaissent qu’avec leur prénom et leur initiale, et vous pouvez révoquer le lien à tout moment."
+   ],
+   [
+    "Une intervention enregistrée peut-elle être modifiée après coup ?",
+    "Non. Chaque intervention reçoit à la réception l’heure du serveur et un code de vérification. Les corrections ne sont possibles que par une annulation motivée du propriétaire – l’entrée reste visible."
+   ],
+   [
+    "L’application fonctionne-t-elle sans réseau ?",
+    "Oui. Interventions, photos et défauts restent sur le téléphone et partent dès le retour du réseau."
+   ],
+   [
+    "Combien coûte ObjektDex ?",
+    "2 sites sont gratuits, avec toutes les fonctions de base. Pro existe au mois ou à l’année, et des formules Team pour les équipes plus grandes. Google Play affiche le prix dans votre devise."
+   ],
+   [
+    "Où sont stockées mes données ?",
+    "Dans l’UE. Vous pouvez supprimer votre compte à tout moment dans l’application (Plus → Paramètres → Supprimer le compte)."
+   ]
+  ]
+ },
+ "it": {
+  "funktionen": "Cosa fa ObjektDex",
+  "faq": "Domande su ObjektDex",
+  "kontakt": "Contatti e assistenza",
+  "rechtliches": "Informazioni legali",
+  "sprachwahl": "Lingua",
+  "fragen": [
+   [
+    "ObjektDex registra sempre dove si trovano i miei collaboratori?",
+    "No. La posizione viene salvata solo nel momento in cui registri un intervento e durante un giro che avvii tu stesso. Senza autorizzazione alla posizione l’app continua a funzionare – gli interventi vengono salvati senza timbro GPS."
+   ],
+   [
+    "Cosa vede l’amministratore di condominio?",
+    "Con Pro condividi un link di sola lettura per ogni immobile: gli ultimi interventi, previsto / fatto e i difetti nel browser, senza account. Le persone compaiono solo con nome e iniziale, e puoi revocare il link in qualsiasi momento."
+   ],
+   [
+    "Un intervento salvato si può modificare dopo?",
+    "No. Ogni intervento riceve all’arrivo l’ora del server e un codice di verifica. Le correzioni sono possibili solo come annullamento motivato da parte del titolare – la voce resta visibile."
+   ],
+   [
+    "L’app funziona senza campo?",
+    "Sì. Interventi, foto e difetti restano sul telefono e vengono inviati appena torna la rete."
+   ],
+   [
+    "Quanto costa ObjektDex?",
+    "2 immobili sono gratuiti, con tutte le funzioni di base. Pro è disponibile al mese o all’anno, e per team più grandi ci sono i livelli Team. Google Play mostra il prezzo nella tua valuta."
+   ],
+   [
+    "Dove sono salvati i miei dati?",
+    "Nell’UE. Puoi eliminare il tuo account in qualsiasi momento nell’app (Altro → Impostazioni → Elimina account)."
+   ]
+  ]
+ },
+ "nl": {
+  "funktionen": "Wat ObjektDex doet",
+  "faq": "Vragen over ObjektDex",
+  "kontakt": "Contact en ondersteuning",
+  "rechtliches": "Juridisch",
+  "sprachwahl": "Taal",
+  "fragen": [
+   [
+    "Houdt ObjektDex voortdurend bij waar mijn medewerkers zijn?",
+    "Nee. De locatie wordt alleen opgeslagen op het moment dat een inzet wordt vastgelegd en tijdens een ronde die je zelf start. Zonder locatietoestemming blijft de app werken – inzetten worden dan zonder GPS-stempel opgeslagen."
+   ],
+   [
+    "Wat ziet de vastgoedbeheerder?",
+    "Met Pro deel je per object een alleen-lezen-link: de laatste inzetten, gepland / gedaan en gebreken in de browser, zonder account. Personen verschijnen alleen met voornaam en initiaal, en je kunt de link op elk moment intrekken."
+   ],
+   [
+    "Kan een opgeslagen inzet achteraf worden gewijzigd?",
+    "Nee. Elke inzet krijgt bij aankomst de servertijd en een controlecode. Correcties kunnen alleen als annulering met reden door de eigenaar – de registratie blijft zichtbaar."
+   ],
+   [
+    "Werkt de app zonder bereik?",
+    "Ja. Inzetten, foto’s en gebreken blijven op de telefoon en worden verstuurd zodra je weer verbinding hebt."
+   ],
+   [
+    "Wat kost ObjektDex?",
+    "2 objecten zijn gratis, met alle basisfuncties. Pro is er per maand of per jaar, en voor grotere teams zijn er Team-niveaus. Google Play toont de prijs in jouw valuta."
+   ],
+   [
+    "Waar worden mijn gegevens opgeslagen?",
+    "In de EU. Je kunt je account op elk moment in de app verwijderen (Meer → Instellingen → Account verwijderen)."
+   ]
+  ]
+ },
+ "pl": {
+  "funktionen": "Co robi ObjektDex",
+  "faq": "Pytania o ObjektDex",
+  "kontakt": "Kontakt i pomoc",
+  "rechtliches": "Informacje prawne",
+  "sprachwahl": "Język",
+  "fragen": [
+   [
+    "Czy ObjektDex cały czas śledzi, gdzie są moi pracownicy?",
+    "Nie. Lokalizacja jest zapisywana tylko w chwili dokumentowania zlecenia i podczas obchodu, który sam uruchomisz. Bez zgody na lokalizację aplikacja działa dalej – zlecenia są wtedy zapisywane bez znacznika GPS."
+   ],
+   [
+    "Co widzi zarządca nieruchomości?",
+    "W Pro udostępniasz dla każdego obiektu link tylko do odczytu: ostatnie zlecenia, plan / wykonanie i usterki w przeglądarce, bez konta. Osoby widać tylko z imieniem i inicjałem, a link możesz w każdej chwili cofnąć."
+   ],
+   [
+    "Czy zapisane zlecenie można później zmienić?",
+    "Nie. Każde zlecenie otrzymuje przy odbiorze czas serwera i kod weryfikacyjny. Poprawki są możliwe tylko jako anulowanie z uzasadnieniem przez właściciela – wpis pozostaje widoczny."
+   ],
+   [
+    "Czy aplikacja działa bez zasięgu?",
+    "Tak. Zlecenia, zdjęcia i usterki zostają w telefonie i są wysyłane, gdy tylko wróci zasięg."
+   ],
+   [
+    "Ile kosztuje ObjektDex?",
+    "2 obiekty są bezpłatne, ze wszystkimi podstawowymi funkcjami. Pro jest dostępne miesięcznie lub rocznie, a dla większych zespołów są poziomy Team. Google Play pokazuje cenę w Twojej walucie."
+   ],
+   [
+    "Gdzie są przechowywane moje dane?",
+    "W UE. Konto możesz w każdej chwili usunąć w aplikacji (Więcej → Ustawienia → Usuń konto)."
+   ]
+  ]
+ },
+ "cs": {
+  "funktionen": "Co ObjektDex umí",
+  "faq": "Otázky k ObjektDexu",
+  "kontakt": "Kontakt a podpora",
+  "rechtliches": "Právní informace",
+  "sprachwahl": "Jazyk",
+  "fragen": [
+   [
+    "Sleduje ObjektDex neustále, kde jsou moji lidé?",
+    "Ne. Poloha se ukládá jen v okamžiku zaznamenání zásahu a během obchůzky, kterou sami spustíte. Bez oprávnění k poloze aplikace funguje dál – zásahy se pak ukládají bez GPS razítka."
+   ],
+   [
+    "Co vidí správce nemovitosti?",
+    "S Pro sdílíte pro každý objekt odkaz jen pro čtení: poslední zásahy, plán / skutečnost a závady v prohlížeči, bez účtu. Osoby se zobrazují jen s křestním jménem a iniciálou a odkaz můžete kdykoli zrušit."
+   ],
+   [
+    "Lze uložený zásah dodatečně změnit?",
+    "Ne. Každý zásah dostane při přijetí čas serveru a ověřovací kód. Opravy jsou možné jen jako storno s odůvodněním od majitele – záznam zůstane viditelný."
+   ],
+   [
+    "Funguje aplikace bez signálu?",
+    "Ano. Zásahy, fotky a závady zůstanou v telefonu a odešlou se, jakmile bude opět signál."
+   ],
+   [
+    "Kolik ObjektDex stojí?",
+    "2 objekty jsou zdarma, se všemi základními funkcemi. Pro je k dispozici měsíčně nebo ročně a pro větší týmy jsou úrovně Team. Google Play zobrazí cenu ve vaší měně."
+   ],
+   [
+    "Kde jsou uložena moje data?",
+    "V EU. Účet můžete kdykoli smazat v aplikaci (Více → Nastavení → Smazat účet)."
+   ]
+  ]
+ },
+ "hu": {
+  "funktionen": "Mit tud az ObjektDex",
+  "faq": "Kérdések az ObjektDexről",
+  "kontakt": "Kapcsolat és segítség",
+  "rechtliches": "Jogi információk",
+  "sprachwahl": "Nyelv",
+  "fragen": [
+   [
+    "Folyamatosan követi az ObjektDex, hol vannak a munkatársaim?",
+    "Nem. A helyzetet csak egy munka rögzítésének pillanatában és egy általad elindított kör közben menti az alkalmazás. Helyhozzáférési engedély nélkül is működik – a munkák ekkor GPS-bélyegző nélkül kerülnek mentésre."
+   ],
+   [
+    "Mit lát az ingatlankezelő?",
+    "A Pro-val ingatlanonként csak olvasható linket osztasz meg: a legutóbbi munkákat, a terv / tény adatokat és a hibákat a böngészőben, fiók nélkül. A személyek csak keresztnévvel és kezdőbetűvel jelennek meg, a linket pedig bármikor visszavonhatod."
+   ],
+   [
+    "Módosítható utólag egy mentett munka?",
+    "Nem. Minden munka beérkezéskor megkapja a szerveridőt és egy ellenőrző kódot. Javítás csak a tulajdonos indokolt sztornójával lehetséges – a bejegyzés látható marad."
+   ],
+   [
+    "Működik az alkalmazás térerő nélkül?",
+    "Igen. A munkák, fotók és hibák a telefonon maradnak, és elküldésre kerülnek, amint újra van hálózat."
+   ],
+   [
+    "Mennyibe kerül az ObjektDex?",
+    "2 ingatlan ingyenes, az összes alapfunkcióval. A Pro havi vagy éves előfizetéssel érhető el, nagyobb csapatoknak Team-szintek is vannak. A Google Play a saját pénznemedben mutatja az árat."
+   ],
+   [
+    "Hol tárolódnak az adataim?",
+    "Az EU-ban. A fiókodat bármikor törölheted az alkalmazásban (Továbbiak → Beállítások → Fiók törlése)."
+   ]
+  ]
+ },
+ "ro": {
+  "funktionen": "Ce face ObjektDex",
+  "faq": "Întrebări despre ObjektDex",
+  "kontakt": "Contact și asistență",
+  "rechtliches": "Informații juridice",
+  "sprachwahl": "Limbă",
+  "fragen": [
+   [
+    "Urmărește ObjektDex permanent unde se află oamenii mei?",
+    "Nu. Locația este salvată doar în momentul înregistrării unei intervenții și în timpul unei ture pornite chiar de dumneavoastră. Fără permisiunea de localizare, aplicația funcționează în continuare – intervențiile sunt salvate atunci fără ștampilă GPS."
+   ],
+   [
+    "Ce vede administratorul de imobil?",
+    "Cu Pro partajați pentru fiecare obiectiv un link doar pentru citire: ultimele intervenții, planificat / realizat și defectele în browser, fără cont. Persoanele apar doar cu prenumele și inițiala, iar linkul îl puteți revoca oricând."
+   ],
+   [
+    "Poate fi modificată ulterior o intervenție salvată?",
+    "Nu. Fiecare intervenție primește la sosire ora serverului și un cod de verificare. Corecturile sunt posibile doar ca anulare motivată de proprietar – înregistrarea rămâne vizibilă."
+   ],
+   [
+    "Funcționează aplicația fără semnal?",
+    "Da. Intervențiile, fotografiile și defectele rămân pe telefon și sunt trimise imediat ce revine rețeaua."
+   ],
+   [
+    "Cât costă ObjektDex?",
+    "2 obiective sunt gratuite, cu toate funcțiile de bază. Pro este disponibil lunar sau anual, iar pentru echipe mai mari există nivelurile Team. Google Play afișează prețul în moneda dumneavoastră."
+   ],
+   [
+    "Unde sunt stocate datele mele?",
+    "În UE. Vă puteți șterge contul oricând din aplicație (Mai mult → Setări → Ștergeți contul)."
+   ]
+  ]
+ },
+ "bg": {
+  "funktionen": "Какво прави ObjektDex",
+  "faq": "Въпроси за ObjektDex",
+  "kontakt": "Контакт и помощ",
+  "rechtliches": "Правна информация",
+  "sprachwahl": "Език",
+  "fragen": [
+   [
+    "Следи ли ObjektDex постоянно къде са моите хора?",
+    "Не. Местоположението се записва само в момента на документиране на обслужване и по време на обиколка, която стартирате сами. Без разрешение за местоположение приложението продължава да работи – обслужванията тогава се записват без GPS печат."
+   ],
+   [
+    "Какво вижда домоуправителят?",
+    "С Pro споделяте за всеки обект линк само за четене: последните обслужвания, планирано / изпълнено и дефектите в браузъра, без профил. Лицата се показват само с първо име и инициал, а линка можете да оттеглите по всяко време."
+   ],
+   [
+    "Може ли записано обслужване да се промени по-късно?",
+    "Не. Всяко обслужване получава при пристигане часа на сървъра и код за проверка. Корекции са възможни само като анулиране с обосновка от собственика – записът остава видим."
+   ],
+   [
+    "Работи ли приложението без обхват?",
+    "Да. Обслужванията, снимките и дефектите остават в телефона и се изпращат веднага щом има връзка."
+   ],
+   [
+    "Колко струва ObjektDex?",
+    "2 обекта са безплатни, с всички основни функции. Pro се предлага месечно или годишно, а за по-големи екипи има нива Team. Google Play показва цената във вашата валута."
+   ],
+   [
+    "Къде се съхраняват моите данни?",
+    "В ЕС. Можете да изтриете профила си по всяко време в приложението (Още → Настройки → Изтрийте профила)."
+   ]
+  ]
+ },
+ "fi": {
+  "funktionen": "Mitä ObjektDex tekee",
+  "faq": "Kysymyksiä ObjektDexistä",
+  "kontakt": "Yhteystiedot ja tuki",
+  "rechtliches": "Oikeudelliset tiedot",
+  "sprachwahl": "Kieli",
+  "fragen": [
+   [
+    "Seuraako ObjektDex jatkuvasti, missä työntekijäni ovat?",
+    "Ei. Sijainti tallennetaan vain käynnin kirjaamishetkellä ja itse käynnistämäsi kierroksen aikana. Ilman sijaintilupaa sovellus toimii edelleen – käynnit tallennetaan silloin ilman GPS-leimaa."
+   ],
+   [
+    "Mitä isännöitsijä näkee?",
+    "Pro-tilauksella jaat kohteittain vain luku -linkin: viimeisimmät käynnit, suunniteltu / tehty -tiedot ja viat selaimessa ilman tiliä. Henkilöt näkyvät vain etunimellä ja alkukirjaimella, ja voit peruuttaa linkin milloin tahansa."
+   ],
+   [
+    "Voiko tallennettua käyntiä muuttaa jälkikäteen?",
+    "Ei. Jokainen käynti saa vastaanotettaessa palvelimen ajan ja tarkistuskoodin. Korjaukset ovat mahdollisia vain omistajan perusteltuna mitätöintinä – merkintä pysyy näkyvissä."
+   ],
+   [
+    "Toimiiko sovellus ilman kenttää?",
+    "Kyllä. Käynnit, valokuvat ja viat pysyvät puhelimessa ja lähtevät heti, kun yhteys palaa."
+   ],
+   [
+    "Mitä ObjektDex maksaa?",
+    "2 kohdetta on ilmaisia kaikilla perustoiminnoilla. Pro on saatavilla kuukausi- tai vuositilauksena, ja suuremmille tiimeille on Team-tasot. Google Play näyttää hinnan omassa valuutassasi."
+   ],
+   [
+    "Missä tietoni säilytetään?",
+    "EU:ssa. Voit poistaa tilisi milloin tahansa sovelluksessa (Lisää → Asetukset → Poista tili)."
+   ]
+  ]
+ },
+ "sv": {
+  "funktionen": "Vad ObjektDex gör",
+  "faq": "Frågor om ObjektDex",
+  "kontakt": "Kontakt och support",
+  "rechtliches": "Juridiskt",
+  "sprachwahl": "Språk",
+  "fragen": [
+   [
+    "Spårar ObjektDex hela tiden var mina medarbetare är?",
+    "Nej. Platsen sparas bara i det ögonblick en insats dokumenteras och under en runda som du själv startar. Utan platsbehörighet fungerar appen ändå – insatserna sparas då utan GPS-stämpel."
+   ],
+   [
+    "Vad ser fastighetsförvaltaren?",
+    "Med Pro delar du en skrivskyddad länk per fastighet: de senaste insatserna, planerat / utfört och brister i webbläsaren, utan konto. Personer visas bara med förnamn och initial, och du kan när som helst återkalla länken."
+   ],
+   [
+    "Kan en sparad insats ändras i efterhand?",
+    "Nej. Varje insats får vid ankomsten serverns tid och en verifieringskod. Rättelser går bara som makulering med motivering av ägaren – posten förblir synlig."
+   ],
+   [
+    "Fungerar appen utan täckning?",
+    "Ja. Insatser, foton och brister stannar i telefonen och skickas så snart du har nät igen."
+   ],
+   [
+    "Vad kostar ObjektDex?",
+    "2 fastigheter är gratis, med alla grundfunktioner. Pro finns per månad eller per år, och för större team finns Team-nivåer. Google Play visar priset i din valuta."
+   ],
+   [
+    "Var lagras mina uppgifter?",
+    "Inom EU. Du kan när som helst radera ditt konto i appen (Mer → Inställningar → Radera konto)."
+   ]
+  ]
+ },
+ "nb": {
+  "funktionen": "Hva ObjektDex gjør",
+  "faq": "Spørsmål om ObjektDex",
+  "kontakt": "Kontakt og hjelp",
+  "rechtliches": "Juridisk",
+  "sprachwahl": "Språk",
+  "fragen": [
+   [
+    "Sporer ObjektDex hele tiden hvor de ansatte er?",
+    "Nei. Posisjonen lagres bare i det øyeblikket et oppdrag registreres, og under en runde du selv starter. Uten posisjonstillatelse fungerer appen fortsatt – oppdrag lagres da uten GPS-stempel."
+   ],
+   [
+    "Hva ser eiendomsforvalteren?",
+    "Med Pro deler du en skrivebeskyttet lenke per eiendom: de siste oppdragene, planlagt / utført og avvik i nettleseren, uten konto. Personer vises bare med fornavn og initial, og du kan når som helst trekke tilbake lenken."
+   ],
+   [
+    "Kan et lagret oppdrag endres i ettertid?",
+    "Nei. Hvert oppdrag får serverens tid og en kontrollkode ved mottak. Rettelser er bare mulig som annullering med begrunnelse fra eieren – oppføringen forblir synlig."
+   ],
+   [
+    "Fungerer appen uten dekning?",
+    "Ja. Oppdrag, bilder og avvik blir liggende på telefonen og sendes så snart du har nett igjen."
+   ],
+   [
+    "Hva koster ObjektDex?",
+    "2 eiendommer er gratis, med alle grunnfunksjoner. Pro finnes månedlig eller årlig, og for større team finnes Team-nivåer. Google Play viser prisen i din valuta."
+   ],
+   [
+    "Hvor lagres dataene mine?",
+    "I EU. Du kan når som helst slette kontoen din i appen (Mer → Innstillinger → Slett konto)."
+   ]
+  ]
+ },
+ "da": {
+  "funktionen": "Hvad ObjektDex gør",
+  "faq": "Spørgsmål om ObjektDex",
+  "kontakt": "Kontakt og hjælp",
+  "rechtliches": "Juridisk",
+  "sprachwahl": "Sprog",
+  "fragen": [
+   [
+    "Sporer ObjektDex hele tiden, hvor mine medarbejdere er?",
+    "Nej. Positionen gemmes kun i det øjeblik, en opgave registreres, og under en runde, du selv starter. Uden placeringstilladelse fungerer appen stadig – opgaver gemmes så uden GPS-stempel."
+   ],
+   [
+    "Hvad ser ejendomsadministratoren?",
+    "Med Pro deler du et skrivebeskyttet link pr. ejendom: de seneste opgaver, planlagt / udført og mangler i browseren, uden konto. Personer vises kun med fornavn og forbogstav, og du kan til enhver tid tilbagekalde linket."
+   ],
+   [
+    "Kan en gemt opgave ændres bagefter?",
+    "Nej. Hver opgave får serverens tid og en kontrolkode ved modtagelsen. Rettelser er kun mulige som annullering med begrundelse fra ejeren – posten forbliver synlig."
+   ],
+   [
+    "Virker appen uden dækning?",
+    "Ja. Opgaver, fotos og mangler bliver på telefonen og sendes, så snart du har net igen."
+   ],
+   [
+    "Hvad koster ObjektDex?",
+    "2 ejendomme er gratis, med alle grundfunktioner. Pro fås månedligt eller årligt, og til større teams findes Team-niveauer. Google Play viser prisen i din valuta."
+   ],
+   [
+    "Hvor gemmes mine data?",
+    "I EU. Du kan til enhver tid slette din konto i appen (Mere → Indstillinger → Slet konto)."
+   ]
+  ]
+ }
+}

@@ -77,7 +77,7 @@
     </header>
 
     <h1>Auftrags&shy;verarbeitungs&shy;vertrag (AVV)</h1>
-    <p class="stand">gemäß Art. 28 DSGVO · Stand: 11.12.2026</p>
+    <p class="stand">gemäß Art. 28 DSGVO · Stand: 19.12.2026</p>
 
     <div class="note">Dieser Vertrag gilt zwischen dem Nutzer als <strong>Verantwortlichem</strong> und dem Anbieter als
       <strong>Auftragsverarbeiter</strong>, soweit der Nutzer mit ObjektDex personenbezogene Daten Dritter verarbeitet. Er
@@ -92,7 +92,8 @@
     <h2>§ 2 Gegenstand, Dauer, Art und Zweck</h2>
     <p>Gegenstand ist die Bereitstellung von ObjektDex für die Dokumentation von Leistungen in der Hausbetreuung, Reinigung
       und Grünpflege. Der Anbieter verarbeitet die Daten ausschließlich zur Erbringung dieses Dienstes (Speichern,
-      Synchronisieren, Anzeigen, Erstellen von Berichten, Bereitstellen von Lese-Links auf Veranlassung des Nutzers).
+      Synchronisieren, Anzeigen, Erstellen von Berichten, Bereitstellen von Lese-Links auf Veranlassung des Nutzers,
+      automatischer Versand von Nachweis-Mails an vom Nutzer hinterlegte Auftraggeber; vom Empfänger abbestellbar).
       Die Dauer entspricht der Laufzeit der Nutzung; die Kündigung richtet sich nach den AGB.</p>
 
     <h2>§ 3 Art der Daten und Kreis der Betroffenen</h2>
@@ -103,17 +104,20 @@
       <li>Standortdaten (einmaliger GPS-Stempel beim Dokumentieren; Wegaufzeichnung nur bei selbst gestarteten Runden)</li>
       <li>Fotos (können Personen oder Kennzeichen zeigen)</li>
       <li>Angaben zu Objekten, Auftraggebern und Ansprechpartnern (Name, Anschrift, Kontakt)</li>
+      <li>Nachweis per Mail: Mailadressen der vom Nutzer hinterlegten Empfänger je Objekt, deren Zustand (aktiv, abgemeldet, unzustellbar, Spam-Meldung), Abmelde-Schlüssel, Zahl und Zeitpunkt der Mails, Versandprotokoll ohne Inhalt (400 Tage) und Liste der gemeldeten Einsätze und Mängel (90 Tage)</li>
     </ul>
     <p>Betroffene Personen:</p>
     <ul>
       <li>Beschäftigte und Beauftragte des Verantwortlichen (Hausbetreuung, Reinigung, Grünpflege, Team-Mitglieder)</li>
       <li>Ansprechpartner von Auftraggebern und vor Ort</li>
+      <li>Empfänger der Nachweis-Mails (Auftraggeber des Nutzers bzw. deren Mitarbeitende)</li>
       <li>Personen, die zufällig auf Fotos abgebildet sind</li>
     </ul>
 
     <h2>§ 4 Weisungen</h2>
     <p>Der Anbieter verarbeitet die Daten nur auf dokumentierte Weisung des Nutzers. Die Weisungen ergeben sich aus diesem
-      Vertrag und der Nutzung der App-Funktionen durch den Nutzer (z. B. Erstellen oder Widerrufen eines Lese-Links);
+      Vertrag und der Nutzung der App-Funktionen durch den Nutzer (z. B. Erstellen oder Widerrufen eines Lese-Links,
+      Ein- oder Ausschalten des Nachweises per Mail);
       weitere Weisungen erfolgen in Textform. Hält der Anbieter eine Weisung für rechtswidrig, informiert er den Nutzer
       unverzüglich.</p>
 
@@ -136,7 +140,12 @@
         (Inhaber/Mitarbeiter) mit abgestuften Rechten; Anmeldung mit Passwort bzw. Google/Apple-Konto.</li>
       <li>Fotos in einem privaten Speicher; Zugriff nur über zeitlich begrenzte, signierte Links.</li>
       <li>Lese-Links: gespeichert wird nur ein Prüfwert (SHA-256) des Links; Anzeige von Personen nur mit Vorname und
-        Anfangsbuchstabe, ohne Koordinaten; jederzeit widerrufbar.</li>
+        Anfangsbuchstabe, ohne Koordinaten; jederzeit widerrufbar. Ausnahme: den Link „Nachweis per Mail“ speichert der
+        Server selbst, damit er ihn in die Mails setzen kann; lesen kann ihn nur die Server-Funktion für den Versand.</li>
+      <li>Nachweis per Mail: ohne Namen von Personen, Koordinaten, Notizen und Storno-Begründungen; Mängel nur mit gekürztem
+        Text; höchstens eine Mail je Empfänger und Tag; Abmeldung mit einem Klick, danach für den Nutzer gesperrt;
+        unzustellbare Adressen werden gestoppt; keine Auswertung von Öffnungen und Klicks (beim Versanddienst nur anonyme
+        Gesamtzahlen).</li>
       <li>Unveränderlichkeit von Nachweisen: Korrekturen nur als gekennzeichnete Stornierungen durch den Inhaber;
         Nachweise erhalten einen vom Server berechneten Prüfcode (SHA-256); spätere Änderungen sind technisch gesperrt.</li>
       <li>Datenminimierung (z. B. keine Ortung außerhalb des Dokumentierens bzw. einer
@@ -147,7 +156,7 @@
     <p>Der Nutzer genehmigt den Einsatz folgender Unterauftragsverarbeiter:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapur (Datenbank, Anmeldung, Dateispeicher) — Hosting in der EU-Region (Frankfurt am Main), EU-Standardvertragsklauseln</li>
-      <li>Brevo (Sendinblue SAS, Frankreich; Versand von Anmelde-, Bestätigungs- und Passwort-Mails) — Verarbeitung in der EU</li>
+      <li>Brevo (Sendinblue SAS, Frankreich; Versand von Anmelde-, Bestätigungs- und Passwort-Mails sowie der Nachweis-Mails an die vom Nutzer hinterlegten Empfänger) — Verarbeitung in der EU</li>
       <li>Resend (Plus Five Five, Inc., USA; Versand der Fälligkeits- und Monatsübersichten per E-Mail an die Nutzer des Betriebs) — EU-Standardvertragsklauseln</li>
       <li>RevenueCat, Inc., USA (Kaufstatus) — nur pseudonyme Kauf-Kennung, keine Einsatzdaten, EU-Standardvertragsklauseln</li>
       <li>Cloudflare, Inc., USA (Server/Worker des Dexware-Wetterservers für den Wetter-Guide: Wetter-Anfragen, zeitgesteuerte Wetterdaten-Abrufe) — je Objekt nur die Mitte eines Teilfelds von etwa 110 × 110 m mit laufender Nummer und einem nicht umkehrbaren Prüfwert (SHA-256) des Betriebs, ohne Namen, Adressen, Objekt- oder Betriebskennungen; Verarbeitung im Rahmen der jeweiligen Anfrage bzw. des jeweiligen Laufs, EU-Standardvertragsklauseln. Die Zuordnung (Rasterfeld von etwa 1,1 km, Teilfeld von etwa 110 m, Nummer, Prüfwert, Zeitpunkt der letzten Abfrage; keine Koordinaten, Namen, Adressen oder Kennungen) speichert der Wetterserver in seiner Datenbank bei Supabase (EU/Frankfurt), getrennt von anderen Kunden. Gelöschte oder pausierte Objekte fallen beim nächsten Abruf sofort weg; nach 30 Tagen ohne Abfrage löscht er alle Angaben des Betriebs.</li>

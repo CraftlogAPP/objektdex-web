@@ -77,7 +77,7 @@
     </header>
 
     <h1>Datenschutzerklärung</h1>
-    <p class="stand">Stand: 19.12.2026 · Gilt für die mobile App „ObjektDex“, die Auftraggeber-Ansicht (Lese-Link) und diese Website.</p>
+    <p class="stand">Stand: 19.12.2026 · Gilt für die mobile App „ObjektDex“, die Auftraggeber-Ansicht (Lese-Link), den Nachweis per Mail an Auftraggeber und diese Website.</p>
 
     <h2>1. Verantwortlicher</h2>
     <p>
@@ -97,6 +97,9 @@
         Sie bei einem Ihrer Objekte sind (ohne Speichern, ohne Senden).</li>
       <li>Ihre Daten liegen in Ihrem Konto (EU-Rechenzentrum) und gehören Ihnen.</li>
       <li>Konto-Löschung jederzeit direkt in der App (Mehr → Einstellungen → Konto löschen).</li>
+      <li>Nachweis per Mail (Pro, freiwillig): Ihr Auftraggeber bekommt den Leistungsnachweis wöchentlich oder nach jedem
+        Tag mit Einsatz per Mail — ohne Namen von Personen, mit einem Klick abbestellbar, ohne Auswertung von Öffnen und
+        Klicken (Buchstabe k).</li>
     </ul>
 
     <h2>3. Welche Daten wir verarbeiten</h2>
@@ -268,6 +271,50 @@
       höchstens 12 Stunden lang an. Beim Abmelden löscht sie ihn. Der Wetter-Guide ist eine Hilfe ohne Gewähr; er
       ersetzt nicht die Kontrolle vor Ort und entbindet nicht von der Räum- und Streupflicht. Rechtsgrundlage: Art. 6 Abs. 1
       lit. b DSGVO.</p>
+    <h3 id="auftraggeber-bericht">k) Nachweis per Mail an Ihren Auftraggeber (Pro)</h3>
+    <p>Mit ObjektDex Pro kann der Inhaber eines Betriebs je Objekt die Mailadresse des Auftraggebers (z. B. Hausverwaltung,
+      Eigentümer, Firma) hinterlegen und einschalten, dass dieser den Leistungsnachweis automatisch per Mail bekommt:
+      wöchentlich (montags gegen 18 Uhr mitteleuropäischer Zeit für die Vorwoche, Standard) oder täglich (zur selben
+      Uhrzeit nach jedem Tag mit Einsatz). Die Mail ist in der Sprache der Nachweise des Betriebs verfasst (Einstellung des
+      Betriebs, sonst die Sprache seines Landes); Datum und Uhrzeit stehen in der Ortszeit seines Landes.
+      Höchstens eine Mail je Adresse und Tag; mehrere Objekte an dieselbe Adresse kommen in einer Mail; gibt es nichts
+      Neues, kommt keine Mail. Die Mail enthält je Objekt Name und Anschrift, Datum und Uhrzeit der Einsätze, die erledigten
+      Leistungen, ob der GPS-Stempel am Objekt bestätigt wurde, einen deutlich späteren Eingang beim Server, die Zahl der
+      Fotos, den Prüfcode, einen Hinweis auf nachträglich stornierte, bereits gemeldete Einsätze (Datum und Leistungen, ohne
+      Begründung), neu gemeldete und erledigte Mängel (Datum und Text, gekürzt auf höchstens 120 Zeichen) sowie einen Link
+      zur Auftraggeber-Ansicht des Objekts (Buchstabe e). Gemeldet wird nur, was ab dem Tag des Einschaltens dazukommt.
+      Nicht enthalten sind Namen von Personen, GPS-Koordinaten und Abstände, Runden, Notizen, Fotos selbst, Notizen zu
+      erledigten Mängeln und Storno-Begründungen.</p>
+    <ul>
+      <li><strong>Link in der Mail:</strong> Beim Einschalten legt unser Server für das Objekt einen eigenen
+        Auftraggeber-Link „Nachweis per Mail“ an (er zählt zu den Links des Objekts und ist in der App sichtbar). Anders als
+        bei selbst erstellten Links (Buchstabe e) speichert der Server diesen Link selbst, damit er ihn in jede Mail setzen
+        kann; lesen kann ihn nur die Server-Funktion für den Versand, nicht die App. Widerruft der Inhaber den Link, gehen
+        keine Mails mehr hinaus, bis er einen neuen anlegt.</li>
+      <li><strong>Versand auf Weisung des Betriebs:</strong> Mit dem Einschalten weist der Betrieb uns an, diese Angaben an die
+        hinterlegte Adresse zu senden. Er stellt sicher, dass er seinem Auftraggeber die Nachweise per Mail schicken darf
+        (z. B. im Vertrag über die Hausbetreuung vereinbart). Als Absender steht der Name des Betriebs mit dem Zusatz „über
+        ObjektDex“ (in anderen Sprachen sinngemäß, z. B. „via ObjektDex“) und unsere Adresse support@dexware.app; Antworten auf die Mail gehen direkt an den Betrieb.</li>
+      <li><strong>Abmelden:</strong> Jede Mail enthält einen Abmelde-Link (auch als Ein-Klick-Abmeldung im Mail-Programm).
+        Nach der Abmeldung oder einer Spam-Meldung gehen keine Mails mehr an diese Adresse; der Betrieb kann sie nicht wieder
+        einschalten. Unzustellbare Adressen werden automatisch gestoppt.</li>
+      <li><strong>Gespeichert</strong> werden die hinterlegte Adresse und der gewählte Rhythmus je Objekt, der Zustand der
+        Adresse (aktiv, abgemeldet, unzustellbar), ein zufälliger Abmelde-Schlüssel, Zeitpunkt und Anzahl der Mails, ein
+        Versandprotokoll ohne Inhalt und welche Einsätze und Mängel schon gemeldet wurden (Fristen siehe Abschnitt 5). Endet
+        ObjektDex Pro, gehen nach einer Nachfrist von 3 Tagen keine Mails mehr hinaus.</li>
+      <li><strong>Öffnen und Klicken:</strong> Wir werten nicht aus, ob oder wann eine Mail geöffnet oder ein Link darin
+        angeklickt wurde. Der Versanddienst Brevo zählt Öffnungen und Klicks dieser Mails nur anonym als Gesamtzahl, ohne
+        Bezug zur Empfängeradresse. Links in der Mail können über eine Weiterleitungsadresse von Brevo laufen; dabei
+        verarbeitet Brevo technisch bedingt die IP-Adresse des Aufrufs.</li>
+      <li><strong>Technik:</strong> Versand über Brevo (Sendinblue SAS, Frankreich, Verarbeitung in der EU); die Server-Funktion
+        läuft bei Supabase (Edge Function, EU-Region Frankfurt). Die Abmelde-Seite liegt unter dashboard.dexware.app
+        (Auslieferung über GitHub Pages wie diese Website, Abschnitt 8); der Abmelde-Schlüssel steht hinter „#“ und wird vom
+        Browser nicht an GitHub übertragen. Die Seite setzt keine Cookies und wird nicht von Suchmaschinen erfasst.</li>
+    </ul>
+    <p>Rechtsgrundlage: Für den Betrieb Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Vertrags mit dem Auftraggeber) bzw.
+      lit. f DSGVO (berechtigtes Interesse am Nachweis gegenüber dem Auftraggeber); wir verarbeiten diese Daten in seinem
+      Auftrag (Art. 28 DSGVO, <a href="avv.html">Auftragsverarbeitungsvertrag</a>). Für das Stoppen unzustellbarer und
+      abgemeldeter Adressen Art. 6 Abs. 1 lit. f DSGVO (Zustellbarkeit, Schutz vor unerwünschten Mails).</p>
 
     <h2>4. Auftragsverarbeiter &amp; Empfänger</h2>
     <ul>
@@ -287,7 +334,7 @@
       <li><strong>MeteoSchweiz</strong> (Bundesamt für Meteorologie und Klimatologie, Zürich; eigenständig verantwortlich) —
         aktuelle Messwerte der Wetterstationen für Orte in der Schweiz; unser Server lädt eine Datei für alle Stationen
         herunter, MeteoSchweiz erhält keine Angaben zu Ihren Orten (Buchstabe j).</li>
-      <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) — Versand der Anmelde-, Bestätigungs- und Passwort-Mails; erhält E-Mail-Adresse und Mailinhalt. Verarbeitung in der EU.</li>
+      <li><strong>Brevo</strong> (Sendinblue SAS, Frankreich) — Versand der Anmelde-, Bestätigungs- und Passwort-Mails sowie der Nachweis-Mails an Auftraggeber (Buchstabe k); erhält E-Mail-Adresse und Mailinhalt. Verarbeitung in der EU.</li>
       <li><strong>Resend</strong> (Plus Five Five, Inc., USA) — Versand der Wochen- und Monatsübersichten per E-Mail; erhält E-Mail-Adresse und Mailinhalt. EU-Standardvertragsklauseln.</li>
       <li><strong>RevenueCat</strong> (RevenueCat, Inc., USA) — Verwaltung des Kaufstatus; erhält die Kauf-Kennung (SHA-256 der E-Mail) und die Kaufbelege der Stores. Übermittlung in die USA auf Grundlage der EU-Standardvertragsklauseln bzw. des EU-US Data Privacy Framework.</li>
       <li><strong>Google</strong> (nur bei Nutzung der Google-Anmeldung) — Authentifizierung; wir erhalten E-Mail-Adresse und Namen.</li>
@@ -299,13 +346,18 @@
         der Standortdienst Ihres Geräts (Android: Google, iPhone: Apple); dabei geht die Adresse bzw. der Standort an diesen
         Anbieter. Tippen Sie auf „Route“, öffnet sich Ihre Karten-App mit der Objekt-Adresse.</li>
       <li><strong>Empfänger des Auftraggeber-Links</strong> — nur die oben unter 3 e) genannten Angaben, nur für Objekte, für die der Inhaber einen Link erstellt hat.</li>
+      <li><strong>Empfänger der Nachweis-Mails</strong> (Auftraggeber des Betriebs) — nur die oben unter 3 k) genannten Angaben, nur für Objekte, für die der Inhaber den Nachweis per Mail eingeschaltet hat.</li>
     </ul>
 
     <h2>5. Speicherdauer</h2>
     <p>Ihre Daten bleiben gespeichert, solange Ihr Konto besteht. Die Einsatz-Dokumentation ist bewusst unveränderlich
       angelegt (Nachweiszweck); mit der Konto-Löschung wird sie vollständig entfernt. Widerrufene Auftraggeber-Links zeigen
       sofort keine Daten mehr. Wetter-Guide: Gelöschte oder pausierte Objekte fallen auf dem Dexware-Wetterserver beim nächsten
-      Abruf sofort weg; nach 30 Tagen ohne Abfrage werden alle Angaben des Betriebs gelöscht (Buchstabe j). Ausnahme Empfehlungsprogramm: Der Protokolleintrag (Betriebs- und Konto-Kennungen, Kauf-Kennung
+      Abruf sofort weg; nach 30 Tagen ohne Abfrage werden alle Angaben des Betriebs gelöscht (Buchstabe j). Nachweis per
+      Mail (Buchstabe k): Die hinterlegte Adresse je Objekt bleibt gespeichert, bis der Inhaber sie ändert oder der Betrieb
+      gelöscht wird; der Eintrag je Empfänger (Adresse, Zustand, Abmelde-Schlüssel, Zahl und Zeitpunkt der Mails) bis zur
+      Löschung des Betriebs, damit eine Abmeldung dauerhaft gilt. Das Versandprotokoll ohne Inhalt löschen wir nach 400
+      Tagen, die Liste der gemeldeten Einsätze und Mängel nach 90 Tagen. Ausnahme Empfehlungsprogramm: Der Protokolleintrag (Betriebs- und Konto-Kennungen, Kauf-Kennung
       als SHA-256-Prüfwert, ohne Namen oder E-Mail-Adressen) bleibt bis zu zwei Jahre erhalten, damit ein Code nicht durch
       Löschen und Neuanlegen mehrfach eingelöst werden kann (Art. 6 Abs. 1 lit. f DSGVO). Gesetzliche Aufbewahrungspflichten
       bleiben unberührt.</p>

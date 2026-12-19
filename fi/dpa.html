@@ -84,7 +84,7 @@
     <p class="translation" role="note">Tämä on käännös. Oikeudellisesti sitova on <a href="/avv.html" hreflang="de" lang="de">saksankielinen versio</a>.</p>
 
     <h1>Henkilö&shy;tietojen käsittely&shy;sopimus (AVV)</h1>
-    <p class="stand">tietosuoja-asetuksen 28 artiklan mukaisesti · Päivitetty: 11.12.2026</p>
+    <p class="stand">tietosuoja-asetuksen 28 artiklan mukaisesti · Päivitetty: 19.12.2026</p>
 
     <div class="note">Tätä sopimusta sovelletaan käyttäjän <strong>rekisterinpitäjänä</strong> ja palveluntarjoajan
       <strong>henkilötietojen käsittelijänä</strong> välillä siltä osin kuin käyttäjä käsittelee ObjektDexillä kolmansien henkilötietoja. Se on
@@ -97,7 +97,7 @@
       Rekisterinpitäjä: yritys tai organisaatio, joka käyttää ObjektDexiä (”käyttäjä”).</p>
 
     <h2>§ 2 Kohde, kesto, luonne ja tarkoitus</h2>
-    <p>Sopimuksen kohteena on ObjektDexin tarjoaminen kiinteistönhoito-, siivous- ja viheralueiden hoitopalvelujen dokumentointiin. Palveluntarjoaja käsittelee tietoja yksinomaan tämän palvelun tuottamiseksi (tallennus, synkronointi, näyttäminen, raporttien laatiminen, asiakaslinkkien tarjoaminen käyttäjän aloitteesta). Kesto vastaa käyttöaikaa; irtisanomisesta määrätään ehdoissa.</p>
+    <p>Sopimuksen kohteena on ObjektDexin tarjoaminen kiinteistönhoito-, siivous- ja viheralueiden hoitopalvelujen dokumentointiin. Palveluntarjoaja käsittelee tietoja yksinomaan tämän palvelun tuottamiseksi (tallennus, synkronointi, näyttäminen, raporttien laatiminen, asiakaslinkkien tarjoaminen käyttäjän aloitteesta, raporttiviestien automaattinen lähettäminen käyttäjän tallentamille toimeksiantajille; vastaanottaja voi lopettaa vastaanoton). Kesto vastaa käyttöaikaa; irtisanomisesta määrätään ehdoissa.</p>
 
     <h2>§ 3 Henkilötietojen tyyppi ja rekisteröityjen ryhmät</h2>
     <p>Tietotyypit:</p>
@@ -107,16 +107,18 @@
       <li>Sijaintitiedot (yksi GPS-leima dokumentoinnin yhteydessä; reitin tallennus vain käyttäjän itse käynnistämillä kierroksilla)</li>
       <li>Valokuvat (voivat näyttää henkilöitä tai rekisterikilpiä)</li>
       <li>Kohde-, toimeksiantaja- ja yhteyshenkilötiedot (nimi, osoite, yhteystiedot)</li>
+      <li>Raportti sähköpostilla: käyttäjän kohdekohtaisesti tallentamien vastaanottajien sähköpostiosoitteet, niiden tila (käytössä, vastaanotto lopetettu, toimituskelvoton, roskapostiilmoitus), vastaanoton lopettamisavain, viestien määrä ja ajankohta, lähetysloki ilman sisältöä (400 päivää) ja ilmoitettujen käyntien ja puutteiden luettelo (90 päivää)</li>
     </ul>
     <p>Rekisteröidyt:</p>
     <ul>
       <li>Rekisterinpitäjän työntekijät ja valtuutetut (kiinteistönhoito, siivous, viheralueiden hoito, tiimin jäsenet)</li>
       <li>Toimeksiantajien ja kohteen yhteyshenkilöt</li>
+      <li>Raporttisähköpostien vastaanottajat (käyttäjän toimeksiantajat tai niiden työntekijät)</li>
       <li>Henkilöt, jotka näkyvät sattumalta valokuvissa</li>
     </ul>
 
     <h2>§ 4 Ohjeet</h2>
-    <p>Palveluntarjoaja käsittelee tietoja vain käyttäjän dokumentoitujen ohjeiden mukaisesti. Ohjeet perustuvat tähän sopimukseen ja siihen, miten käyttäjä käyttää sovelluksen toimintoja (esim. asiakaslinkin luominen tai peruuttaminen); muut ohjeet annetaan tekstimuodossa. Jos palveluntarjoaja katsoo ohjeen olevan lainvastainen, se ilmoittaa siitä käyttäjälle viipymättä.</p>
+    <p>Palveluntarjoaja käsittelee tietoja vain käyttäjän dokumentoitujen ohjeiden mukaisesti. Ohjeet perustuvat tähän sopimukseen ja siihen, miten käyttäjä käyttää sovelluksen toimintoja (esim. asiakaslinkin luominen tai peruuttaminen, raportin sähköpostilla käyttöönotto tai poistaminen käytöstä); muut ohjeet annetaan tekstimuodossa. Jos palveluntarjoaja katsoo ohjeen olevan lainvastainen, se ilmoittaa siitä käyttäjälle viipymättä.</p>
 
     <h2>§ 5 Palveluntarjoajan velvollisuudet</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>Yritysten tiukka erottelu tietokantatasolla (rivitason suojaussäännöt organisaatiokohtaisesti); roolit
         (omistaja/työntekijä) porrastetuin oikeuksin; kirjautuminen salasanalla tai Google-/Apple-tilillä.</li>
       <li>Valokuvat yksityisessä tallennustilassa; pääsy vain allekirjoitettujen, määräaikaisten linkkien kautta.</li>
-      <li>Asiakaslinkit: linkistä tallennetaan vain tarkistearvo (SHA-256); henkilöt näytetään vain etunimellä ja sukunimen alkukirjaimella, ilman koordinaatteja; peruutettavissa milloin tahansa.</li>
+      <li>Asiakaslinkit: linkistä tallennetaan vain tarkistearvo (SHA-256); henkilöt näytetään vain etunimellä ja sukunimen alkukirjaimella, ilman koordinaatteja; peruutettavissa milloin tahansa. Poikkeus: linkin ”Raportti sähköpostilla” palvelin tallentaa itse, jotta se voi lisätä sen viesteihin; sitä voi lukea vain lähetyksen palvelintoiminto.</li>
+      <li>Raportti sähköpostilla: ilman henkilöiden nimiä, koordinaatteja, huomautuksia ja mitätöintien perusteluja; puutteet vain lyhennetyllä tekstillä; enintään yksi viesti vastaanottajaa kohden päivässä; vastaanoton lopettaminen yhdellä napsautuksella, minkä jälkeen se on käyttäjältä estetty; toimituskelvottomat osoitteet pysäytetään; ei avausten ja napsautusten analysointia (lähetyspalvelussa vain anonyymit kokonaismäärät).</li>
       <li>Raporttien muuttumattomuus: korjaukset vain omistajan merkitseminä mitätöinteinä; raportit saavat palvelimen laskeman tarkistuskoodin (SHA-256); jälkikäteiset muutokset on estetty teknisesti.</li>
       <li>Tietojen minimointi (esim. ei paikannusta dokumentoinnin tai käynnistetyn kierroksen ulkopuolella).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>Käyttäjä hyväksyy seuraavien muiden henkilötietojen käsittelijöiden käytön:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapore (tietokanta, kirjautuminen, tiedostotallennus) — palvelinsijainti EU-alueella (Frankfurt am Main), EU:n vakiosopimuslausekkeet</li>
-      <li>Brevo (Sendinblue SAS, Ranska; kirjautumis-, vahvistus- ja salasanasähköpostien lähettäminen) — käsittely EU:ssa</li>
+      <li>Brevo (Sendinblue SAS, Ranska; kirjautumis-, vahvistus- ja salasanasähköpostien sekä raporttisähköpostien lähettäminen käyttäjän tallentamille vastaanottajille) — käsittely EU:ssa</li>
       <li>Resend (Plus Five Five, Inc., Yhdysvallat; erääntymis- ja kuukausikoosteiden lähettäminen sähköpostitse yrityksen käyttäjille) — EU:n vakiosopimuslausekkeet</li>
       <li>RevenueCat, Inc., Yhdysvallat (ostotila) — vain pseudonymisoitu ostotunniste, ei käyntitietoja, EU:n vakiosopimuslausekkeet</li>
       <li>Cloudflare, Inc., Yhdysvallat (Dexwaren sääpalvelimen palvelin/Worker sääopasta varten: säähaut, ajastetut säätietojen haut) — kustakin kohteesta vain noin 110 × 110 m:n aliruudun keskipiste sekä juokseva numero ja yrityksen peruuttamaton tarkistearvo (SHA-256), ilman nimiä, osoitteita sekä kohde- tai yritystunnisteita; käsittely kunkin haun tai ajon aikana, EU:n vakiosopimuslausekkeet. Sääpalvelin tallentaa kohdistuksen (noin 1,1 km:n ruudukon ruutu, noin 110 m:n aliruutu, numero, tarkistearvo, viimeisimmän haun ajankohta; ei koordinaatteja, nimiä, osoitteita eikä tunnisteita) tietokantaansa Supabaseen (EU/Frankfurt) muista asiakkaista erillään. Poistetut tai keskeytetyt kohteet poistuvat välittömästi seuraavassa haussa; 30 päivän ilman hakua jälkeen palvelin poistaa kaikki yrityksen tiedot.</li>

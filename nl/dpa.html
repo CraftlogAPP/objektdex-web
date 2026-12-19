@@ -84,7 +84,7 @@
     <p class="translation" role="note">Dit is een vertaling. Juridisch bindend is <a href="/avv.html" hreflang="de" lang="de">de Duitse versie</a>.</p>
 
     <h1>Verwerkers&shy;overeenkomst (Duits: AVV)</h1>
-    <p class="stand">conform art. 28 AVG · Laatst bijgewerkt: 11-12-2026</p>
+    <p class="stand">conform art. 28 AVG · Laatst bijgewerkt: 19-12-2026</p>
 
     <div class="note">Deze overeenkomst geldt tussen de gebruiker als <strong>verwerkingsverantwoordelijke</strong> en de aanbieder als
       <strong>verwerker</strong>, voor zover de gebruiker met ObjektDex persoonsgegevens van derden verwerkt. Zij maakt
@@ -97,7 +97,7 @@
       Verwerkingsverantwoordelijke: het bedrijf resp. de organisatie die ObjektDex gebruikt (‘gebruiker’).</p>
 
     <h2>§ 2 Onderwerp, duur, aard en doel</h2>
-    <p>Onderwerp is de terbeschikkingstelling van ObjektDex voor de documentatie van diensten in huismeesterdienst, schoonmaak en groenonderhoud. De aanbieder verwerkt de gegevens uitsluitend voor het leveren van deze dienst (opslaan, synchroniseren, weergeven, rapporten opstellen, klantlinks beschikbaar stellen op verzoek van de gebruiker). De duur komt overeen met de looptijd van het gebruik; de opzegging is geregeld in de algemene voorwaarden.</p>
+    <p>Onderwerp is de terbeschikkingstelling van ObjektDex voor de documentatie van diensten in huismeesterdienst, schoonmaak en groenonderhoud. De aanbieder verwerkt de gegevens uitsluitend voor het leveren van deze dienst (opslaan, synchroniseren, weergeven, rapporten opstellen, klantlinks beschikbaar stellen op verzoek van de gebruiker, automatisch verzenden van verslagen per e-mail aan door de gebruiker ingevoerde opdrachtgevers; door de ontvanger af te melden). De duur komt overeen met de looptijd van het gebruik; de opzegging is geregeld in de algemene voorwaarden.</p>
 
     <h2>§ 3 Soort gegevens en categorieën van betrokkenen</h2>
     <p>Soorten gegevens:</p>
@@ -107,16 +107,18 @@
       <li>Locatiegegevens (eenmalige gps-stempel bij het vastleggen; registratie van de route alleen bij zelf gestarte rondes)</li>
       <li>Foto’s (kunnen personen of kentekens tonen)</li>
       <li>Gegevens over objecten, opdrachtgevers en contactpersonen (naam, adres, contact)</li>
+      <li>Verslag per e-mail: e-mailadressen van de door de gebruiker per object ingevoerde ontvangers, hun status (actief, afgemeld, onbestelbaar, spammelding), afmeldsleutel, aantal en tijdstip van de mails, verzendlogboek zonder inhoud (400 dagen) en lijst van gemelde inzetten en gebreken (90 dagen)</li>
     </ul>
     <p>Betrokkenen:</p>
     <ul>
       <li>Werknemers en gemachtigden van de verwerkingsverantwoordelijke (huismeesterdienst, schoonmaak, groenonderhoud, teamleden)</li>
       <li>Contactpersonen van opdrachtgevers en ter plaatse</li>
+      <li>Ontvangers van de verslagmails (opdrachtgevers van de gebruiker resp. hun medewerkers)</li>
       <li>Personen die toevallig op foto’s staan</li>
     </ul>
 
     <h2>§ 4 Instructies</h2>
-    <p>De aanbieder verwerkt de gegevens alleen op gedocumenteerde instructie van de gebruiker. De instructies volgen uit deze overeenkomst en uit het gebruik van de appfuncties door de gebruiker (bijv. het aanmaken of intrekken van een klantlink); verdere instructies worden in tekstvorm gegeven. Acht de aanbieder een instructie onrechtmatig, dan informeert hij de gebruiker onverwijld.</p>
+    <p>De aanbieder verwerkt de gegevens alleen op gedocumenteerde instructie van de gebruiker. De instructies volgen uit deze overeenkomst en uit het gebruik van de appfuncties door de gebruiker (bijv. het aanmaken of intrekken van een klantlink, het in- of uitschakelen van het verslag per e-mail); verdere instructies worden in tekstvorm gegeven. Acht de aanbieder een instructie onrechtmatig, dan informeert hij de gebruiker onverwijld.</p>
 
     <h2>§ 5 Verplichtingen van de aanbieder</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>Strikte scheiding van de bedrijven op databaseniveau (beveiligingsregels op rijniveau per organisatie); rollen
         (eigenaar/medewerker) met getrapte rechten; inloggen met wachtwoord resp. Google-/Apple-account.</li>
       <li>Foto’s in een privéopslag; toegang alleen via in tijd beperkte, ondertekende links.</li>
-      <li>Klantlinks: alleen een controlewaarde (SHA-256) van de link wordt opgeslagen; personen worden alleen met voornaam en beginletter weergegeven, zonder coördinaten; op elk moment intrekbaar.</li>
+      <li>Klantlinks: alleen een controlewaarde (SHA-256) van de link wordt opgeslagen; personen worden alleen met voornaam en beginletter weergegeven, zonder coördinaten; op elk moment intrekbaar. Uitzondering: de link ‘Verslag per e-mail’ slaat de server zelf op, zodat hij hem in de mails kan plaatsen; alleen de serverfunctie voor de verzending kan hem lezen.</li>
+      <li>Verslag per e-mail: zonder namen van personen, coördinaten, notities en redenen van annulering; gebreken alleen met ingekorte tekst; hoogstens één mail per ontvanger en dag; afmelden met één klik, daarna geblokkeerd voor de gebruiker; onbestelbare adressen worden stopgezet; geen analyse van openen en klikken (bij de verzenddienst alleen anonieme totalen).</li>
       <li>Onveranderlijkheid van verslagen: correcties alleen als gemarkeerde annuleringen door de eigenaar; verslagen krijgen een door de server berekende controlecode (SHA-256); latere wijzigingen zijn technisch geblokkeerd.</li>
       <li>Gegevensminimalisatie (bijv. geen plaatsbepaling buiten het vastleggen of een gestarte ronde).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>De gebruiker geeft toestemming voor de inzet van de volgende subverwerkers:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapore (database, aanmelding, bestandsopslag) — hosting in de EU-regio (Frankfurt am Main), EU-standaardcontractbepalingen</li>
-      <li>Brevo (Sendinblue SAS, Frankrijk; verzending van aanmeld-, bevestigings- en wachtwoordmails) — verwerking in de EU</li>
+      <li>Brevo (Sendinblue SAS, Frankrijk; verzending van aanmeld-, bevestigings- en wachtwoord-e-mails alsmede van de verslagmails aan de door de gebruiker opgegeven ontvangers) — verwerking in de EU</li>
       <li>Resend (Plus Five Five, Inc., VS; verzending van de overzichten van vervaldata en maandoverzichten per e-mail aan de gebruikers van het bedrijf) — EU-standaardcontractbepalingen</li>
       <li>RevenueCat, Inc., VS (aankoopstatus) — alleen een pseudonieme aankoopidentificatie, geen inzetgegevens, EU-standaardcontractbepalingen</li>
       <li>Cloudflare, Inc., VS (server/Worker van de Dexware-weerserver voor de weergids: weeraanvragen, tijdgestuurde ophaalacties van weergegevens) — per object alleen het midden van een subcel van ongeveer 110 × 110 m met volgnummer en een niet-omkeerbare controlewaarde (SHA-256) van het bedrijf, zonder namen, adressen, object- of bedrijfsidentificaties; verwerking in het kader van de betreffende aanvraag of run, EU-standaardcontractbepalingen. De koppeling (rastercel van ongeveer 1,1 km, subcel van ongeveer 110 m, nummer, controlewaarde, tijdstip van de laatste aanvraag; geen coördinaten, namen, adressen of identificaties) slaat de weerserver op in zijn database bij Supabase (EU/Frankfurt), gescheiden van andere klanten. Verwijderde of gepauzeerde objecten vallen bij de volgende ophaalactie direct weg; na 30 dagen zonder aanvraag verwijdert hij alle gegevens van het bedrijf.</li>

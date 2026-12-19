@@ -84,7 +84,7 @@
     <p class="translation" role="note">Ez egy fordítás. Jogilag <a href="/avv.html" hreflang="de" lang="de">a német nyelvű változat</a> az irányadó.</p>
 
     <h1>Adat&shy;feldolgozási szerző&shy;dés (AVV)</h1>
-    <p class="stand">a GDPR 28. cikke szerint · Állapot: 2026. 12. 11.</p>
+    <p class="stand">a GDPR 28. cikke szerint · Állapot: 2026. 12. 19.</p>
 
     <div class="note">Jelen szerződés a Felhasználó mint <strong>adatkezelő</strong> és a Szolgáltató mint
       <strong>adatfeldolgozó</strong> között érvényes, amennyiben a Felhasználó az ObjektDexszel harmadik személyek személyes adatait kezeli. A szerződés
@@ -97,7 +97,7 @@
       Adatkezelő: az ObjektDexet használó cég, illetve szervezet („Felhasználó”).</p>
 
     <h2>2. § Tárgy, időtartam, jelleg és cél</h2>
-    <p>A szerződés tárgya az ObjektDex rendelkezésre bocsátása az épületgondnoki, takarítási és zöldterület-karbantartási feladatok dokumentálásához. A Szolgáltató az adatokat kizárólag e szolgáltatás nyújtása céljából kezeli (tárolás, szinkronizálás, megjelenítés, jelentések készítése, ügyféllinkek rendelkezésre bocsátása a Felhasználó kezdeményezésére). Az időtartam megegyezik a használat időtartamával; a felmondásra az ÁSZF irányadó.</p>
+    <p>A szerződés tárgya az ObjektDex rendelkezésre bocsátása az épületgondnoki, takarítási és zöldterület-karbantartási feladatok dokumentálásához. A Szolgáltató az adatokat kizárólag e szolgáltatás nyújtása céljából kezeli (tárolás, szinkronizálás, megjelenítés, jelentések készítése, ügyféllinkek rendelkezésre bocsátása a Felhasználó kezdeményezésére, e-mailes igazolások automatikus küldése a Felhasználó által megadott megrendelőknek; a címzett leiratkozhat). Az időtartam megegyezik a használat időtartamával; a felmondásra az ÁSZF irányadó.</p>
 
     <h2>3. § Az adatok fajtái és az érintettek köre</h2>
     <p>Adatfajták:</p>
@@ -107,16 +107,18 @@
       <li>Helyadatok (egyszeri GPS-bélyegző a rögzítéskor; útvonal-rögzítés csak a Felhasználó által elindított köröknél)</li>
       <li>Fotók (személyeket vagy rendszámokat ábrázolhatnak)</li>
       <li>Az ingatlanokra, megrendelőkre és kapcsolattartókra vonatkozó adatok (név, cím, elérhetőség)</li>
+      <li>Igazolás e-mailben: a Felhasználó által ingatlanonként megadott címzettek e-mail-címei, azok állapota (aktív, leiratkozott, kézbesíthetetlen, spambejelentés), leiratkozási kulcs, az e-mailek száma és időpontja, tartalom nélküli küldési napló (400 nap), valamint a jelentett munkák és hibák listája (90 nap)</li>
     </ul>
     <p>Érintett személyek:</p>
     <ul>
       <li>Az adatkezelő munkavállalói és megbízottjai (épületgondnokság, takarítás, zöldterület-karbantartás, csapattagok)</li>
       <li>A megrendelők kapcsolattartói és helyszíni kapcsolattartók</li>
+      <li>Az igazoló e-mailek címzettjei (a Felhasználó megrendelői, illetve azok munkatársai)</li>
       <li>A fotókon véletlenül látható személyek</li>
     </ul>
 
     <h2>4. § Utasítások</h2>
-    <p>A Szolgáltató az adatokat kizárólag a Felhasználó dokumentált utasítására kezeli. Az utasítások e szerződésből és abból adódnak, ahogyan a Felhasználó az alkalmazás funkcióit használja (pl. ügyféllink létrehozása vagy visszavonása); további utasítások szöveges formában történnek. Ha a Szolgáltató valamely utasítást jogellenesnek tart, erről haladéktalanul tájékoztatja a Felhasználót.</p>
+    <p>A Szolgáltató az adatokat kizárólag a Felhasználó dokumentált utasítására kezeli. Az utasítások e szerződésből és abból adódnak, ahogyan a Felhasználó az alkalmazás funkcióit használja (pl. ügyféllink létrehozása vagy visszavonása, az e-mailes igazolás be- vagy kikapcsolása); további utasítások szöveges formában történnek. Ha a Szolgáltató valamely utasítást jogellenesnek tart, erről haladéktalanul tájékoztatja a Felhasználót.</p>
 
     <h2>5. § A Szolgáltató kötelezettségei</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>A cégek szigorú elkülönítése adatbázisszinten (szervezetenkénti sorszintű biztonsági szabályok); szerepkörök
         (Tulajdonos/Munkatárs) lépcsőzetes jogosultságokkal; bejelentkezés jelszóval, illetve Google-/Apple-fiókkal.</li>
       <li>Fotók privát tárhelyen; hozzáférés csak időben korlátozott, aláírt linkeken keresztül.</li>
-      <li>Ügyféllinkek: csak a link ellenőrző értéke (SHA-256) kerül tárolásra; személyek csak keresztnévvel és a vezetéknév kezdőbetűjével jelennek meg, koordináták nélkül; bármikor visszavonhatók.</li>
+      <li>Ügyféllinkek: csak a link ellenőrző értéke (SHA-256) kerül tárolásra; személyek csak keresztnévvel és a vezetéknév kezdőbetűjével jelennek meg, koordináták nélkül; bármikor visszavonhatók. Kivétel: az „Igazolás e-mailben” linket a szerver maga tárolja, hogy beilleszthesse az e-mailekbe; csak a küldést végző szerverfunkció olvashatja.</li>
+      <li>Igazolás e-mailben: személyek neve, koordináták, megjegyzések és sztornóindoklások nélkül; hibák csak rövidített szöveggel; címzettenként és naponta legfeljebb egy e-mail; leiratkozás egy kattintással, utána a Felhasználó számára zárolva; a kézbesíthetetlen címekre a küldés leáll; a megnyitások és kattintások kiértékelése nélkül (a levélküldő szolgáltatásnál csak anonim összesített számok).</li>
       <li>Az igazolások megváltoztathatatlansága: javítás csak a tulajdonos által megjelölt sztornóként lehetséges; az igazolások a szerver által számított ellenőrző kódot (SHA-256) kapnak; a későbbi módosítások technikailag zárolva vannak.</li>
       <li>Adattakarékosság (pl. nincs helymeghatározás a rögzítésen, illetve egy elindított körön kívül).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>A Felhasználó engedélyezi a következő további adatfeldolgozók igénybevételét:</p>
     <ul>
       <li>Supabase Pte. Ltd., Szingapúr (adatbázis, bejelentkezés, fájltárhely) — tárhely az uniós régióban (Frankfurt am Main), uniós általános adatvédelmi kikötések</li>
-      <li>Brevo (Sendinblue SAS, Franciaország; bejelentkezési, megerősítő és jelszóval kapcsolatos e-mailek küldése) — adatkezelés az EU-ban</li>
+      <li>Brevo (Sendinblue SAS, Franciaország; bejelentkezési, megerősítő és jelszóval kapcsolatos e-mailek, valamint a Felhasználó által megadott címzetteknek szóló igazoló e-mailek küldése) — adatkezelés az EU-ban</li>
       <li>Resend (Plus Five Five, Inc., USA; az esedékességi és havi összesítők e-mailben történő küldése a cég felhasználóinak) — uniós általános adatvédelmi kikötések</li>
       <li>RevenueCat, Inc., USA (vásárlási állapot) — csak álnevesített vásárlási azonosító, munkaadatok nélkül, uniós általános adatvédelmi kikötések</li>
       <li>Cloudflare, Inc., USA (a Dexware időjárás-szerverének szervere/Workere az időjárás-figyeléshez: időjárási lekérdezések, ütemezett időjárásiadat-lekérések) — ingatlanonként csak egy kb. 110 × 110 m-es almező közepe sorszámmal és a cég visszafordíthatatlan ellenőrző értékével (SHA-256), nevek, címek, ingatlan- vagy cégazonosítók nélkül; adatkezelés az adott lekérdezés, illetve futás keretében, uniós általános adatvédelmi kikötések. A hozzárendelést (kb. 1,1 km-es rácsmező, kb. 110 m-es almező, sorszám, ellenőrző érték, az utolsó lekérdezés időpontja; koordináták, nevek, címek és azonosítók nélkül) az időjárás-szerver a Supabase-nél (EU/Frankfurt) lévő adatbázisában tárolja, más ügyfelektől elkülönítve. A törölt vagy szüneteltetett ingatlanok a következő lekéréskor azonnal kiesnek; 30 nap lekérdezés nélkül a szerver a cég összes adatát törli.</li>

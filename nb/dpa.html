@@ -84,7 +84,7 @@
     <p class="translation" role="note">Dette er en oversettelse. Det er <a href="/avv.html" hreflang="de" lang="de">den tyske versjonen</a> som er rettslig bindende.</p>
 
     <h1>Databehandler&shy;avtale (AVV)</h1>
-    <p class="stand">etter GDPR art. 28 · Sist oppdatert: 11.12.2026</p>
+    <p class="stand">etter GDPR art. 28 · Sist oppdatert: 19.12.2026</p>
 
     <div class="note">Denne avtalen gjelder mellom brukeren som <strong>behandlingsansvarlig</strong> og tilbyderen som
       <strong>databehandler</strong>, i den grad brukeren behandler tredjeparters personopplysninger med ObjektDex. Den er
@@ -97,7 +97,7 @@
       Behandlingsansvarlig: bedriften eller organisasjonen som bruker ObjektDex («brukeren»).</p>
 
     <h2>§ 2 Gjenstand, varighet, art og formål</h2>
-    <p>Avtalen gjelder levering av ObjektDex for dokumentasjon av tjenester innen eiendomsdrift, renhold og grøntanleggsvedlikehold. Leverandøren behandler dataene utelukkende for å levere denne tjenesten (lagring, synkronisering, visning, utarbeidelse av rapporter, tilgjengeliggjøring av kundelenker etter initiativ fra brukeren). Varigheten tilsvarer brukstiden; oppsigelse reguleres i vilkårene.</p>
+    <p>Avtalen gjelder levering av ObjektDex for dokumentasjon av tjenester innen eiendomsdrift, renhold og grøntanleggsvedlikehold. Leverandøren behandler dataene utelukkende for å levere denne tjenesten (lagring, synkronisering, visning, utarbeidelse av rapporter, tilgjengeliggjøring av kundelenker etter initiativ fra brukeren, automatisk utsending av dokumentasjon på e-post til oppdragsgivere som brukeren har registrert; mottakeren kan melde seg av). Varigheten tilsvarer brukstiden; oppsigelse reguleres i vilkårene.</p>
 
     <h2>§ 3 Typer personopplysninger og kategorier av registrerte</h2>
     <p>Typer opplysninger:</p>
@@ -107,16 +107,18 @@
       <li>Posisjonsdata (ett enkelt GPS-stempel ved dokumentasjonen; registrering av ruten bare ved runder brukeren selv har startet)</li>
       <li>Bilder (kan vise personer eller kjennemerker)</li>
       <li>Data om eiendommer, oppdragsgivere og kontaktpersoner (navn, adresse, kontakt)</li>
+      <li>Dokumentasjon på e-post: e-postadressene til mottakerne brukeren har registrert per eiendom, statusen deres (aktiv, avmeldt, ikke leverbar, spammelding), avmeldingsnøkkel, antall og tidspunkt for e-postene, utsendelseslogg uten innhold (400 dager) og liste over meldte oppdrag og mangler (90 dager)</li>
     </ul>
     <p>Registrerte:</p>
     <ul>
       <li>Den behandlingsansvarliges ansatte og oppdragstakere (eiendomsdrift, renhold, grøntanleggsvedlikehold, teammedlemmer)</li>
       <li>Kontaktpersoner hos oppdragsgivere og på stedet</li>
+      <li>Mottakere av dokumentasjons-e-postene (brukerens oppdragsgivere eller deres ansatte)</li>
       <li>Personer som tilfeldigvis er avbildet på bilder</li>
     </ul>
 
     <h2>§ 4 Instrukser</h2>
-    <p>Leverandøren behandler dataene bare etter dokumenterte instrukser fra brukeren. Instruksene følger av denne avtalen og av brukerens bruk av appens funksjoner (f.eks. å opprette eller tilbakekalle en kundelenke); andre instrukser gis skriftlig. Mener leverandøren at en instruks er ulovlig, varsler leverandøren brukeren umiddelbart.</p>
+    <p>Leverandøren behandler dataene bare etter dokumenterte instrukser fra brukeren. Instruksene følger av denne avtalen og av brukerens bruk av appens funksjoner (f.eks. å opprette eller tilbakekalle en kundelenke, å slå dokumentasjon på e-post av eller på); andre instrukser gis skriftlig. Mener leverandøren at en instruks er ulovlig, varsler leverandøren brukeren umiddelbart.</p>
 
     <h2>§ 5 Tilbyderens plikter</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>Streng atskillelse av bedriftene på databasenivå (sikkerhetsregler på radnivå per organisasjon); roller
         (eier/medarbeider) med graderte rettigheter; innlogging med passord eller Google-/Apple-konto.</li>
       <li>Bilder i en privat lagring; tilgang bare via signerte, tidsbegrensede lenker.</li>
-      <li>Kundelenker: bare en kontrollverdi (SHA-256) av lenken lagres; personer vises bare med fornavn og forbokstav i etternavnet, uten koordinater; kan når som helst tilbakekalles.</li>
+      <li>Kundelenker: bare en kontrollverdi (SHA-256) av lenken lagres; personer vises bare med fornavn og forbokstav i etternavnet, uten koordinater; kan når som helst tilbakekalles. Unntak: lenken «Dokumentasjon på e-post» lagrer serveren selv, slik at den kan sette den inn i e-postene; bare serverfunksjonen for utsendingen kan lese den.</li>
+      <li>Dokumentasjon på e-post: uten navn på personer, koordinater, notater og begrunnelser for annulleringer; mangler bare med forkortet tekst; høyst én e-post per mottaker og dag; avmelding med ett klikk, deretter sperret for brukeren; adresser som ikke kan leveres til, stoppes; ingen analyse av åpninger og klikk (hos utsendingstjenesten bare anonyme totaltall).</li>
       <li>Uforanderlig dokumentasjon: rettelser bare som merkede annulleringer fra eieren; dokumentasjonen får en kontrollkode beregnet av serveren (SHA-256); endringer i ettertid er teknisk sperret.</li>
       <li>Dataminimering (f.eks. ingen posisjonsbestemmelse utenom dokumentasjonen eller en startet runde).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>Brukeren godkjenner bruken av følgende underdatabehandlere:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapore (database, innlogging, fillagring) — drift i EU-regionen (Frankfurt am Main), EUs standard personvernbestemmelser</li>
-      <li>Brevo (Sendinblue SAS, Frankrike; utsending av e-post for innlogging, bekreftelse og passord) — behandling i EU</li>
+      <li>Brevo (Sendinblue SAS, Frankrike; sending av innloggings-, bekreftelses- og passord-e-poster samt dokumentasjons-e-postene til mottakerne som brukeren har registrert) — behandling i EU</li>
       <li>Resend (Plus Five Five, Inc., USA; sending av forfalls- og månedsoversiktene på e-post til bedriftens brukere) — EUs standard personvernbestemmelser</li>
       <li>RevenueCat, Inc., USA (kjøpsstatus) — bare en pseudonymisert kjøpsidentifikator, ingen oppdragsdata, EUs standard personvernbestemmelser</li>
       <li>Cloudflare, Inc., USA (server/Worker for Dexwares værserver for værguiden: værforespørsler, planlagte hentinger av værdata) — per eiendom bare midtpunktet i en delcelle på ca. 110 × 110 m med løpenummer og en ikke-reversibel kontrollverdi (SHA-256) for bedriften, uten navn, adresser, eiendoms- eller bedriftsidentifikatorer; behandling innenfor den aktuelle forespørselen eller kjøringen, EUs standard personvernbestemmelser. Værserveren lagrer koblingen (rutenettcelle på ca. 1,1 km, delcelle på ca. 110 m, nummer, kontrollverdi, tidspunkt for siste forespørsel; ingen koordinater, navn, adresser eller identifikatorer) i sin database hos Supabase (EU/Frankfurt), atskilt fra andre kunder. Eiendommer som er slettet eller satt på pause, faller bort umiddelbart ved neste henting; etter 30 dager uten forespørsel sletter serveren alle bedriftens data.</li>

@@ -84,7 +84,7 @@
     <p class="translation" role="note">Detta är en översättning. Juridiskt gäller <a href="/avv.html" hreflang="de" lang="de">den tyska versionen</a>.</p>
 
     <h1>Personuppgifts&shy;biträdes&shy;avtal (PUB-avtal)</h1>
-    <p class="stand">enligt art. 28 GDPR · Senast uppdaterad: 11.12.2026</p>
+    <p class="stand">enligt art. 28 GDPR · Senast uppdaterad: 19.12.2026</p>
 
     <div class="note">Detta avtal gäller mellan användaren som <strong>personuppgiftsansvarig</strong> och leverantören som
       <strong>personuppgiftsbiträde</strong>, i den mån användaren med ObjektDex behandlar personuppgifter om tredje part. Det utgör
@@ -97,7 +97,7 @@
       Personuppgiftsansvarig: det företag eller den organisation som använder ObjektDex (”användaren”).</p>
 
     <h2>§ 2 Föremål, varaktighet, art och ändamål</h2>
-    <p>Avtalet avser tillhandahållandet av ObjektDex för dokumentation av tjänster inom fastighetsskötsel, städning och grönyteskötsel. Leverantören behandlar uppgifterna uteslutande för att tillhandahålla denna tjänst (lagring, synkronisering, visning, framtagning av rapporter, tillhandahållande av kundlänkar på användarens initiativ). Löptiden motsvarar användningstiden; uppsägning regleras i villkoren.</p>
+    <p>Avtalet avser tillhandahållandet av ObjektDex för dokumentation av tjänster inom fastighetsskötsel, städning och grönyteskötsel. Leverantören behandlar uppgifterna uteslutande för att tillhandahålla denna tjänst (lagring, synkronisering, visning, framtagning av rapporter, tillhandahållande av kundlänkar på användarens initiativ, automatiskt utskick av rapporter via e-post till uppdragsgivare som användaren har angett; mottagaren kan avregistrera sig). Löptiden motsvarar användningstiden; uppsägning regleras i villkoren.</p>
 
     <h2>§ 3 Typ av personuppgifter och kategorier av registrerade</h2>
     <p>Typer av uppgifter:</p>
@@ -107,16 +107,18 @@
       <li>Platsuppgifter (en enstaka GPS-stämpel vid dokumentationen; inspelning av rutten endast vid rundor som användaren själv har startat)</li>
       <li>Foton (kan visa personer eller registreringsskyltar)</li>
       <li>Uppgifter om fastigheter, uppdragsgivare och kontaktpersoner (namn, adress, kontakt)</li>
+      <li>Rapport via e-post: e-postadresser till de mottagare som användaren har angett per fastighet, deras status (aktiv, avregistrerad, kan inte levereras, skräppostanmälan), avregistreringsnyckel, antal och tidpunkt för mejlen, utskickslogg utan innehåll (400 dagar) och lista över rapporterade insatser och brister (90 dagar)</li>
     </ul>
     <p>Registrerade:</p>
     <ul>
       <li>Den personuppgiftsansvariges medarbetare och uppdragstagare (fastighetsskötsel, städning, grönyteskötsel, teammedlemmar)</li>
       <li>Kontaktpersoner hos uppdragsgivare och på plats</li>
+      <li>Mottagare av rapportmejlen (användarens uppdragsgivare respektive deras medarbetare)</li>
       <li>Personer som av en slump syns på foton</li>
     </ul>
 
     <h2>§ 4 Instruktioner</h2>
-    <p>Leverantören behandlar uppgifterna endast enligt användarens dokumenterade instruktioner. Instruktionerna framgår av detta avtal och av användarens användning av appens funktioner (t.ex. att skapa eller återkalla en kundlänk); övriga instruktioner ges i textform. Om leverantören anser att en instruktion är olaglig informerar leverantören användaren omedelbart.</p>
+    <p>Leverantören behandlar uppgifterna endast enligt användarens dokumenterade instruktioner. Instruktionerna framgår av detta avtal och av användarens användning av appens funktioner (t.ex. att skapa eller återkalla en kundlänk, att slå på eller av rapporten via e-post); övriga instruktioner ges i textform. Om leverantören anser att en instruktion är olaglig informerar leverantören användaren omedelbart.</p>
 
     <h2>§ 5 Leverantörens skyldigheter</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>Strikt åtskillnad mellan företagen på databasnivå (säkerhetsregler på radnivå per organisation); roller
         (ägare/medarbetare) med graderade behörigheter; inloggning med lösenord respektive Google-/Apple-konto.</li>
       <li>Foton i en privat lagring; åtkomst endast via signerade, tidsbegränsade länkar.</li>
-      <li>Kundlänkar: endast ett kontrollvärde (SHA-256) av länken sparas; personer visas endast med förnamn och efternamnets initial, utan koordinater; kan när som helst återkallas.</li>
+      <li>Kundlänkar: endast ett kontrollvärde (SHA-256) av länken sparas; personer visas endast med förnamn och efternamnets initial, utan koordinater; kan när som helst återkallas. Undantag: länken ”Rapport via e-post” sparar servern själv så att den kan sätta in den i mejlen; endast serverfunktionen för utskicket kan läsa den.</li>
+      <li>Rapport via e-post: utan namn på personer, koordinater, anteckningar och motiveringar till makuleringar; brister endast med förkortad text; högst ett mejl per mottagare och dag; avregistrering med ett klick, därefter spärrad för användaren; adresser som inte kan levereras till stoppas; ingen analys av öppningar och klick (hos utskickstjänsten endast anonyma totalsummor).</li>
       <li>Rapporternas oföränderlighet: rättelser endast som markerade annulleringar av ägaren; rapporterna får en verifieringskod som beräknas av servern (SHA-256); ändringar i efterhand är tekniskt spärrade.</li>
       <li>Uppgiftsminimering (t.ex. ingen positionsbestämning utanför dokumentationen respektive en startad runda).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>Användaren godkänner att följande underbiträden anlitas:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapore (databas, inloggning, fillagring) – drift i EU-regionen (Frankfurt am Main), EU:s standardavtalsklausuler</li>
-      <li>Brevo (Sendinblue SAS, Frankrike; utskick av e-post för inloggning, bekräftelse och lösenord) – behandling inom EU</li>
+      <li>Brevo (Sendinblue SAS, Frankrike; utskick av inloggnings-, bekräftelse- och lösenordsmejl samt av rapportmejlen till de mottagare som användaren har angett) — behandling i EU</li>
       <li>Resend (Plus Five Five, Inc., USA; utskick av förfallo- och månadsöversikterna per e-post till företagets användare) — EU:s standardavtalsklausuler</li>
       <li>RevenueCat, Inc., USA (köpstatus) – endast ett pseudonymiserat köp-id, inga insatsuppgifter, EU:s standardavtalsklausuler</li>
       <li>Cloudflare, Inc., USA (server/Worker för Dexwares väderserver för väderguiden: väderförfrågningar, schemalagda hämtningar av väderdata) – per fastighet endast mittpunkten i en delruta på cirka 110 × 110 m med löpnummer och ett icke-reversibelt kontrollvärde (SHA-256) för företaget, utan namn, adresser, fastighets- eller företags-id:n; behandling inom ramen för respektive förfrågan eller körning, EU:s standardavtalsklausuler. Väderservern sparar kopplingen (rutnätsruta på cirka 1,1 km, delruta på cirka 110 m, nummer, kontrollvärde, tidpunkt för den senaste förfrågan; inga koordinater, namn, adresser eller id:n) i sin databas hos Supabase (EU/Frankfurt), åtskilt från andra kunder. Raderade eller pausade fastigheter försvinner omedelbart vid nästa hämtning; efter 30 dagar utan förfrågan raderar servern alla företagets uppgifter.</li>

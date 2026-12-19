@@ -84,7 +84,7 @@
     <p class="translation" role="note">Toto je překlad. Právně závazné je <a href="/avv.html" hreflang="de" lang="de">německé znění</a>.</p>
 
     <h1>Smlouva o zpracování osobních údajů (AVV)</h1>
-    <p class="stand">podle čl. 28 GDPR · Stav: 11. 12. 2026</p>
+    <p class="stand">podle čl. 28 GDPR · Stav: 19. 12. 2026</p>
 
     <div class="note">Tato smlouva platí mezi uživatelem jako <strong>správcem</strong> a poskytovatelem jako
       <strong>zpracovatelem</strong>, pokud uživatel pomocí ObjektDex zpracovává osobní údaje třetích osob. Je
@@ -97,7 +97,7 @@
       Správce: firma, resp. organizace, která používá ObjektDex („uživatel“).</p>
 
     <h2>§ 2 Předmět, doba trvání, povaha a účel</h2>
-    <p>Předmětem je poskytování ObjektDex pro dokumentaci služeb v oblasti správy a údržby objektů, úklidu a péče o zeleň. Poskytovatel zpracovává údaje výhradně za účelem poskytování této služby (ukládání, synchronizace, zobrazování, vytváření zpráv, poskytování zákaznických odkazů na pokyn uživatele). Doba trvání odpovídá době užívání; výpověď se řídí obchodními podmínkami.</p>
+    <p>Předmětem je poskytování ObjektDex pro dokumentaci služeb v oblasti správy a údržby objektů, úklidu a péče o zeleň. Poskytovatel zpracovává údaje výhradně za účelem poskytování této služby (ukládání, synchronizace, zobrazování, vytváření zpráv, poskytování zákaznických odkazů na pokyn uživatele, automatické zasílání dokladů e-mailem zákazníkům zadaným uživatelem; příjemce se může odhlásit). Doba trvání odpovídá době užívání; výpověď se řídí obchodními podmínkami.</p>
 
     <h2>§ 3 Druh údajů a okruh subjektů údajů</h2>
     <p>Druhy údajů:</p>
@@ -107,16 +107,18 @@
       <li>Údaje o poloze (jednorázové razítko GPS při zaznamenání; záznam trasy pouze u obchůzek spuštěných samotným uživatelem)</li>
       <li>Fotografie (mohou zobrazovat osoby nebo registrační značky)</li>
       <li>Údaje o objektech, zákaznících a kontaktních osobách (jméno, adresa, kontakt)</li>
+      <li>Doklad e-mailem: e-mailové adresy příjemců zadaných uživatelem pro každý objekt, jejich stav (aktivní, odhlášený, nedoručitelný, nahlášení spamu), klíč pro odhlášení, počet a čas e-mailů, protokol odesílání bez obsahu (400 dnů) a seznam nahlášených zásahů a závad (90 dnů)</li>
     </ul>
     <p>Subjekty údajů:</p>
     <ul>
       <li>Zaměstnanci a pověřené osoby správce (správa a údržba objektů, úklid, péče o zeleň, členové týmu)</li>
       <li>Kontaktní osoby zákazníků a na místě</li>
+      <li>Příjemci e-mailů s doklady (zákazníci uživatele, resp. jejich pracovníci)</li>
       <li>Osoby náhodně zachycené na fotografiích</li>
     </ul>
 
     <h2>§ 4 Pokyny</h2>
-    <p>Poskytovatel zpracovává údaje pouze na základě doložených pokynů uživatele. Pokyny vyplývají z této smlouvy a z používání funkcí aplikace uživatelem (např. vytvoření nebo zrušení zákaznického odkazu); další pokyny se udělují v textové podobě. Považuje-li poskytovatel pokyn za protiprávní, neprodleně o tom uživatele informuje.</p>
+    <p>Poskytovatel zpracovává údaje pouze na základě doložených pokynů uživatele. Pokyny vyplývají z této smlouvy a z používání funkcí aplikace uživatelem (např. vytvoření nebo zrušení zákaznického odkazu, zapnutí nebo vypnutí dokladu e-mailem); další pokyny se udělují v textové podobě. Považuje-li poskytovatel pokyn za protiprávní, neprodleně o tom uživatele informuje.</p>
 
     <h2>§ 5 Povinnosti poskytovatele</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>Striktní oddělení firem na úrovni databáze (pravidla zabezpečení na úrovni řádků pro každou organizaci); role
         (majitel/člen týmu) s odstupňovanými právy; přihlášení heslem, resp. účtem Google/Apple.</li>
       <li>Fotografie v soukromém úložišti; přístup pouze přes časově omezené podepsané odkazy.</li>
-      <li>Zákaznické odkazy: ukládá se pouze kontrolní hodnota (SHA-256) odkazu; osoby se zobrazují pouze s křestním jménem a počátečním písmenem příjmení, bez souřadnic; kdykoli odvolatelné.</li>
+      <li>Zákaznické odkazy: ukládá se pouze kontrolní hodnota (SHA-256) odkazu; osoby se zobrazují pouze s křestním jménem a počátečním písmenem příjmení, bez souřadnic; kdykoli odvolatelné. Výjimka: odkaz „Doklad e-mailem“ si server ukládá sám, aby ho mohl vkládat do e-mailů; číst ho může jen serverová funkce pro odesílání.</li>
+      <li>Doklad e-mailem: bez jmen osob, souřadnic, poznámek a zdůvodnění storna; závady jen se zkráceným textem; nejvýše jeden e-mail na příjemce a den; odhlášení jedním kliknutím, poté pro uživatele zablokováno; zasílání na nedoručitelné adresy se zastaví; žádné vyhodnocování otevření a kliknutí (u rozesílací služby jen anonymní souhrnné počty).</li>
       <li>Neměnnost dokladů: opravy pouze jako označená storna provedená majitelem; doklady dostávají ověřovací kód vypočtený serverem (SHA-256); pozdější změny jsou technicky zablokovány.</li>
       <li>Minimalizace údajů (např. žádné určování polohy mimo zaznamenávání, resp. spuštěnou obchůzku).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>Uživatel schvaluje zapojení těchto dalších zpracovatelů:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapur (databáze, přihlašování, úložiště souborů) — hosting v regionu EU (Frankfurt nad Mohanem), standardní smluvní doložky EU</li>
-      <li>Brevo (Sendinblue SAS, Francie; odesílání e-mailů k přihlášení, potvrzení a heslu) — zpracování v EU</li>
+      <li>Brevo (Sendinblue SAS, Francie; odesílání přihlašovacích a potvrzovacích e-mailů a e-mailů k heslu a také e-mailů s doklady příjemcům uloženým uživatelem) — zpracování v EU</li>
       <li>Resend (Plus Five Five, Inc., USA; zasílání přehledů termínů a měsíčních přehledů e-mailem uživatelům firmy) — standardní smluvní doložky EU</li>
       <li>RevenueCat, Inc., USA (stav nákupu) — pouze pseudonymní identifikátor nákupu, žádné údaje o zásazích, standardní smluvní doložky EU</li>
       <li>Cloudflare, Inc., USA (server/Worker meteorologického serveru Dexware pro průvodce počasím: dotazy na počasí, časově řízená stahování údajů o počasí) — pro každý objekt pouze střed dílčího pole o velikosti asi 110 × 110 m s pořadovým číslem a nevratnou kontrolní hodnotou (SHA-256) firmy, bez jmen, adres, identifikátorů objektů nebo firmy; zpracování v rámci příslušného dotazu, resp. běhu, standardní smluvní doložky EU. Přiřazení (buňka mřížky asi 1,1 km, dílčí pole asi 110 m, číslo, kontrolní hodnota, čas posledního dotazu; žádné souřadnice, jména, adresy ani identifikátory) ukládá meteorologický server ve své databázi u Supabase (EU/Frankfurt), odděleně od ostatních zákazníků. Smazané nebo pozastavené objekty při příštím stažení okamžitě odpadnou; po 30 dnech bez dotazu smaže všechny údaje firmy.</li>

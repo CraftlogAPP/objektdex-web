@@ -84,7 +84,7 @@
     <p class="translation" role="note">Aceasta este o traducere. Din punct de vedere juridic, prevalează <a href="/avv.html" hreflang="de" lang="de">versiunea în limba germană</a>.</p>
 
     <h1>Contract privind prelucrarea datelor de către persoana împuternicită de operator (AVV)</h1>
-    <p class="stand">conform art. 28 din RGPD · Actualizat: 11.12.2026</p>
+    <p class="stand">conform art. 28 din RGPD · Actualizat: 19.12.2026</p>
 
     <div class="note">Acest contract se aplică între utilizator, în calitate de <strong>operator</strong>, și furnizor, în calitate de
       <strong>persoană împuternicită de operator</strong>, în măsura în care utilizatorul prelucrează cu ObjektDex date cu caracter personal ale unor terți. Acesta
@@ -97,7 +97,7 @@
       Operator: firma, respectiv organizația care utilizează ObjektDex („utilizatorul”).</p>
 
     <h2>§ 2 Obiectul, durata, natura și scopul</h2>
-    <p>Obiectul îl constituie punerea la dispoziție a ObjektDex pentru documentarea serviciilor de administrare și întreținere a clădirilor, curățenie și întreținere a spațiilor verzi. Furnizorul prelucrează datele exclusiv pentru prestarea acestui serviciu (stocare, sincronizare, afișare, crearea de rapoarte, punerea la dispoziție a linkurilor pentru client la inițiativa utilizatorului). Durata corespunde perioadei de utilizare; rezilierea este reglementată de Termeni.</p>
+    <p>Obiectul îl constituie punerea la dispoziție a ObjektDex pentru documentarea serviciilor de administrare și întreținere a clădirilor, curățenie și întreținere a spațiilor verzi. Furnizorul prelucrează datele exclusiv pentru prestarea acestui serviciu (stocare, sincronizare, afișare, crearea de rapoarte, punerea la dispoziție a linkurilor pentru client la inițiativa utilizatorului, trimiterea automată a dovezilor prin e-mail către clienții înregistrați de utilizator; destinatarul se poate dezabona). Durata corespunde perioadei de utilizare; rezilierea este reglementată de Termeni.</p>
 
     <h2>§ 3 Tipul datelor și categoriile de persoane vizate</h2>
     <p>Tipuri de date:</p>
@@ -107,16 +107,18 @@
       <li>Date de localizare (ștampilă GPS unică la documentare; înregistrarea traseului numai la turele pornite chiar de utilizator)</li>
       <li>Fotografii (pot înfățișa persoane sau numere de înmatriculare)</li>
       <li>Informații despre obiective, clienți și persoane de contact (nume, adresă, contact)</li>
+      <li>Dovada prin e-mail: adresele de e-mail ale destinatarilor înregistrați de utilizator pentru fiecare obiectiv, starea acestora (activă, dezabonată, nelivrabilă, raportare ca spam), cheia de dezabonare, numărul și momentul e-mailurilor, jurnalul de expediere fără conținut (400 de zile) și lista intervențiilor și defectelor raportate (90 de zile)</li>
     </ul>
     <p>Persoane vizate:</p>
     <ul>
       <li>Angajații și împuterniciții operatorului (administrarea clădirilor, curățenie, întreținerea spațiilor verzi, membrii echipei)</li>
       <li>Persoanele de contact ale clienților și de la fața locului</li>
+      <li>Destinatarii e-mailurilor cu dovezi (clienții utilizatorului, respectiv angajații acestora)</li>
       <li>Persoanele care apar întâmplător în fotografii</li>
     </ul>
 
     <h2>§ 4 Instrucțiuni</h2>
-    <p>Furnizorul prelucrează datele numai pe baza instrucțiunilor documentate ale utilizatorului. Instrucțiunile rezultă din prezentul contract și din utilizarea de către utilizator a funcțiilor aplicației (de ex. crearea sau revocarea unui link pentru client); alte instrucțiuni se dau în formă text. Dacă furnizorul consideră că o instrucțiune este ilegală, îl informează imediat pe utilizator.</p>
+    <p>Furnizorul prelucrează datele numai pe baza instrucțiunilor documentate ale utilizatorului. Instrucțiunile rezultă din prezentul contract și din utilizarea de către utilizator a funcțiilor aplicației (de ex. crearea sau revocarea unui link pentru client, activarea sau dezactivarea dovezii prin e-mail); alte instrucțiuni se dau în formă text. Dacă furnizorul consideră că o instrucțiune este ilegală, îl informează imediat pe utilizator.</p>
 
     <h2>§ 5 Obligațiile furnizorului</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>Separarea strictă a firmelor la nivelul bazei de date (reguli de securitate la nivel de rând pentru fiecare organizație); roluri
         (Proprietar/Angajat) cu drepturi diferențiate; autentificare cu parolă, respectiv cu cont Google/Apple.</li>
       <li>Fotografii într-un spațiu de stocare privat; acces numai prin linkuri semnate, limitate în timp.</li>
-      <li>Linkuri pentru client: se stochează numai o valoare de verificare (SHA-256) a linkului; persoanele sunt afișate numai cu prenumele și inițiala numelui, fără coordonate; revocabile oricând.</li>
+      <li>Linkuri pentru client: se stochează numai o valoare de verificare (SHA-256) a linkului; persoanele sunt afișate numai cu prenumele și inițiala numelui, fără coordonate; revocabile oricând. Excepție: linkul „Dovada prin e-mail” este stocat de server însuși pentru a-l putea include în e-mailuri; îl poate citi numai funcția de server pentru expediere.</li>
+      <li>Dovada prin e-mail: fără nume de persoane, coordonate, note și motive ale anulării; defecte numai cu text scurtat; cel mult un e-mail pe destinatar și zi; dezabonare cu un clic, după care este blocată pentru utilizator; adresele nelivrabile sunt oprite; fără analiza deschiderilor și a clicurilor (la serviciul de expediere doar totaluri anonime).</li>
       <li>Imuabilitatea dovezilor: corecturi numai sub formă de anulări marcate, efectuate de proprietar; dovezile primesc un cod de verificare calculat de server (SHA-256); modificările ulterioare sunt blocate tehnic.</li>
       <li>Minimizarea datelor (de ex. nicio localizare în afara documentării, respectiv a unei ture pornite).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>Utilizatorul autorizează recurgerea la următoarele alte persoane împuternicite de operator:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapore (bază de date, conectare, stocare de fișiere) — găzduire în regiunea UE (Frankfurt pe Main), clauzele contractuale standard ale UE</li>
-      <li>Brevo (Sendinblue SAS, Franța; trimiterea e-mailurilor de conectare, confirmare și parolă) — prelucrare în UE</li>
+      <li>Brevo (Sendinblue SAS, Franța; trimiterea e-mailurilor de conectare, de confirmare și de parolă, precum și a e-mailurilor cu dovezi către destinatarii înregistrați de utilizator) — prelucrare în UE</li>
       <li>Resend (Plus Five Five, Inc., SUA; trimiterea prin e-mail a rezumatelor privind scadențele și a rezumatelor lunare către utilizatorii firmei) — clauzele contractuale standard ale UE</li>
       <li>RevenueCat, Inc., SUA (statutul achizițiilor) — doar un identificator de achiziție pseudonimizat, fără date ale intervențiilor, clauzele contractuale standard ale UE</li>
       <li>Cloudflare, Inc., SUA (server/Worker al serverului meteo Dexware pentru ghidul meteo: interogări meteo, preluări programate de date meteo) — pentru fiecare obiectiv doar centrul unei subcelule de aproximativ 110 × 110 m, cu un număr de ordine și o valoare de verificare ireversibilă (SHA-256) a firmei, fără nume, adrese, identificatori de obiective sau de firmă; prelucrare în cadrul interogării, respectiv al rulării respective, clauzele contractuale standard ale UE. Serverul meteo stochează asocierea (celulă de rețea de aproximativ 1,1 km, subcelulă de aproximativ 110 m, număr, valoare de verificare, momentul ultimei interogări; fără coordonate, nume, adrese sau identificatori) în baza sa de date la Supabase (UE/Frankfurt), separat de alți clienți. Obiectivele șterse sau suspendate dispar imediat la următoarea preluare; după 30 de zile fără interogare, serverul șterge toate datele firmei.</li>

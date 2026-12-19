@@ -84,7 +84,7 @@
     <p class="translation" role="note">To jest tłumaczenie. Prawnie wiążąca jest <a href="/avv.html" hreflang="de" lang="de">wersja niemiecka</a>.</p>
 
     <h1>Umowa powierzenia przetwarzania danych osobowych (AVV)</h1>
-    <p class="stand">zgodnie z art. 28 RODO · Stan na: 11.12.2026</p>
+    <p class="stand">zgodnie z art. 28 RODO · Stan na: 19.12.2026</p>
 
     <div class="note">Niniejsza umowa obowiązuje między użytkownikiem jako <strong>administratorem</strong> a usługodawcą jako
       <strong>podmiotem przetwarzającym</strong>, o ile użytkownik przetwarza za pomocą ObjektDex dane osobowe osób trzecich. Stanowi ona
@@ -97,7 +97,7 @@
       Administrator: firma lub organizacja, która korzysta z ObjektDex („użytkownik”).</p>
 
     <h2>§ 2 Przedmiot, czas trwania, charakter i cel</h2>
-    <p>Przedmiotem jest udostępnienie ObjektDex do dokumentowania usług w zakresie obsługi nieruchomości, sprzątania i pielęgnacji terenów zielonych. Usługodawca przetwarza dane wyłącznie w celu świadczenia tej usługi (zapisywanie, synchronizacja, wyświetlanie, tworzenie raportów, udostępnianie linków dla klienta na polecenie użytkownika). Czas trwania odpowiada okresowi korzystania; wypowiedzenie reguluje Regulamin.</p>
+    <p>Przedmiotem jest udostępnienie ObjektDex do dokumentowania usług w zakresie obsługi nieruchomości, sprzątania i pielęgnacji terenów zielonych. Usługodawca przetwarza dane wyłącznie w celu świadczenia tej usługi (zapisywanie, synchronizacja, wyświetlanie, tworzenie raportów, udostępnianie linków dla klienta na polecenie użytkownika, automatyczna wysyłka raportów e-mailem do klientów wskazanych przez użytkownika; odbiorca może zrezygnować). Czas trwania odpowiada okresowi korzystania; wypowiedzenie reguluje Regulamin.</p>
 
     <h2>§ 3 Rodzaj danych i kategorie osób, których dane dotyczą</h2>
     <p>Rodzaje danych:</p>
@@ -107,16 +107,18 @@
       <li>Dane lokalizacyjne (jednorazowy stempel GPS przy dokumentowaniu; zapis trasy tylko przy obchodach uruchomionych samodzielnie)</li>
       <li>Zdjęcia (mogą przedstawiać osoby lub tablice rejestracyjne)</li>
       <li>Informacje o obiektach, klientach i osobach kontaktowych (imię i nazwisko lub nazwa, adres, kontakt)</li>
+      <li>Raport e-mailem: adresy e-mail odbiorców wskazanych przez użytkownika dla każdego obiektu, ich status (aktywny, wypisany, niedoręczalny, zgłoszenie spamu), klucz rezygnacji, liczba i czas e-maili, dziennik wysyłki bez treści (400 dni) oraz lista zgłoszonych zleceń i usterek (90 dni)</li>
     </ul>
     <p>Osoby, których dane dotyczą:</p>
     <ul>
       <li>Pracownicy i zleceniobiorcy administratora (obsługa nieruchomości, sprzątanie, pielęgnacja terenów zielonych, członkowie zespołu)</li>
       <li>Osoby kontaktowe klientów i na miejscu</li>
+      <li>Odbiorcy e-maili z raportami (klienci użytkownika lub ich pracownicy)</li>
       <li>Osoby przypadkowo uwiecznione na zdjęciach</li>
     </ul>
 
     <h2>§ 4 Polecenia</h2>
-    <p>Usługodawca przetwarza dane wyłącznie na udokumentowane polecenie użytkownika. Polecenia wynikają z niniejszej umowy oraz z korzystania przez użytkownika z funkcji aplikacji (np. utworzenia lub cofnięcia linku dla klienta); dalsze polecenia są wydawane w formie tekstowej. Jeżeli usługodawca uzna polecenie za niezgodne z prawem, niezwłocznie informuje o tym użytkownika.</p>
+    <p>Usługodawca przetwarza dane wyłącznie na udokumentowane polecenie użytkownika. Polecenia wynikają z niniejszej umowy oraz z korzystania przez użytkownika z funkcji aplikacji (np. utworzenia lub cofnięcia linku dla klienta, włączenia lub wyłączenia raportu e-mailem); dalsze polecenia są wydawane w formie tekstowej. Jeżeli usługodawca uzna polecenie za niezgodne z prawem, niezwłocznie informuje o tym użytkownika.</p>
 
     <h2>§ 5 Obowiązki usługodawcy</h2>
     <ul>
@@ -136,7 +138,8 @@
       <li>Ścisłe oddzielenie firm na poziomie bazy danych (reguły bezpieczeństwa na poziomie wierszy dla każdej organizacji); role
         (właściciel/pracownik) ze stopniowanymi uprawnieniami; logowanie hasłem lub kontem Google/Apple.</li>
       <li>Zdjęcia w prywatnym magazynie; dostęp wyłącznie przez podpisane linki o ograniczonym czasie ważności.</li>
-      <li>Linki dla klienta: zapisywana jest wyłącznie wartość kontrolna (SHA-256) linku; osoby są wyświetlane tylko z imieniem i pierwszą literą nazwiska, bez współrzędnych; możliwość cofnięcia w każdej chwili.</li>
+      <li>Linki dla klienta: zapisywana jest wyłącznie wartość kontrolna (SHA-256) linku; osoby są wyświetlane tylko z imieniem i pierwszą literą nazwiska, bez współrzędnych; możliwość cofnięcia w każdej chwili. Wyjątek: link „Raport e-mailem” serwer zapisuje sam, aby móc umieszczać go w e-mailach; odczytać go może tylko funkcja serwerowa odpowiedzialna za wysyłkę.</li>
+      <li>Raport e-mailem: bez nazwisk osób, współrzędnych, notatek i uzasadnień anulowania; usterki tylko ze skróconym tekstem; najwyżej jeden e-mail na odbiorcę dziennie; rezygnacja jednym kliknięciem, potem blokada dla użytkownika; wysyłka na adresy niedoręczalne jest wstrzymywana; brak analizy otwarć i kliknięć (w usłudze wysyłkowej tylko anonimowe liczby łączne).</li>
       <li>Niezmienność raportów: korekty wyłącznie jako oznaczone anulowania dokonywane przez właściciela; raporty otrzymują kod weryfikacyjny obliczany przez serwer (SHA-256); późniejsze zmiany są technicznie zablokowane.</li>
       <li>Minimalizacja danych (np. brak lokalizacji poza dokumentowaniem lub uruchomionym obchodem).</li>
     </ul>
@@ -145,7 +148,7 @@
     <p>Użytkownik wyraża zgodę na korzystanie z usług następujących dalszych podmiotów przetwarzających:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapur (baza danych, logowanie, magazyn plików) – hosting w regionie UE (Frankfurt nad Menem), standardowe klauzule umowne UE</li>
-      <li>Brevo (Sendinblue SAS, Francja; wysyłka e-maili logowania, potwierdzenia i hasła) – przetwarzanie w UE</li>
+      <li>Brevo (Sendinblue SAS, Francja; wysyłka e-maili dotyczących logowania, potwierdzenia i hasła oraz e-maili z raportami do odbiorców wskazanych przez użytkownika) — przetwarzanie w UE</li>
       <li>Resend (Plus Five Five, Inc., USA; wysyłka e-mailem zestawień terminów i podsumowań miesięcznych do użytkowników firmy) — standardowe klauzule umowne UE</li>
       <li>RevenueCat, Inc., USA (status zakupu) – wyłącznie pseudonimowy identyfikator zakupu, bez danych zleceń, standardowe klauzule umowne UE</li>
       <li>Cloudflare, Inc., USA (serwer/Worker serwera pogodowego Dexware dla przewodnika pogodowego: zapytania pogodowe, zaplanowane pobieranie danych pogodowych) – dla każdego obiektu wyłącznie środek pola cząstkowego o wymiarach ok. 110 × 110 m z numerem porządkowym i nieodwracalną wartością kontrolną (SHA-256) firmy, bez nazw, adresów, identyfikatorów obiektów lub firmy; przetwarzanie w ramach danego zapytania lub przebiegu, standardowe klauzule umowne UE. Przyporządkowanie (komórka siatki ok. 1,1 km, pole cząstkowe ok. 110 m, numer, wartość kontrolna, czas ostatniego zapytania; bez współrzędnych, nazw, adresów i identyfikatorów) serwer pogodowy zapisuje w swojej bazie danych w Supabase (UE/Frankfurt), oddzielnie od innych klientów. Usunięte lub wstrzymane obiekty wypadają natychmiast przy następnym pobraniu; po 30 dniach bez zapytania serwer usuwa wszystkie dane firmy.</li>

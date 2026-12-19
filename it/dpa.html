@@ -84,7 +84,7 @@
     <p class="translation" role="note">Questa è una traduzione. Ai fini legali fa fede <a href="/avv.html" hreflang="de" lang="de">la versione tedesca</a>.</p>
 
     <h1>Accordo sul trattamento dei dati (AVV)</h1>
-    <p class="stand">ai sensi dell’art. 28 GDPR · Aggiornamento: 11/12/2026</p>
+    <p class="stand">ai sensi dell’art. 28 GDPR · Aggiornamento: 19/12/2026</p>
 
     <div class="note">Il presente accordo si applica tra l’utente in qualità di <strong>titolare del trattamento</strong> e il Fornitore in qualità di
       <strong>responsabile del trattamento</strong>, nella misura in cui l’utente tratta con ObjektDex dati personali di terzi. Esso è
@@ -97,7 +97,7 @@
       Titolare del trattamento: l’azienda o l’organizzazione che utilizza ObjektDex («utente»).</p>
 
     <h2>§ 2 Oggetto, durata, natura e finalità</h2>
-    <p>Oggetto è la messa a disposizione di ObjektDex per la documentazione dei servizi di custodia di immobili, pulizia e manutenzione del verde. Il Fornitore tratta i dati esclusivamente per l’erogazione di tale servizio (memorizzazione, sincronizzazione, visualizzazione, creazione di report, messa a disposizione di link cliente su iniziativa dell’utente). La durata corrisponde al periodo di utilizzo; la disdetta è disciplinata dalle CGC.</p>
+    <p>Oggetto è la messa a disposizione di ObjektDex per la documentazione dei servizi di custodia di immobili, pulizia e manutenzione del verde. Il Fornitore tratta i dati esclusivamente per l’erogazione di tale servizio (memorizzazione, sincronizzazione, visualizzazione, creazione di report, messa a disposizione di link cliente su iniziativa dell’utente, invio automatico di registri via e-mail ai clienti indicati dall’utente; il destinatario può disiscriversi). La durata corrisponde al periodo di utilizzo; la disdetta è disciplinata dalle CGC.</p>
 
     <h2>§ 3 Tipo di dati e categorie di interessati</h2>
     <p>Tipi di dati:</p>
@@ -107,16 +107,18 @@
       <li>Dati di posizione (timbro GPS una tantum al momento della registrazione; registrazione del percorso solo per i giri avviati dall’utente stesso)</li>
       <li>Foto (possono ritrarre persone o targhe)</li>
       <li>Informazioni su immobili, clienti e referenti (nome, indirizzo, contatto)</li>
+      <li>Registro via e-mail: indirizzi e-mail dei destinatari indicati dall’utente per ciascun immobile, il loro stato (attivo, disiscritto, non recapitabile, segnalazione come spam), chiave di disiscrizione, numero e momento delle e-mail, log degli invii senza contenuto (400 giorni) ed elenco degli interventi e dei difetti comunicati (90 giorni)</li>
     </ul>
     <p>Interessati:</p>
     <ul>
       <li>Dipendenti e incaricati del titolare del trattamento (custodia di immobili, pulizia, manutenzione del verde, membri del team)</li>
       <li>Referenti dei clienti e sul posto</li>
+      <li>Destinatari delle e-mail con il registro (clienti dell’utente o i loro collaboratori)</li>
       <li>Persone ritratte casualmente nelle foto</li>
     </ul>
 
     <h2>§ 4 Istruzioni</h2>
-    <p>Il Fornitore tratta i dati solo su istruzione documentata dell’utente. Le istruzioni risultano dal presente accordo e dall’utilizzo delle funzioni dell’app da parte dell’utente (ad es. creazione o revoca di un link cliente); ulteriori istruzioni sono impartite in forma testuale. Se il Fornitore ritiene che un’istruzione sia illecita, ne informa l’utente senza ingiustificato ritardo.</p>
+    <p>Il Fornitore tratta i dati solo su istruzione documentata dell’utente. Le istruzioni risultano dal presente accordo e dall’utilizzo delle funzioni dell’app da parte dell’utente (ad es. creazione o revoca di un link cliente, attivazione o disattivazione del registro via e-mail); ulteriori istruzioni sono impartite in forma testuale. Se il Fornitore ritiene che un’istruzione sia illecita, ne informa l’utente senza ingiustificato ritardo.</p>
 
     <h2>§ 5 Obblighi del Fornitore</h2>
     <ul>
@@ -135,7 +137,8 @@
         dati archiviati presso il fornitore di hosting.</li>
       <li>Rigorosa separazione delle aziende a livello di banca dati (regole di sicurezza a livello di riga per ciascuna organizzazione); ruoli (titolare dell’azienda/collaboratore) con diritti graduati; accesso con password o account Google/Apple.</li>
       <li>Foto in uno spazio di archiviazione privato; accesso solo tramite link firmati e con validità limitata nel tempo.</li>
-      <li>Link cliente: viene memorizzato solo un valore di controllo (SHA-256) del link; le persone vengono mostrate solo con nome e iniziale del cognome, senza coordinate; revocabili in qualsiasi momento.</li>
+      <li>Link cliente: viene memorizzato solo un valore di controllo (SHA-256) del link; le persone vengono mostrate solo con nome e iniziale del cognome, senza coordinate; revocabili in qualsiasi momento. Eccezione: il link «Registro via e-mail» viene memorizzato dal server stesso per poterlo inserire nelle e-mail; può leggerlo solo la funzione server per l’invio.</li>
+      <li>Registro via e-mail: senza nomi di persone, coordinate, note e motivazioni degli annullamenti; difetti solo con testo abbreviato; al massimo un’e-mail per destinatario e giorno; disiscrizione con un clic, poi bloccata per l’utente; gli indirizzi non recapitabili vengono bloccati; nessuna analisi di aperture e clic (presso il servizio di invio solo totali anonimi).</li>
       <li>Immutabilità dei registri: correzioni solo come annullamenti contrassegnati da parte del titolare; i registri ricevono un codice di verifica calcolato dal server (SHA-256); le modifiche successive sono tecnicamente bloccate.</li>
       <li>Minimizzazione dei dati (ad es. nessuna localizzazione al di fuori della registrazione o di un giro avviato).</li>
     </ul>
@@ -144,7 +147,7 @@
     <p>L’utente autorizza il ricorso ai seguenti sub-responsabili del trattamento:</p>
     <ul>
       <li>Supabase Pte. Ltd., Singapore (database, accesso, archiviazione file) — hosting nella regione UE (Francoforte sul Meno), clausole contrattuali tipo dell’UE</li>
-      <li>Brevo (Sendinblue SAS, Francia; invio delle e-mail di accesso, conferma e password) — trattamento nell’UE</li>
+      <li>Brevo (Sendinblue SAS, Francia; invio delle e-mail di accesso, di conferma e relative alla password nonché delle e-mail con il registro ai destinatari indicati dall’utente) — trattamento nell’UE</li>
       <li>Resend (Plus Five Five, Inc., USA; invio dei riepiloghi delle scadenze e dei riepiloghi mensili via e-mail agli utenti dell’azienda) — clausole contrattuali tipo dell’UE</li>
       <li>RevenueCat, Inc., USA (stato degli acquisti) — solo un identificativo di acquisto pseudonimo, nessun dato degli interventi, clausole contrattuali tipo dell’UE</li>
       <li>Cloudflare, Inc., USA (server/Worker del server meteo Dexware per la guida meteo: richieste meteo, recuperi programmati dei dati meteo) — per ciascun immobile solo il centro di una sottocella di circa 110 × 110 m con numero progressivo e un valore di controllo non invertibile (SHA-256) dell’azienda, senza nomi, indirizzi, identificativi di immobili o dell’azienda; trattamento nell’ambito della rispettiva richiesta o del rispettivo ciclo, clausole contrattuali tipo dell’UE. Il server meteo memorizza l’associazione (cella della griglia di circa 1,1 km, sottocella di circa 110 m, numero, valore di controllo, momento dell’ultima richiesta; nessuna coordinata, nessun nome, indirizzo o identificativo) nel proprio database presso Supabase (UE/Francoforte), separatamente dagli altri clienti. Gli immobili eliminati o messi in pausa vengono esclusi immediatamente al recupero successivo; dopo 30 giorni senza richieste, cancella tutti i dati dell’azienda.</li>

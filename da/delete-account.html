@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slet konto og data — ObjektDex</title>
+  <meta name="description" content="Slet konto hos ObjektDex: trin for trin, hvordan kontoen og de data, der er gemt i tilknytning til den, slettes." />
+  <meta name="robots" content="all" />
+  <meta name="theme-color" content="#0A1615" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://objektdex.dexware.app/da/delete-account.html" />
+  <link rel="alternate" hreflang="de" href="https://objektdex.dexware.app/konto-loeschung.html" />
+  <link rel="alternate" hreflang="en" href="https://objektdex.dexware.app/en/delete-account.html" />
+  <link rel="alternate" hreflang="fr" href="https://objektdex.dexware.app/fr/delete-account.html" />
+  <link rel="alternate" hreflang="it" href="https://objektdex.dexware.app/it/delete-account.html" />
+  <link rel="alternate" hreflang="nl" href="https://objektdex.dexware.app/nl/delete-account.html" />
+  <link rel="alternate" hreflang="pl" href="https://objektdex.dexware.app/pl/delete-account.html" />
+  <link rel="alternate" hreflang="cs" href="https://objektdex.dexware.app/cs/delete-account.html" />
+  <link rel="alternate" hreflang="hu" href="https://objektdex.dexware.app/hu/delete-account.html" />
+  <link rel="alternate" hreflang="ro" href="https://objektdex.dexware.app/ro/delete-account.html" />
+  <link rel="alternate" hreflang="bg" href="https://objektdex.dexware.app/bg/delete-account.html" />
+  <link rel="alternate" hreflang="fi" href="https://objektdex.dexware.app/fi/delete-account.html" />
+  <link rel="alternate" hreflang="sv" href="https://objektdex.dexware.app/sv/delete-account.html" />
+  <link rel="alternate" hreflang="nb" href="https://objektdex.dexware.app/nb/delete-account.html" />
+  <link rel="alternate" hreflang="da" href="https://objektdex.dexware.app/da/delete-account.html" />
+  <link rel="alternate" hreflang="x-default" href="https://objektdex.dexware.app/konto-loeschung.html" />
+  <style>
+    :root {
+      --bg: #0A1615; --surface: #112321; --border: #21403B;
+      --text: #E7F3EF; --muted: #93AEA8; --accent: #34D8A6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px 64px; }
+    header { padding: 28px 0; display: flex; align-items: center; gap: 12px; }
+    .logo { width: 36px; height: 36px; border-radius: 9px; display: block; flex: none; box-shadow: 0 0 0 1px rgba(255,255,255,.16); }
+    .brand { font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
+    a { color: #7FE3C4; }
+    h1 { font-size: 30px; font-weight: 800; letter-spacing: -0.5px; margin: 18px 0 6px; overflow-wrap: anywhere; -webkit-hyphens: auto; hyphens: auto; }
+    @media (max-width: 480px) { h1 { font-size: 22px; } }
+    h2 { font-size: 18px; font-weight: 700; margin: 28px 0 8px; }
+    h3 { font-size: 16px; font-weight: 700; margin: 18px 0 6px; }
+    p { font-size: 15px; margin-bottom: 8px; }
+    ul { margin: 8px 0 8px 22px; }
+    li { font-size: 15px; margin-bottom: 5px; }
+    .muted { color: var(--muted); font-size: 13px; }
+    .stand { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+    .note { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; margin: 16px 0; font-size: 14px; color: var(--muted); }
+    .btn { display: inline-block; background: var(--accent); color: #04261D; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 10px; }
+    .back { display: inline-block; margin-top: 32px; }
+    a.brand { color: var(--text); text-decoration: none; }
+    header .lang-switch { margin-left: auto; font-size: 14px; }
+    .translation { border-left: 3px solid var(--accent); background: rgba(52,216,166,.08); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+    nav.langs { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+    nav.langs [aria-current] { color: var(--text); font-weight: 600; }
+  </style>
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ObjektDex" />
+  <meta property="og:locale" content="da_DK" />
+  <meta property="og:title" content="Slet konto og data — ObjektDex" />
+  <meta property="og:description" content="Slet konto hos ObjektDex: trin for trin, hvordan kontoen og de data, der er gemt i tilknytning til den, slettes." />
+  <meta property="og:url" content="https://objektdex.dexware.app/da/delete-account.html" />
+  <meta property="og:image" content="https://objektdex.dexware.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://objektdex.dexware.app/da/delete-account.html#webpage","url":"https://objektdex.dexware.app/da/delete-account.html","name":"Slet konto og data","description":"Slet konto hos ObjektDex: trin for trin, hvordan kontoen og de data, der er gemt i tilknytning til den, slettes.","inLanguage":"da","isPartOf":{"@type":"WebSite","url":"https://objektdex.dexware.app/da/","name":"ObjektDex"},"publisher":{"@type":"Organization","@id":"https://dexware.app/#organization","name":"Dexware","url":"https://dexware.app/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ObjektDex","item":"https://objektdex.dexware.app/da/"},{"@type":"ListItem","position":2,"name":"Slet konto og data","item":"https://objektdex.dexware.app/da/delete-account.html"}]}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img class="logo" src="/objektdex-icon.png" alt="" width="36" height="36" />
+      <a class="brand" href="/da/">ObjektDex</a>
+      <a class="lang-switch" href="/konto-loeschung.html" hreflang="de" lang="de">Deutsch</a>
+    </header>
+
+    <p class="translation" role="note">Dette er en oversættelse. Det er <a href="/konto-loeschung.html" hreflang="de" lang="de">den tyske version</a>, der er juridisk bindende.</p>
+
+    <h1>Slet konto og data</h1>
+    <p class="stand">Senest opdateret: december 2026</p>
+    <p>Denne side forklarer, hvordan du som bruger af appen <strong>ObjektDex</strong> kan slette din konto og
+      de data, der er knyttet til den.</p>
+
+    <h2>Direkte i appen (anbefales)</h2>
+    <p>Åbn <strong>Mere → Indstillinger → Slet konto</strong> i appen. Din konto og alle data i skyen slettes straks og endeligt. Er du ejer med et team, fjerner du først medarbejderne under <strong>Mere → Team</strong>; medarbejdere kan til enhver tid selv forlade virksomheden.</p>
+    <p><strong>Løbende abonnement:</strong> sletning af kontoen afslutter ikke et abonnement. Opsig det separat i Google Play (Profil → Betalinger og abonnementer → Abonnementer) eller dér, hvor du har tegnet det.</p>
+
+    <h2>Alternativt pr. e-mail</h2>
+    <p>Send en e-mail med emnet <strong>»Konto löschen« (»Slet konto«)</strong> til:</p>
+    <p><a class="btn" href="mailto:support@dexware.app?subject=Slet%20konto%20%E2%80%93%20ObjektDex">support@dexware.app</a></p>
+    <p class="muted">Brug venligst den e-mailadresse, som du har oprettet din konto med, så vi kan
+      identificere dig.</p>
+
+    <h2>Hvilke data slettes</h2>
+    <ul>
+      <li>din brugerkonto og dine loginoplysninger (e-mailadresse),</li>
+      <li>din virksomheds data og din anbefalingskode,</li>
+      <li>dine ejendomme, inklusive ydelser og ejendomsfotos,</li>
+      <li>dokumentationen af dine opgaver, inklusive GPS-stempler og fotos, indberettede mangler og optagne runder,</li>
+      <li>alle kundelinks til dine ejendomme (derefter viser de ikke længere nogen data),</li>
+      <li>udstedte fakturaer og kreditnotaer, inklusive virksomhedsdataene til fakturaer (Pro).</li>
+    </ul>
+    <p><strong>Gem fakturaerne først:</strong> for din virksomheds fakturaer gælder lovpligtige opbevaringsfrister (afhængigt af land normalt 7–10 år). Download derfor dine fakturaer som PDF inden sletningen under <strong>Mere → Indstillinger → Fakturaer</strong> — efter sletningen kan vi ikke længere gendanne dem.</p>
+
+    <h2>Data, der eventuelt opbevares</h2>
+    <p>I det omfang der findes lovpligtige opbevaringspligter, kan enkelte data opbevares, indtil den pågældende frist udløber, og spærres for andre formål. I anbefalingsprogrammets log forbliver, uden navne og e-mailadresser, kun id'erne for krediterede anbefalinger, så en kreditering ikke sker to gange. Købsbeviser administreres af app-butikkerne på eget ansvar. Data, der er gemt lokalt på din enhed, fjerner du desuden ved at afinstallere appen.</p>
+
+    <h2>Behandlingstid</h2>
+    <p>Sletning i appen: straks. Anmodninger pr. e-mail behandler vi hurtigst muligt, senest inden for
+      <strong>30 dage</strong> efter modtagelse og bekræftelse.</p>
+
+    <a class="back" href="/da/">← Tilbage til forsiden</a>
+    <nav class="langs" aria-label="Sprog"><a href="/konto-loeschung.html" hreflang="de" lang="de">Deutsch</a><a href="/en/delete-account.html" hreflang="en" lang="en">English</a><a href="/fr/delete-account.html" hreflang="fr" lang="fr">Français</a><a href="/it/delete-account.html" hreflang="it" lang="it">Italiano</a><a href="/nl/delete-account.html" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/delete-account.html" hreflang="pl" lang="pl">Polski</a><a href="/cs/delete-account.html" hreflang="cs" lang="cs">Čeština</a><a href="/hu/delete-account.html" hreflang="hu" lang="hu">Magyar</a><a href="/ro/delete-account.html" hreflang="ro" lang="ro">Română</a><a href="/bg/delete-account.html" hreflang="bg" lang="bg">Български</a><a href="/fi/delete-account.html" hreflang="fi" lang="fi">Suomi</a><a href="/sv/delete-account.html" hreflang="sv" lang="sv">Svenska</a><a href="/nb/delete-account.html" hreflang="nb" lang="nb">Norsk bokmål</a><span lang="da" aria-current="page">Dansk</span></nav>
+  </div>
+</body>
+</html>

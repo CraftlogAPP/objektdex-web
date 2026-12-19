@@ -54,6 +54,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
 ## Ratgeber
+- [Leistungsnachweis online ausfüllen (gratis)](https://objektdex.dexware.app/leistungsnachweis-online.html): Kostenloses Werkzeug ohne Konto: Einsätze mit Zeit und Leistungen eintragen, Monatsübersicht je Leistung, PDF oder Excel. Daten bleiben im Browser.
 
 - [Laub auf dem Gehweg: Pflicht und Nachweis](https://objektdex.dexware.app/ratgeber-gehweg-reinigen-laub.html): Laub auf dem Gehweg: wer in Deutschland und Österreich kehren muss, was § 93 StVO und die Straßenreinigungssatzung verlangen und wie man es belegt.
 - [Grünpflege dokumentieren: Mähen, Hecke, Laub](https://objektdex.dexware.app/ratgeber-gruenpflege-dokumentieren.html): Grünpflege nachweisen: was beim Mähen, Heckenschnitt und Laub ins Protokoll gehört, Schnitt- und Lärmzeiten, Ausfälle und Soll/Ist für den Auftraggeber.

@@ -20,7 +20,7 @@ const BASIS = 'https://objektdex.dexware.app';
 const DATEN = path.join(__dirname, 'sprachseiten-daten.json');
 const FAQ = JSON.parse(fs.readFileSync(path.join(__dirname, 'sprachseiten-faq.json'), 'utf8'));
 const VERTRAG = JSON.parse(fs.readFileSync(path.join(__dirname, 'vertrag-links.json'), 'utf8'));
-const HEUTE = '2026-12-19';
+const HEUTE = '2026-12-20';
 
 /** Reihenfolge = Reihenfolge der hreflang-Gruppe und der Sprachliste. latin1: Inter (nur Latin-Teil) reicht für alle Zeichen. */
 const SPRACHEN = {
@@ -215,7 +215,7 @@ function seite(c, d) {
   const sp = SPRACHEN[c];
   const t = zerlegen(c, d.lang);
   const f = FAQ[c];
-  if (!f || f.fragen.length !== 6) throw new Error(`sprachseiten-faq.json: ${c} fehlt oder nicht 6 Fragen`);
+  if (!f || f.fragen.length !== 7) throw new Error(`sprachseiten-faq.json: ${c} fehlt oder nicht 7 Fragen`); // 7 seit 20.12.2026 (Nachweis per Mail)
   if (!VERTRAG[c]) throw new Error(`vertrag-links.json: ${c} fehlt`);
   const url = `${BASIS}/${c}/`;
   const kopfzeile = d.kurz.split(/[\s\u00a0]*:\s/u)[0];

@@ -16,6 +16,10 @@
     "With Pro you share a read-only link per property: the latest jobs, planned vs. done and defects in the browser, without an account. People appear only with first name and initial, and you can revoke the link at any time."
    ],
    [
+    "Can the property manager receive the record by email?",
+    "Yes, with Pro. In the property, open “Client link” and switch on “Automatic record by email” with your client’s email address. Your client then receives the service record weekly or after every day with jobs – with time, services done, GPS confirmation, defects and a link to the photos. No account, no app. Unsubscribing takes one click in the email."
+   ],
+   [
     "Can a saved job be changed afterwards?",
     "No. Every job gets the server time and a verification code on arrival. Corrections are only possible as a cancellation with a reason by the owner – the entry stays visible."
    ],
@@ -47,6 +51,10 @@
    [
     "Que voit le gestionnaire immobilier ?",
     "Avec Pro, vous partagez un lien en lecture seule par site : les dernières interventions, le prévu / réalisé et les défauts dans le navigateur, sans compte. Les personnes n’apparaissent qu’avec leur prénom et leur initiale, et vous pouvez révoquer le lien à tout moment."
+   ],
+   [
+    "Le gestionnaire immobilier peut-il recevoir le relevé par e-mail ?",
+    "Oui, avec Pro. Sur le site, ouvrez « Lien client » et activez « Relevé automatique par e-mail » avec l’adresse e-mail de votre client. Il reçoit alors le relevé des prestations chaque semaine ou après chaque jour d’intervention – avec l’heure, les prestations réalisées, la confirmation GPS, les défauts et un lien vers les photos. Sans compte, sans application. Un clic dans l’e-mail suffit pour se désabonner."
    ],
    [
     "Une intervention enregistrée peut-elle être modifiée après coup ?",
@@ -82,6 +90,10 @@
     "Con Pro condividi un link di sola lettura per ogni immobile: gli ultimi interventi, previsto / fatto e i difetti nel browser, senza account. Le persone compaiono solo con nome e iniziale, e puoi revocare il link in qualsiasi momento."
    ],
    [
+    "L’amministratore di condominio può ricevere il registro via e-mail?",
+    "Sì, con Pro. Nell’immobile apri “Link cliente” e attiva “Registro automatico via e-mail” con l’indirizzo e-mail del tuo cliente. Il cliente riceve così il registro dei servizi ogni settimana o dopo ogni giorno di intervento – con orario, servizi svolti, conferma GPS, difetti e link alle foto. Senza account, senza app. Per disiscriversi basta un clic nell’e-mail."
+   ],
+   [
     "Un intervento salvato si può modificare dopo?",
     "No. Ogni intervento riceve all’arrivo l’ora del server e un codice di verifica. Le correzioni sono possibili solo come annullamento motivato da parte del titolare – la voce resta visibile."
    ],
@@ -113,6 +125,10 @@
    [
     "Wat ziet de vastgoedbeheerder?",
     "Met Pro deel je per object een alleen-lezen-link: de laatste inzetten, gepland / gedaan en gebreken in de browser, zonder account. Personen verschijnen alleen met voornaam en initiaal, en je kunt de link op elk moment intrekken."
+   ],
+   [
+    "Kan de vastgoedbeheerder het verslag per e-mail krijgen?",
+    "Ja, met Pro. Open bij het object ‘Klantlink’ en zet ‘Verslag automatisch per e-mail’ aan met het e-mailadres van je opdrachtgever. Je opdrachtgever krijgt dan het dienstenverslag wekelijks of na elke inzetdag – met tijd, uitgevoerde diensten, gps-bevestiging, gebreken en een link naar de foto’s. Zonder account, zonder app. Afmelden kan met één klik in de e-mail."
    ],
    [
     "Kan een opgeslagen inzet achteraf worden gewijzigd?",
@@ -148,6 +164,10 @@
     "W Pro udostępniasz dla każdego obiektu link tylko do odczytu: ostatnie zlecenia, plan / wykonanie i usterki w przeglądarce, bez konta. Osoby widać tylko z imieniem i inicjałem, a link możesz w każdej chwili cofnąć."
    ],
    [
+    "Czy zarządca nieruchomości może dostawać raport e-mailem?",
+    "Tak, w Pro. W obiekcie otwórz „Link dla klienta” i włącz „Automatyczny raport e-mailem” z adresem e-mail klienta. Klient dostaje wtedy raport z usług co tydzień lub po każdym dniu zleceń – z godziną, wykonanymi usługami, potwierdzeniem GPS, usterkami i linkiem do zdjęć. Bez konta, bez aplikacji. Wypisać się można jednym kliknięciem w e-mailu."
+   ],
+   [
     "Czy zapisane zlecenie można później zmienić?",
     "Nie. Każde zlecenie otrzymuje przy odbiorze czas serwera i kod weryfikacyjny. Poprawki są możliwe tylko jako anulowanie z uzasadnieniem przez właściciela – wpis pozostaje widoczny."
    ],
@@ -179,6 +199,10 @@
    [
     "Co vidí správce nemovitosti?",
     "S Pro sdílíte pro každý objekt odkaz jen pro čtení: poslední zásahy, plán / skutečnost a závady v prohlížeči, bez účtu. Osoby se zobrazují jen s křestním jménem a iniciálou a odkaz můžete kdykoli zrušit."
+   ],
+   [
+    "Může správce nemovitosti dostávat doklad e-mailem?",
+    "Ano, s Pro. U objektu otevřete „Zákaznický odkaz“ a zapněte „Automatický doklad e-mailem“ s e-mailovou adresou zákazníka. Zákazník pak dostává doklad o službách týdně nebo po každém dni se zásahem – s časem, provedenými službami, potvrzením GPS, závadami a odkazem na fotky. Bez účtu, bez aplikace. Odhlásit se lze jedním kliknutím v e-mailu."
    ],
    [
     "Lze uložený zásah dodatečně změnit?",
@@ -214,6 +238,10 @@
     "A Pro-val ingatlanonként csak olvasható linket osztasz meg: a legutóbbi munkákat, a terv / tény adatokat és a hibákat a böngészőben, fiók nélkül. A személyek csak keresztnévvel és kezdőbetűvel jelennek meg, a linket pedig bármikor visszavonhatod."
    ],
    [
+    "Megkaphatja az ingatlankezelő e-mailben az igazolást?",
+    "Igen, a Pro-val. Az ingatlannál nyisd meg az „Ügyféllink” részt, és kapcsold be az „Automatikus igazolás e-mailben” funkciót a megrendelőd e-mail-címével. A megrendelőd ezután hetente vagy minden munkanap után megkapja a munkaigazolást – időponttal, elvégzett feladatokkal, GPS-megerősítéssel, hibákkal és fotólinkkel. Fiók és app nélkül. Leiratkozni egy kattintással lehet az e-mailben."
+   ],
+   [
     "Módosítható utólag egy mentett munka?",
     "Nem. Minden munka beérkezéskor megkapja a szerveridőt és egy ellenőrző kódot. Javítás csak a tulajdonos indokolt sztornójával lehetséges – a bejegyzés látható marad."
    ],
@@ -245,6 +273,10 @@
    [
     "Ce vede administratorul de imobil?",
     "Cu Pro partajați pentru fiecare obiectiv un link doar pentru citire: ultimele intervenții, planificat / realizat și defectele în browser, fără cont. Persoanele apar doar cu prenumele și inițiala, iar linkul îl puteți revoca oricând."
+   ],
+   [
+    "Poate primi administratorul de imobil dovada prin e-mail?",
+    "Da, cu Pro. La obiectiv deschideți „Link pentru client” și activați „Dovadă automată prin e-mail” cu adresa de e-mail a clientului. Clientul primește apoi dovada serviciilor săptămânal sau după fiecare zi cu intervenții – cu oră, servicii efectuate, confirmare GPS, defecte și link către fotografii. Fără cont, fără aplicație. Dezabonarea se face cu un clic din e-mail."
    ],
    [
     "Poate fi modificată ulterior o intervenție salvată?",
@@ -280,6 +312,10 @@
     "С Pro споделяте за всеки обект линк само за четене: последните обслужвания, планирано / изпълнено и дефектите в браузъра, без профил. Лицата се показват само с първо име и инициал, а линка можете да оттеглите по всяко време."
    ],
    [
+    "Може ли домоуправителят да получава протокола по имейл?",
+    "Да, с Pro. В обекта отворете „Линк за клиента“ и включете „Автоматичен протокол по имейл“ с имейл адреса на клиента. Клиентът тогава получава протокола за услугите седмично или след всеки ден с обслужване – с час, извършени услуги, GPS потвърждение, дефекти и линк към снимките. Без профил, без приложение. Отписването става с едно кликване в имейла."
+   ],
+   [
     "Може ли записано обслужване да се промени по-късно?",
     "Не. Всяко обслужване получава при пристигане часа на сървъра и код за проверка. Корекции са възможни само като анулиране с обосновка от собственика – записът остава видим."
    ],
@@ -311,6 +347,10 @@
    [
     "Mitä isännöitsijä näkee?",
     "Pro-tilauksella jaat kohteittain vain luku -linkin: viimeisimmät käynnit, suunniteltu / tehty -tiedot ja viat selaimessa ilman tiliä. Henkilöt näkyvät vain etunimellä ja alkukirjaimella, ja voit peruuttaa linkin milloin tahansa."
+   ],
+   [
+    "Voiko isännöitsijä saada raportin sähköpostilla?",
+    "Kyllä, Pro-tilauksella. Avaa kohteessa ”Asiakaslinkki” ja kytke päälle ”Raportti automaattisesti sähköpostilla” tilaajasi sähköpostiosoitteella. Tilaaja saa silloin tehtäväraportin viikoittain tai jokaisen käyntipäivän jälkeen – kellonaika, tehdyt tehtävät, GPS-vahvistus, viat ja linkki kuviin. Ilman tiliä, ilman sovellusta. Tilauksen voi perua yhdellä napsautuksella sähköpostista."
    ],
    [
     "Voiko tallennettua käyntiä muuttaa jälkikäteen?",
@@ -346,6 +386,10 @@
     "Med Pro delar du en skrivskyddad länk per fastighet: de senaste insatserna, planerat / utfört och brister i webbläsaren, utan konto. Personer visas bara med förnamn och initial, och du kan när som helst återkalla länken."
    ],
    [
+    "Kan fastighetsförvaltaren få rapporten via e-post?",
+    "Ja, med Pro. Öppna ”Kundlänk” i fastigheten och slå på ”Rapport automatiskt via e-post” med din kunds e-postadress. Kunden får då tjänsterapporten varje vecka eller efter varje insatsdag – med tid, utförda tjänster, GPS-bekräftelse, brister och länk till fotona. Utan konto, utan app. Avregistrering sker med ett klick i mejlet."
+   ],
+   [
     "Kan en sparad insats ändras i efterhand?",
     "Nej. Varje insats får vid ankomsten serverns tid och en verifieringskod. Rättelser går bara som makulering med motivering av ägaren – posten förblir synlig."
    ],
@@ -379,6 +423,10 @@
     "Med Pro deler du en skrivebeskyttet lenke per eiendom: de siste oppdragene, planlagt / utført og avvik i nettleseren, uten konto. Personer vises bare med fornavn og initial, og du kan når som helst trekke tilbake lenken."
    ],
    [
+    "Kan eiendomsforvalteren få rapporten på e-post?",
+    "Ja, med Pro. Åpne «Kundelenke» på eiendommen og slå på «Automatisk dokumentasjon på e-post» med e-postadressen til oppdragsgiveren. Oppdragsgiveren får da tjenesterapporten ukentlig eller etter hver oppdragsdag – med klokkeslett, utførte tjenester, GPS-bekreftelse, avvik og lenke til bildene. Uten konto, uten app. Avmelding skjer med ett klikk i e-posten."
+   ],
+   [
     "Kan et lagret oppdrag endres i ettertid?",
     "Nei. Hvert oppdrag får serverens tid og en kontrollkode ved mottak. Rettelser er bare mulig som annullering med begrunnelse fra eieren – oppføringen forblir synlig."
    ],
@@ -410,6 +458,10 @@
    [
     "Hvad ser ejendomsadministratoren?",
     "Med Pro deler du et skrivebeskyttet link pr. ejendom: de seneste opgaver, planlagt / udført og mangler i browseren, uden konto. Personer vises kun med fornavn og forbogstav, og du kan til enhver tid tilbagekalde linket."
+   ],
+   [
+    "Kan ejendomsadministratoren få dokumentationen på e-mail?",
+    "Ja, med Pro. Åbn »Kundelink« på ejendommen, og slå »Automatisk dokumentation pr. mail« til med din kundes e-mailadresse. Kunden får så ydelsesrapporten ugentligt eller efter hver opgavedag – med klokkeslæt, udførte ydelser, GPS-bekræftelse, mangler og link til fotoene. Uden konto, uden app. Afmelding sker med ét klik i e-mailen."
    ],
    [
     "Kan en gemt opgave ændres bagefter?",

@@ -26,7 +26,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 ## Preise
 
 - Gratis (für immer): 2 Objekte mit allen Grundfunktionen; Heute, Einsätze, Mängel; PDF-Nachweis mit Hinweis „Gratis-Version“
-- Pro: 14,99 € im Monat oder 79,99 € im Jahr, umgerechnet 6,67 € im Monat. Enthält: Unbegrenzt Objekte; Team bis 20 Mitarbeiter (größere Teams als Team-Stufe); Link für die Hausverwaltung; Runden: Kehr-, Mäh- und Kontrollrunden; Eigenes Logo im PDF
+- Pro: 14,99 € im Monat oder 79,99 € im Jahr, umgerechnet 6,67 € im Monat. Enthält: Unbegrenzt Objekte; Team bis 20 Mitarbeiter (größere Teams als Team-Stufe); Link für die Hausverwaltung; Nachweis automatisch per Mail an die Hausverwaltung; Runden: Kehr-, Mäh- und Kontrollrunden; Eigenes Logo im PDF
 - Stufen nach Teamgröße (ein Abo pro Betrieb, Mitarbeiter treten per Team-Code bei und brauchen kein eigenes Abo):
   - Pro (bis 20 Mitarbeiter): 14,99 € im Monat · 79,99 € im Jahr
   - Team (bis 50 Mitarbeiter): 24,99 € im Monat · 119,99 € im Jahr
@@ -38,6 +38,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 
 - Wird mein Team geortet? Nein, es gibt keine Dauer-Ortung. Der Standort wird nur in dem Moment erfasst, in dem jemand einen Einsatz dokumentiert — und nur, wenn er das erlaubt.
 - Was sieht die Hausverwaltung über den Link? Die Einsätze der letzten 90 Tage mit Leistungen, Uhrzeit, Notiz, Fotos und abgehakten Checklisten, das Soll/Ist für diesen Monat und den Vormonat und die Mängel.
+- Bekommt die Hausverwaltung den Nachweis auch per Mail? Ja, mit Pro: Beim Objekt unter „Auftraggeber-Link“ „Nachweis automatisch per Mail“ einschalten – wöchentlich (Montag) oder nach jedem Tag mit Einsatz gegen 18 Uhr, mit Uhrzeit, erledigten Leistungen, GPS-Bestätigung, Mängeln und Link zu den Fotos; ohne Konto, ohne App, Abmelden mit einem Klick.
 - Und im Winter? Für Räumen und Streuen gibt es WinterDex mit derselben Bedienung: Objekte, Strecken, Einsatz mit Uhrzeit, Standort und Foto, PDF-Nachweis.
 - Ich nutze schon WinterDex. Muss ich alles neu anlegen? Nein. Im Dexware-Dashboard holt „Aus WinterDex übernehmen“ deine Objekte und Strecken nach ObjektDex: mit dem WinterDex-Konto anmelden, anhaken, anlegen.
 - Ich brauche WinterDex und ObjektDex – gibt es ein Paket? Ja: Das Ganzjahres-Paket schaltet WinterDex Pro und ObjektDex Pro mit einem Abo frei – 119,99 € im Jahr (einzeln zusammen 149,98 €) oder 27,99 € im Monat, als Team bis 50 Mitarbeiter je App 179,99 € im Jahr oder 43,99 € im Monat.

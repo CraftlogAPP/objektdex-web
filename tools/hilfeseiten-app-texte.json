@@ -8,7 +8,6 @@
     "kauf.wiederherstellen.knopf": "Käufe wiederherstellen",
     "einstellungen.recht.kontoLoeschen": "Konto löschen",
     "einstellungen.loeschen.endgueltig": "Endgültig löschen",
-    "einstellungen.loeschen.nochMitarbeiter": "Dein Betrieb hat noch Mitarbeiter — bitte zuerst unter Team entfernen.",
     "einstellungen.kontoBetriebAlleObjekte": "Dein Konto, dein Betrieb, alle Objekte und die gesamte Einsatz-Dokumentation werden dauerhaft gelöscht. Das kann nicht rückgängig gemacht werden. Wichtig: Bewahre deine Berichte vorher als PDF auf – Nachfragen oder Ansprüche können noch Jahre später kommen.",
     "einstellungen.recht.impressum": "Impressum",
     "app.kauf.datenschutz": "Datenschutz"
@@ -22,7 +21,6 @@
     "kauf.wiederherstellen.knopf": "Restore purchases",
     "einstellungen.recht.kontoLoeschen": "Delete account",
     "einstellungen.loeschen.endgueltig": "Delete permanently",
-    "einstellungen.loeschen.nochMitarbeiter": "Your business still has team members — please remove them under Team first.",
     "einstellungen.kontoBetriebAlleObjekte": "Your account, your business, all properties and the entire job documentation will be permanently deleted. This cannot be undone. Important: keep your reports as PDFs first – questions or claims can still come years later.",
     "einstellungen.recht.impressum": "Legal notice",
     "app.kauf.datenschutz": "Privacy"
@@ -36,7 +34,6 @@
     "kauf.wiederherstellen.knopf": "Restaurer les achats",
     "einstellungen.recht.kontoLoeschen": "Supprimer le compte",
     "einstellungen.loeschen.endgueltig": "Supprimer définitivement",
-    "einstellungen.loeschen.nochMitarbeiter": "Votre entreprise a encore des membres — veuillez d’abord les retirer sous Équipe.",
     "einstellungen.kontoBetriebAlleObjekte": "Votre compte, votre entreprise, tous les sites et toute la documentation des interventions seront supprimés définitivement. C’est irréversible. Important : conservez d’abord vos rapports en PDF – des questions ou des réclamations peuvent arriver des années plus tard.",
     "einstellungen.recht.impressum": "Mentions légales",
     "app.kauf.datenschutz": "Confidentialité"
@@ -50,7 +47,6 @@
     "kauf.wiederherstellen.knopf": "Ripristina acquisti",
     "einstellungen.recht.kontoLoeschen": "Elimina account",
     "einstellungen.loeschen.endgueltig": "Elimina definitivamente",
-    "einstellungen.loeschen.nochMitarbeiter": "La tua azienda ha ancora collaboratori — rimuovili prima in Team.",
     "einstellungen.kontoBetriebAlleObjekte": "Il tuo account, la tua azienda, tutti gli immobili e tutta la documentazione degli interventi verranno eliminati definitivamente. Non si può annullare. Importante: conserva prima i tuoi rapporti in PDF – richieste o contestazioni possono arrivare anche anni dopo.",
     "einstellungen.recht.impressum": "Note legali",
     "app.kauf.datenschutz": "Privacy"
@@ -64,7 +60,6 @@
     "kauf.wiederherstellen.knopf": "Aankopen herstellen",
     "einstellungen.recht.kontoLoeschen": "Account verwijderen",
     "einstellungen.loeschen.endgueltig": "Definitief verwijderen",
-    "einstellungen.loeschen.nochMitarbeiter": "Je bedrijf heeft nog medewerkers — verwijder ze eerst onder Team.",
     "einstellungen.kontoBetriebAlleObjekte": "Je account, je bedrijf, alle objecten en de volledige inzetdocumentatie worden definitief verwijderd. Dat kan niet ongedaan worden gemaakt. Belangrijk: bewaar je verslagen vooraf als pdf – vragen of claims kunnen nog jaren later komen.",
     "einstellungen.recht.impressum": "Colofon",
     "app.kauf.datenschutz": "Privacy"
@@ -78,7 +73,6 @@
     "kauf.wiederherstellen.knopf": "Przywróć zakupy",
     "einstellungen.recht.kontoLoeschen": "Usuń konto",
     "einstellungen.loeschen.endgueltig": "Usuń na zawsze",
-    "einstellungen.loeschen.nochMitarbeiter": "Twoja firma ma jeszcze pracowników — najpierw usuń ich w „Zarządzaj zespołem”.",
     "einstellungen.kontoBetriebAlleObjekte": "Twoje konto, twoja firma, wszystkie obiekty i cała dokumentacja zleceń zostaną trwale usunięte. Tego nie można cofnąć. Ważne: najpierw zachowaj swoje raporty w PDF – pytania lub roszczenia mogą pojawić się jeszcze po latach.",
     "einstellungen.recht.impressum": "Nota prawna",
     "app.kauf.datenschutz": "Polityka prywatności"
@@ -92,7 +86,6 @@
     "kauf.wiederherstellen.knopf": "Obnovit nákupy",
     "einstellungen.recht.kontoLoeschen": "Smazat účet",
     "einstellungen.loeschen.endgueltig": "Trvale smazat",
-    "einstellungen.loeschen.nochMitarbeiter": "Vaše firma má ještě členy týmu – nejprve je prosím odeberte v části Tým.",
     "einstellungen.kontoBetriebAlleObjekte": "Váš účet, vaše firma, všechny objekty a celá dokumentace zásahů budou trvale smazány. Nelze to vrátit zpět. Důležité: Předtím si uložte své výkazy jako PDF – dotazy nebo nároky mohou přijít ještě po letech.",
     "einstellungen.recht.impressum": "Provozovatel",
     "app.kauf.datenschutz": "Ochrana údajů"
@@ -106,7 +99,6 @@
     "kauf.wiederherstellen.knopf": "Vásárlások visszaállítása",
     "einstellungen.recht.kontoLoeschen": "Fiók törlése",
     "einstellungen.loeschen.endgueltig": "Végleges törlés",
-    "einstellungen.loeschen.nochMitarbeiter": "A cégednek még vannak munkatársai – előbb távolítsd el őket a Csapat alatt.",
     "einstellungen.kontoBetriebAlleObjekte": "A fiókod, a céged, minden ingatlan és a teljes munkadokumentáció véglegesen törlődik. Ez nem vonható vissza. Fontos: előtte mentsd el a jelentéseidet PDF-ben – kérdések vagy igények még évekkel később is jöhetnek.",
     "einstellungen.recht.impressum": "Impresszum",
     "app.kauf.datenschutz": "Adatvédelem"
@@ -120,7 +112,6 @@
     "kauf.wiederherstellen.knopf": "Restabiliți achizițiile",
     "einstellungen.recht.kontoLoeschen": "Ștergeți contul",
     "einstellungen.loeschen.endgueltig": "Ștergeți definitiv",
-    "einstellungen.loeschen.nochMitarbeiter": "Firma dumneavoastră mai are angajați – eliminați-i mai întâi la Echipă.",
     "einstellungen.kontoBetriebAlleObjekte": "Contul, firma, toate obiectivele și întreaga documentație a intervențiilor vor fi șterse definitiv. Acest lucru nu poate fi anulat. Important: păstrați înainte rapoartele ca PDF – întrebări sau pretenții pot apărea și după ani.",
     "einstellungen.recht.impressum": "Informații legale",
     "app.kauf.datenschutz": "Confidențialitate"
@@ -134,7 +125,6 @@
     "kauf.wiederherstellen.knopf": "Възстановете покупките",
     "einstellungen.recht.kontoLoeschen": "Изтрийте профила",
     "einstellungen.loeschen.endgueltig": "Изтрийте окончателно",
-    "einstellungen.loeschen.nochMitarbeiter": "Фирмата ви още има служители — моля, първо ги премахнете в „Екип“.",
     "einstellungen.kontoBetriebAlleObjekte": "Вашият акаунт, вашата фирма, всички обекти и цялата документация на обслужванията ще бъдат изтрити окончателно. Това не може да бъде отменено. Важно: запазете преди това отчетите си като PDF – въпроси или претенции могат да дойдат и години по-късно.",
     "einstellungen.recht.impressum": "Правна информация",
     "app.kauf.datenschutz": "Поверителност"
@@ -148,7 +138,6 @@
     "kauf.wiederherstellen.knopf": "Palauta ostot",
     "einstellungen.recht.kontoLoeschen": "Poista tili",
     "einstellungen.loeschen.endgueltig": "Poista pysyvästi",
-    "einstellungen.loeschen.nochMitarbeiter": "Yritykselläsi on vielä työntekijöitä — poista heidät ensin kohdassa Tiimi.",
     "einstellungen.kontoBetriebAlleObjekte": "Tilisi, yrityksesi, kaikki kohteet ja koko käyntien dokumentaatio poistetaan pysyvästi. Tätä ei voi perua. Tärkeää: tallenna raporttisi ensin PDF:nä – kyselyjä tai vaatimuksia voi tulla vielä vuosia myöhemmin.",
     "einstellungen.recht.impressum": "Julkaisutiedot",
     "app.kauf.datenschutz": "Tietosuoja"
@@ -162,7 +151,6 @@
     "kauf.wiederherstellen.knopf": "Återställ köp",
     "einstellungen.recht.kontoLoeschen": "Radera konto",
     "einstellungen.loeschen.endgueltig": "Radera permanent",
-    "einstellungen.loeschen.nochMitarbeiter": "Ditt företag har fortfarande medarbetare – ta först bort dem under Team.",
     "einstellungen.kontoBetriebAlleObjekte": "Ditt konto, ditt företag, alla fastigheter och hela insatsdokumentationen raderas permanent. Det kan inte ångras. Viktigt: spara dina rapporter som PDF innan – frågor eller anspråk kan komma flera år senare.",
     "einstellungen.recht.impressum": "Företagsinfo",
     "app.kauf.datenschutz": "Integritetspolicy"
@@ -176,7 +164,6 @@
     "kauf.wiederherstellen.knopf": "Gjenopprett kjøp",
     "einstellungen.recht.kontoLoeschen": "Slett konto",
     "einstellungen.loeschen.endgueltig": "Slett permanent",
-    "einstellungen.loeschen.nochMitarbeiter": "Bedriften din har fortsatt medarbeidere – fjern dem først under Team.",
     "einstellungen.kontoBetriebAlleObjekte": "Kontoen din, bedriften din, alle eiendommer og hele oppdragsdokumentasjonen slettes permanent. Det kan ikke angres. Viktig: Ta vare på rapportene dine som PDF først – spørsmål eller krav kan komme flere år senere.",
     "einstellungen.recht.impressum": "Juridisk info",
     "app.kauf.datenschutz": "Personvern"
@@ -190,7 +177,6 @@
     "kauf.wiederherstellen.knopf": "Gendan køb",
     "einstellungen.recht.kontoLoeschen": "Slet konto",
     "einstellungen.loeschen.endgueltig": "Slet permanent",
-    "einstellungen.loeschen.nochMitarbeiter": "Din virksomhed har stadig medarbejdere – fjern dem først under Team.",
     "einstellungen.kontoBetriebAlleObjekte": "Din konto, din virksomhed, alle ejendomme og hele opgavedokumentationen slettes permanent. Det kan ikke fortrydes. Vigtigt: Gem dine rapporter som PDF først – spørgsmål eller krav kan komme flere år senere.",
     "einstellungen.recht.impressum": "Juridisk info",
     "app.kauf.datenschutz": "Privatliv"

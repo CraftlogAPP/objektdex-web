@@ -56,6 +56,8 @@
     .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:15px;font-weight:600;font-size:15.5px;background:var(--accent);color:var(--on-accent)}
     .btn:hover{text-decoration:none;filter:brightness(1.06)}
     .btn.sm{height:38px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--border)}
+    .btn.ghost:hover{background:var(--soft)}
     .btn svg{width:15px;height:15px;fill:currentColor}
     .hero{position:relative;overflow:hidden}
     .hero::before{content:'';position:absolute;inset:-20% -10% auto 40%;height:120%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(52,216,166,.18),transparent 75%)}
@@ -106,7 +108,7 @@
         <span class="kicker">Správa, úklid, zeleň</span>
         <h1>ObjektDex – Údržba objektů</h1>
         <p class="sub">ObjektDex jedním klepnutím zaznamená, že jste byli na místě a co jste udělali – pro správcovské a údržbářské firmy, úklid, zahradnické práce a péči o zeleň. Čas, místo, fotky a doklad o službách v PDF s plánem a skutečností pro správce nemovitosti nebo zákazníka.</p>
-        <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;hl=cs&amp;referrer=utm_source%3Dobjektdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dcs-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+        <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;hl=cs&amp;referrer=utm_source%3Dobjektdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dcs-kopf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a><a class="btn ghost" href="/assets/einfuehrung-cs.pdf" type="application/pdf" hreflang="cs" target="_blank" rel="noopener">ObjektDex – Úvod (PDF)</a></div>
       </div>
     </div>
 

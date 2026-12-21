@@ -1,0 +1,16 @@
+{
+ "_zweck": "Beschriftung des Knopfs zur Einführung (PDF) je Sprache = Titel der Einführung. Quelle: dexware-suite vertrieb/objektdex-einfuehrung/texte/<code>.json (rahmen.titel). Die PDFs liegen in assets/einfuehrung-<code>.pdf (Deutsch: assets/einfuehrung.pdf).",
+ "en": "ObjektDex – Introduction",
+ "fr": "ObjektDex — Introduction",
+ "it": "ObjektDex – Introduzione",
+ "nl": "ObjektDex – introductie",
+ "pl": "ObjektDex – Wprowadzenie",
+ "cs": "ObjektDex – Úvod",
+ "hu": "ObjektDex – Bemutató",
+ "ro": "ObjektDex – Introducere",
+ "bg": "ObjektDex – Въведение",
+ "fi": "ObjektDex – Esittely",
+ "sv": "ObjektDex – Introduktion",
+ "nb": "ObjektDex – introduksjon",
+ "da": "ObjektDex – introduktion"
+}

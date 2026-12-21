@@ -20,6 +20,13 @@ const BASIS = 'https://objektdex.dexware.app';
 const DATEN = path.join(__dirname, 'sprachseiten-daten.json');
 const FAQ = JSON.parse(fs.readFileSync(path.join(__dirname, 'sprachseiten-faq.json'), 'utf8'));
 const VERTRAG = JSON.parse(fs.readFileSync(path.join(__dirname, 'vertrag-links.json'), 'utf8'));
+/** Einführung zum Durchblättern (PDF je Sprache, erzeugt in dexware-suite vertrieb/objektdex-einfuehrung) */
+const EINFUEHRUNG = JSON.parse(fs.readFileSync(path.join(__dirname, 'einfuehrung-pdf.json'), 'utf8'));
+function einfuehrungKnopf(c) {
+  if (!EINFUEHRUNG[c]) throw new Error(`tools/einfuehrung-pdf.json: ${c} fehlt`);
+  if (!fs.existsSync(path.join(ROOT, 'assets', `einfuehrung-${c}.pdf`))) throw new Error(`assets/einfuehrung-${c}.pdf fehlt`);
+  return `<a class="btn ghost" href="/assets/einfuehrung-${c}.pdf" type="application/pdf" hreflang="${c}" target="_blank" rel="noopener">${esc(EINFUEHRUNG[c])} (PDF)</a>`;
+}
 const HEUTE = '2026-12-20';
 
 /** Reihenfolge = Reihenfolge der hreflang-Gruppe und der Sprachliste. latin1: Inter (nur Latin-Teil) reicht für alle Zeichen. */
@@ -176,6 +183,8 @@ const STIL = `
     .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:15px;font-weight:600;font-size:15.5px;background:var(--accent);color:var(--on-accent)}
     .btn:hover{text-decoration:none;filter:brightness(1.06)}
     .btn.sm{height:38px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--border)}
+    .btn.ghost:hover{background:var(--soft)}
     .btn svg{width:15px;height:15px;fill:currentColor}
     .hero{position:relative;overflow:hidden}
     .hero::before{content:'';position:absolute;inset:-20% -10% auto 40%;height:120%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(52,216,166,.18),transparent 75%)}
@@ -288,7 +297,7 @@ ${sp.latin1 ? `  <link rel="preload" href="/assets/inter-latin-var.woff2" as="fo
         <span class="kicker">${esc(kopfzeile)}</span>
         <h1>${esc(d.titel)}</h1>
         <p class="sub">${esc(t.einleitung)}</p>
-        <div class="cta"><a class="btn" href="${play(c, 'kopf')}" target="_blank" rel="noopener">${PLAY_SYMBOL}Google Play</a></div>
+        <div class="cta"><a class="btn" href="${play(c, 'kopf')}" target="_blank" rel="noopener">${PLAY_SYMBOL}Google Play</a>${einfuehrungKnopf(c)}</div>
       </div>
     </div>
 

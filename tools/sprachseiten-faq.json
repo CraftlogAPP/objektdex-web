@@ -20,6 +20,10 @@
     "Yes, with Pro. In the property, open “Client link” and switch on “Automatic record by email” with your client’s email address. Your client then receives the service record weekly or after every day with jobs – with time, services done, GPS confirmation, defects and a link to the photos. No account, no app. Unsubscribing takes one click in the email."
    ],
    [
+    "How do I pass a defect on to the property manager or a contractor?",
+    "Open the defect and tap “Forward defect”: text, photos and address go out as a PDF – by email or messenger, just as you like. This also works in the free version."
+   ],
+   [
     "Can a saved job be changed afterwards?",
     "No. Every job gets the server time and a verification code on arrival. Corrections are only possible as a cancellation with a reason by the owner – the entry stays visible."
    ],
@@ -55,6 +59,10 @@
    [
     "Le gestionnaire immobilier peut-il recevoir le relevé par e-mail ?",
     "Oui, avec Pro. Sur le site, ouvrez « Lien client » et activez « Relevé automatique par e-mail » avec l’adresse e-mail de votre client. Il reçoit alors le relevé des prestations chaque semaine ou après chaque jour d’intervention – avec l’heure, les prestations réalisées, la confirmation GPS, les défauts et un lien vers les photos. Sans compte, sans application. Un clic dans l’e-mail suffit pour se désabonner."
+   ],
+   [
+    "Comment transmettre un défaut au gestionnaire immobilier ou à un artisan ?",
+    "Ouvrez le défaut et touchez « Transmettre le défaut » : texte, photos et adresse partent en PDF, par e-mail ou par messagerie, comme vous voulez. Cela fonctionne aussi dans la version gratuite."
    ],
    [
     "Une intervention enregistrée peut-elle être modifiée après coup ?",
@@ -94,6 +102,10 @@
     "Sì, con Pro. Nell’immobile apri “Link cliente” e attiva “Registro automatico via e-mail” con l’indirizzo e-mail del tuo cliente. Il cliente riceve così il registro dei servizi ogni settimana o dopo ogni giorno di intervento – con orario, servizi svolti, conferma GPS, difetti e link alle foto. Senza account, senza app. Per disiscriversi basta un clic nell’e-mail."
    ],
    [
+    "Come inoltro un difetto all’amministratore o a un artigiano?",
+    "Apri il difetto e tocca «Inoltra difetto»: testo, foto e indirizzo partono in PDF, via e-mail o messenger, come preferisci. Funziona anche nella versione gratuita."
+   ],
+   [
     "Un intervento salvato si può modificare dopo?",
     "No. Ogni intervento riceve all’arrivo l’ora del server e un codice di verifica. Le correzioni sono possibili solo come annullamento motivato da parte del titolare – la voce resta visibile."
    ],
@@ -129,6 +141,10 @@
    [
     "Kan de vastgoedbeheerder het verslag per e-mail krijgen?",
     "Ja, met Pro. Open bij het object ‘Klantlink’ en zet ‘Verslag automatisch per e-mail’ aan met het e-mailadres van je opdrachtgever. Je opdrachtgever krijgt dan het dienstenverslag wekelijks of na elke inzetdag – met tijd, uitgevoerde diensten, gps-bevestiging, gebreken en een link naar de foto’s. Zonder account, zonder app. Afmelden kan met één klik in de e-mail."
+   ],
+   [
+    "Hoe stuur ik een gebrek door naar de vastgoedbeheerder of een vakman?",
+    "Open het gebrek en tik op ‘Gebrek doorsturen’: tekst, foto’s en adres gaan als pdf de deur uit, per e-mail of messenger, zoals je wilt. Dit werkt ook in de gratis versie."
    ],
    [
     "Kan een opgeslagen inzet achteraf worden gewijzigd?",
@@ -168,6 +184,10 @@
     "Tak, w Pro. W obiekcie otwórz „Link dla klienta” i włącz „Automatyczny raport e-mailem” z adresem e-mail klienta. Klient dostaje wtedy raport z usług co tydzień lub po każdym dniu zleceń – z godziną, wykonanymi usługami, potwierdzeniem GPS, usterkami i linkiem do zdjęć. Bez konta, bez aplikacji. Wypisać się można jednym kliknięciem w e-mailu."
    ],
    [
+    "Jak przekazać usterkę zarządcy lub fachowcowi?",
+    "Otwórz usterkę i dotknij „Przekaż usterkę”: opis, zdjęcia i adres wyślesz jako PDF – e-mailem lub komunikatorem, jak wolisz. Działa to także w wersji bezpłatnej."
+   ],
+   [
     "Czy zapisane zlecenie można później zmienić?",
     "Nie. Każde zlecenie otrzymuje przy odbiorze czas serwera i kod weryfikacyjny. Poprawki są możliwe tylko jako anulowanie z uzasadnieniem przez właściciela – wpis pozostaje widoczny."
    ],
@@ -203,6 +223,10 @@
    [
     "Může správce nemovitosti dostávat doklad e-mailem?",
     "Ano, s Pro. U objektu otevřete „Zákaznický odkaz“ a zapněte „Automatický doklad e-mailem“ s e-mailovou adresou zákazníka. Zákazník pak dostává doklad o službách týdně nebo po každém dni se zásahem – s časem, provedenými službami, potvrzením GPS, závadami a odkazem na fotky. Bez účtu, bez aplikace. Odhlásit se lze jedním kliknutím v e-mailu."
+   ],
+   [
+    "Jak předám závadu správci nemovitosti nebo řemeslníkovi?",
+    "Otevřete závadu a klepněte na „Přeposlat závadu“: text, fotky a adresa odejdou jako PDF, e-mailem nebo přes messenger, jak chcete. Funguje to i v bezplatné verzi."
    ],
    [
     "Lze uložený zásah dodatečně změnit?",
@@ -242,6 +266,10 @@
     "Igen, a Pro-val. Az ingatlannál nyisd meg az „Ügyféllink” részt, és kapcsold be az „Automatikus igazolás e-mailben” funkciót a megrendelőd e-mail-címével. A megrendelőd ezután hetente vagy minden munkanap után megkapja a munkaigazolást – időponttal, elvégzett feladatokkal, GPS-megerősítéssel, hibákkal és fotólinkkel. Fiók és app nélkül. Leiratkozni egy kattintással lehet az e-mailben."
    ],
    [
+    "Hogyan továbbítok egy hibát az ingatlankezelőnek vagy egy szakembernek?",
+    "Nyisd meg a hibát, és koppints a „Hiba továbbítása” gombra: a szöveg, a fotók és a cím PDF-ben megy tovább, e-mailben vagy üzenetküldőn, ahogy szeretnéd. Ez az ingyenes verzióban is működik."
+   ],
+   [
     "Módosítható utólag egy mentett munka?",
     "Nem. Minden munka beérkezéskor megkapja a szerveridőt és egy ellenőrző kódot. Javítás csak a tulajdonos indokolt sztornójával lehetséges – a bejegyzés látható marad."
    ],
@@ -277,6 +305,10 @@
    [
     "Poate primi administratorul de imobil dovada prin e-mail?",
     "Da, cu Pro. La obiectiv deschideți „Link pentru client” și activați „Dovadă automată prin e-mail” cu adresa de e-mail a clientului. Clientul primește apoi dovada serviciilor săptămânal sau după fiecare zi cu intervenții – cu oră, servicii efectuate, confirmare GPS, defecte și link către fotografii. Fără cont, fără aplicație. Dezabonarea se face cu un clic din e-mail."
+   ],
+   [
+    "Cum trimit un defect administratorului sau unui meseriaș?",
+    "Deschideți defectul și atingeți „Trimiteți defectul mai departe”: textul, fotografiile și adresa pleacă ca PDF, prin e-mail sau messenger, cum doriți. Funcționează și în versiunea gratuită."
    ],
    [
     "Poate fi modificată ulterior o intervenție salvată?",
@@ -316,6 +348,10 @@
     "Да, с Pro. В обекта отворете „Линк за клиента“ и включете „Автоматичен протокол по имейл“ с имейл адреса на клиента. Клиентът тогава получава протокола за услугите седмично или след всеки ден с обслужване – с час, извършени услуги, GPS потвърждение, дефекти и линк към снимките. Без профил, без приложение. Отписването става с едно кликване в имейла."
    ],
    [
+    "Как да препратя дефект до домоуправителя или майстор?",
+    "Отворете дефекта и докоснете „Препратете дефекта“: текстът, снимките и адресът се изпращат като PDF, по имейл или месинджър, както желаете. Това работи и в безплатната версия."
+   ],
+   [
     "Може ли записано обслужване да се промени по-късно?",
     "Не. Всяко обслужване получава при пристигане часа на сървъра и код за проверка. Корекции са възможни само като анулиране с обосновка от собственика – записът остава видим."
    ],
@@ -351,6 +387,10 @@
    [
     "Voiko isännöitsijä saada raportin sähköpostilla?",
     "Kyllä, Pro-tilauksella. Avaa kohteessa ”Asiakaslinkki” ja kytke päälle ”Raportti automaattisesti sähköpostilla” tilaajasi sähköpostiosoitteella. Tilaaja saa silloin tehtäväraportin viikoittain tai jokaisen käyntipäivän jälkeen – kellonaika, tehdyt tehtävät, GPS-vahvistus, viat ja linkki kuviin. Ilman tiliä, ilman sovellusta. Tilauksen voi perua yhdellä napsautuksella sähköpostista."
+   ],
+   [
+    "Miten välitän vian isännöitsijälle tai korjaajalle?",
+    "Avaa vika ja napauta ”Välitä vika”: teksti, kuvat ja osoite lähtevät PDF:nä sähköpostilla tai viestisovelluksella, miten haluat. Tämä toimii myös ilmaisversiossa."
    ],
    [
     "Voiko tallennettua käyntiä muuttaa jälkikäteen?",
@@ -390,6 +430,10 @@
     "Ja, med Pro. Öppna ”Kundlänk” i fastigheten och slå på ”Rapport automatiskt via e-post” med din kunds e-postadress. Kunden får då tjänsterapporten varje vecka eller efter varje insatsdag – med tid, utförda tjänster, GPS-bekräftelse, brister och länk till fotona. Utan konto, utan app. Avregistrering sker med ett klick i mejlet."
    ],
    [
+    "Hur skickar jag en brist vidare till fastighetsförvaltaren eller en hantverkare?",
+    "Öppna bristen och tryck på ”Vidarebefordra brist”: text, foton och adress skickas som pdf, via e-post eller meddelandeapp, som du vill. Det fungerar även i gratisversionen."
+   ],
+   [
     "Kan en sparad insats ändras i efterhand?",
     "Nej. Varje insats får vid ankomsten serverns tid och en verifieringskod. Rättelser går bara som makulering med motivering av ägaren – posten förblir synlig."
    ],
@@ -427,6 +471,10 @@
     "Ja, med Pro. Åpne «Kundelenke» på eiendommen og slå på «Automatisk dokumentasjon på e-post» med e-postadressen til oppdragsgiveren. Oppdragsgiveren får da tjenesterapporten ukentlig eller etter hver oppdragsdag – med klokkeslett, utførte tjenester, GPS-bekreftelse, avvik og lenke til bildene. Uten konto, uten app. Avmelding skjer med ett klikk i e-posten."
    ],
    [
+    "Hvordan sender jeg et avvik videre til eiendomsforvalteren eller en håndverker?",
+    "Åpne avviket og trykk på «Videresend avvik»: tekst, bilder og adresse sendes som PDF, på e-post eller meldingsapp, som du vil. Dette fungerer også i gratisversjonen."
+   ],
+   [
     "Kan et lagret oppdrag endres i ettertid?",
     "Nei. Hvert oppdrag får serverens tid og en kontrollkode ved mottak. Rettelser er bare mulig som annullering med begrunnelse fra eieren – oppføringen forblir synlig."
    ],
@@ -462,6 +510,10 @@
    [
     "Kan ejendomsadministratoren få dokumentationen på e-mail?",
     "Ja, med Pro. Åbn »Kundelink« på ejendommen, og slå »Automatisk dokumentation pr. mail« til med din kundes e-mailadresse. Kunden får så ydelsesrapporten ugentligt eller efter hver opgavedag – med klokkeslæt, udførte ydelser, GPS-bekræftelse, mangler og link til fotoene. Uden konto, uden app. Afmelding sker med ét klik i e-mailen."
+   ],
+   [
+    "Hvordan sender jeg en mangel videre til ejendomsadministratoren eller en håndværker?",
+    "Åbn manglen, og tryk på »Videresend mangel«: tekst, fotos og adresse sendes som PDF, på e-mail eller beskedapp, som du vil. Det virker også i gratisversionen."
    ],
    [
     "Kan en gemt opgave ændres bagefter?",

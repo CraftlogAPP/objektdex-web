@@ -9,6 +9,9 @@
  * kein Wetter-Guide, keine Rechnungen, keine Pakete – das gibt es nur auf Deutsch) + Fragen & Antworten aus
  * tools/sprachseiten-faq.json. Rechtstexte: /<code>/terms.html usw. (Titel wörtlich aus den Rechtsseiten).
  * Deutsch (index.html): nur die hreflang-Zeilen nach <!-- seo:end --> werden gesetzt, sonst nichts.
+ * ACHTUNG 22.12.2026: Die Seiten enthalten inzwischen App-Bilder, den Abschnitt zum Selbst-Ausprobieren und das neue
+ * Teilen-Bild – beides kennt dieses Skript NICHT. Ein Lauf würde sie entfernen. Bis es nachgezogen ist, Texte direkt in den
+ * Seiten ändern (und in sprachseiten-faq.json mitführen).
  * Prüfung danach: node tools/sprachseiten-pruefen.js
  */
 'use strict';
@@ -224,7 +227,7 @@ function seite(c, d) {
   const sp = SPRACHEN[c];
   const t = zerlegen(c, d.lang);
   const f = FAQ[c];
-  if (!f || f.fragen.length !== 7) throw new Error(`sprachseiten-faq.json: ${c} fehlt oder nicht 7 Fragen`); // 7 seit 20.12.2026 (Nachweis per Mail)
+  if (!f || f.fragen.length !== 8) throw new Error(`sprachseiten-faq.json: ${c} fehlt oder nicht 8 Fragen`); // 8 seit 22.12.2026 (Mangel weiterleiten)
   if (!VERTRAG[c]) throw new Error(`vertrag-links.json: ${c} fehlt`);
   const url = `${BASIS}/${c}/`;
   const kopfzeile = d.kurz.split(/[\s\u00a0]*:\s/u)[0];

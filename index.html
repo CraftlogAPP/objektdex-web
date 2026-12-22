@@ -110,7 +110,7 @@
       <div class="wrap">
         <div class="head rv">
           <p class="eyebrow">Selbst ausprobieren</p>
-          <h2>Links das Treppenhaus. Rechts der Beleg.</h2>
+          <h2>Treppenhaus fertig. Beleg auch.</h2>
           <p class="lead">Tipp an, was heute erledigt ist. Im Nachweis steht Soll gegen Ist, genau so bekommt es die Hausverwaltung.</p>
         </div>
         <div class="pb rv" data-pb>
@@ -375,9 +375,9 @@
       var P = [].slice.call(w.querySelectorAll('.pb-p')), Z = [].slice.call(w.querySelectorAll('.pb-z li')), leer = Z[0].querySelector('em').innerHTML;
       var stand = w.querySelector('[role=status]'), stempel = w.querySelector('.pb-stempel'), F = { g: '#15803d', o: '#b45309', r: '#b91c1c' }, S = [];
       var folge = 'folge' in w.dataset, neutral = 'neutral' in w.dataset, sprich = 'sprich' in w.dataset, fragen = 'fragen' in w.dataset;
-      var en = function () { return document.documentElement.lang === 'en'; };
-      var zahl = function (n) { return n.toLocaleString(en() ? 'en' : 'de', { maximumFractionDigits: 2 }); };
-      var tag = function (d) { return d.toLocaleDateString(en() ? 'en-GB' : 'de-DE', { day: 'numeric', month: 'long', year: 'numeric' }); };
+      var L = function () { return document.documentElement.lang || 'de'; }, en = function () { return L() === 'en'; };
+      var zahl = function (n) { return n.toLocaleString(L(), { maximumFractionDigits: 2 }); };
+      var tag = function (d) { return d.toLocaleDateString(en() ? 'en-GB' : L(), { day: 'numeric', month: 'long', year: 'numeric' }); };
       var druck = function (l, b) { l.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); };
       function regler(i) {
         var r = P[i].querySelector('input'), v = +r.value, o = JSON.parse(r.dataset.ok), gut = o[1] === 'bis' ? v <= o[0] : v >= o[0];
@@ -392,7 +392,7 @@
           if (s) { fertig++; sum[s.k || 0] += w0; alle++; if (!s.ok && 'gor'.indexOf(s.f) >= 'gor'.indexOf(schlimm || 'g')) schlimm = s.f; }
           if (folge) P[i].querySelector('button').disabled = i > 0 && !S[i - 1];
         });
-        stand.textContent = fertig + (en() ? ' of ' : ' von ') + Z.length;
+        stand.textContent = fertig + ({ de: ' von ', en: ' of ' }[L()] || ' / ') + Z.length;
         [].forEach.call(w.querySelectorAll('[data-sum]'), function (b) { b.textContent = zahl(sum[+b.dataset.sum || 0]) + '\u00a0' + EINHEIT(); });
         var bal = w.querySelector('.pb-b i'); if (bal) bal.style.transform = 'scaleX(' + fertig / Z.length + ')';
         var so = w.querySelector('[data-soll]'); if (so) so.textContent = Z.length + ' / ' + fertig;
@@ -411,7 +411,7 @@
           if (b.classList.contains('pb-tipp')) {
             var an = !S[i]; if (!an && folge) return;
             b.setAttribute('aria-pressed', an ? 'true' : 'false');
-            S[i] = an ? { ok: true, t: sprich ? '✓' : +(Z[i].dataset.wert || 0) || Z[i].dataset.wert ? zahl(+Z[i].dataset.wert) + '\u00a0' + EINHEIT() : new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) } : null;
+            S[i] = an ? { ok: true, t: sprich ? '✓' : +(Z[i].dataset.wert || 0) || Z[i].dataset.wert ? zahl(+Z[i].dataset.wert) + '\u00a0' + EINHEIT() : new Date().toLocaleTimeString(en() ? 'en-GB' : L(), { hour: '2-digit', minute: '2-digit' }) } : null;
           } else if (b.closest('.pb-st')) {
             druck([].slice.call(p.querySelectorAll('.pb-st button')), b); S[i] = { f: b.dataset.s, t: b.innerHTML, ok: false };
           } else {

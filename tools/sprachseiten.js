@@ -229,7 +229,7 @@ function seite(c, d) {
   const url = `${BASIS}/${c}/`;
   const kopfzeile = d.kurz.split(/[\s\u00a0]*:\s/u)[0];
   const titelSeite = `${kopfzeile} | ObjektDex`;
-  const ogBild = `${BASIS}/og-image.png`;
+  const ogBild = `${BASIS}/${c}/og-image.png`;
   const schrift = sp.latin1 ? "'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" : "system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif";
   const ld = {
     '@context': 'https://schema.org',

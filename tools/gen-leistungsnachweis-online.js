@@ -16,7 +16,7 @@ const PLAY = 'https://play.google.com/store/apps/details?id=com.objektdex.app&am
 
 const TITLE = 'Leistungsnachweis online ausfüllen – gratis als PDF | ObjektDex';
 const OGT = 'Leistungsnachweis für Hausbetreuung online ausfüllen und als PDF speichern';
-const DESC = 'Leistungsnachweis für Hausmeister, Hausbetreuung und Reinigung gratis online: Einsätze mit Zeit und Leistungen eintragen, Monatsübersicht, PDF oder Excel. Ohne Konto.';
+const DESC = 'Leistungsnachweis für Hausmeister, Hausbetreuung und Reinigung gratis online: Einsätze mit Zeit eintragen, Monatsübersicht, PDF oder Excel. Ohne Konto.';
 
 const LEISTUNGEN = ['Treppenhausreinigung', 'Mülltonnen raus/rein', 'Rasen mähen', 'Hecke schneiden', 'Laub entfernen', 'Kehren',
   'Kontrollgang', 'Leuchtmittel prüfen', 'Spielplatz-Sichtkontrolle', 'Zählerstände', 'Sonderreinigung'];

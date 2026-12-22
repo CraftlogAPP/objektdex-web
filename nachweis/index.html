@@ -191,7 +191,8 @@
     const z = document.querySelector('#zoom img');
     if (z) z.alt = t('fotoGross');
   }
-  const t = (k, p) => String(T[k] ?? TX.de[k] ?? '').replace(/\{(\w+)\}/g, (a, x) => (p && x in p ? String(p[x]) : a));
+  // Endet der Wert selbst mit Punkt („Huber e.U.“), entfällt der Satzpunkt dahinter
+  const t = (k, p) => String(T[k] ?? TX.de[k] ?? '').replace(/\{(\w+)\}(\.(?=\s|$))?/g, (a, x, punkt = '') => (p && x in p ? String(p[x]) + (String(p[x]).endsWith('.') ? '' : punkt) : a));
   const mz = (k, n) => { const f = T[k] || TX.de[k]; return String(f[new Intl.PluralRules(LOC).select(n)] ?? f.other).replace('{n}', String(n)); };
   const gross = (x) => (L === 'de' ? x : x.charAt(0).toLocaleUpperCase(LOC) + x.slice(1));
   setzeSprache(L);

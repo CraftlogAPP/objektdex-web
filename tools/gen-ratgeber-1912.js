@@ -63,7 +63,7 @@ const SEITEN = [
           <tr><td>Technik</td><td>Zählerstände ablesen</td><td>monatlich oder jährlich</td></tr>
         </tbody>
       </table>
-      <p>Beim Heckenschnitt gilt in Deutschland: Vom 1. März bis 30. September sind nur schonende Form- und Pflegeschnitte erlaubt, starke Rückschnitte nicht (§ 39 Abs. 5 BNatSchG). Den Winterdienst führst du am besten als eigene Position mit eigenem Nachweis, mehr dazu bei <a href="https://winterdex.dexware.app/ratgeber-winterdienst-hausverwaltung.html">Winterdienst für Hausverwaltungen</a>.</p>
+      <p>Beim Heckenschnitt gilt in Deutschland: Vom 1. März bis 30. September sind nur schonende Form- und Pflegeschnitte erlaubt, starke Rückschnitte nicht (§ 39 Abs. 5 BNatSchG). Den Winterdienst führst du am besten als eigene Position mit eigenem Nachweis, mehr dazu bei <a href="https://dexware.app/winterdex/ratgeber-winterdienst-hausverwaltung.html">Winterdienst für Hausverwaltungen</a>.</p>
 
       <h2>So wird das Verzeichnis prüfbar</h2>
       <ul>
@@ -204,7 +204,7 @@ const SEITEN = [
       ['Kann ein Mieter Nachweise über die Hausmeistertätigkeit verlangen?', 'Mieter dürfen die Belege zur Betriebskostenabrechnung einsehen. Ein Leistungsnachweis mit Einsätzen und Soll/Ist macht es leichter, die Frage zu beantworten, ob die Leistungen erbracht wurden.'],
       ['Wie wird der Reparaturanteil herausgerechnet?', 'Am einfachsten, indem Reparaturen gar nicht erst in der Hauswart-Pauschale stecken, sondern gesondert beauftragt und abgerechnet werden. Sonst muss der Anteil nachvollziehbar abgezogen werden.'],
     ],
-    weiter: [['ratgeber-leistungsnachweis-hausbetreuung.html', 'Leistungsnachweis für Hausbetreuung', 'Was hineingehört'], ['ratgeber-leistungsverzeichnis-hausmeister.html', 'Leistungsverzeichnis Hausmeister', 'Muster und Turnus'], ['ratgeber-treppenhausreinigung-nachweis.html', 'Treppenhausreinigung nachweisen', 'Reinigungsplan und Nachweis'], ['https://winterdex.dexware.app/ratgeber-winterdienst-hausverwaltung.html', 'Winterdienst für Hausverwaltungen', 'Pflichten und Nachweis im Winter']],
+    weiter: [['ratgeber-leistungsnachweis-hausbetreuung.html', 'Leistungsnachweis für Hausbetreuung', 'Was hineingehört'], ['ratgeber-leistungsverzeichnis-hausmeister.html', 'Leistungsverzeichnis Hausmeister', 'Muster und Turnus'], ['ratgeber-treppenhausreinigung-nachweis.html', 'Treppenhausreinigung nachweisen', 'Reinigungsplan und Nachweis'], ['https://dexware.app/winterdex/ratgeber-winterdienst-hausverwaltung.html', 'Winterdienst für Hausverwaltungen', 'Pflichten und Nachweis im Winter']],
     hinweis: 'Dieser Ratgeber gibt einen allgemeinen Überblick über die Rechtslage in Deutschland (Stand 12/2026) und ersetzt keine Rechtsberatung. Maßgeblich sind Mietvertrag und die geltenden Gesetze.',
   },
 ];

@@ -82,7 +82,7 @@
         <p class="translation" role="note">This is a translation. <a href="/datenschutz.html" hreflang="de" lang="de">The German version</a> is legally binding.</p>
 
     <h1>Privacy Policy</h1>
-    <p class="stand">Last updated: 23 Dec 2026 · Applies to the mobile app “ObjektDex”, the client view (read-only link), the record by email to clients and this website.</p>
+    <p class="stand">Last updated: 24 Dec 2026 · Applies to the mobile app “ObjektDex”, the client view (read-only link), the record by email to clients and this website.</p>
 
     <h2>1. Controller</h2>
     <p>Alexander Pfalz<br>Hofsatz 29, 7082 Donnerskirchen, Austria<br>Email: datenschutz@dexware.app</p>
@@ -91,7 +91,7 @@
     <h2>2. Overview</h2>
     <ul>
       <li>No advertising, no advertising tracking, no sale of data.</li>
-      <li>Location is recorded <strong>only at the moment a job is logged</strong> and <strong>during a round you have started yourself</strong> — otherwise never, and never in the background without a started round. So that the app can offer a property nearby, it also checks once when opened, <strong>only on the device</strong>, whether you are at one of your properties (without storing, without sending).</li>
+      <li>Location is recorded <strong>only at the moment a job is logged</strong> and <strong>during a round you have started yourself</strong> as well as <strong>when you use it for a property, start a route via several properties or open the map</strong> — otherwise never, and never in the background without a started round. So that the app can offer a property nearby, it also checks once when opened, <strong>only on the device</strong>, whether you are at one of your properties (without storing, without sending).</li>
       <li>Your data are stored in your account (EU data centre) and belong to you.</li>
       <li>Account deletion at any time directly in the app (More → Settings → Delete account).</li>
       <li>Record by email (Pro, optional): your client receives the service record by email weekly or after every day with a job — without names of people, unsubscribe with one click, no evaluation of opens and clicks (letter k).</li>
@@ -107,13 +107,14 @@
     <p>When a job is logged, we store the start and end, the services completed, optional notes and photos, the name under “Logged by” (“Dokumentiert von”) and – if permitted – a GPS stamp. On receipt, our server adds the time of receipt, the distance of the GPS stamp from the property and a verification code (SHA-256); saved jobs can no longer be changed afterwards, only cancelled with a reason. We store reported defects with text, photos, name and time, as well as who marked them as done and when. Purpose: proof of the services provided to clients. Legal basis: Art. 6(1)(b) and (f) GDPR (legitimate interest in traceable documentation).</p>
     <p>A job that has been started but not yet saved (photos, note, defects, ticked services, GPS stamp) is buffered only on your device so that it is not lost if the phone closes the app (e.g. while the camera is open). It is deleted from the device when it is saved, when it is discarded or at the latest after 6 hours, and is only transmitted to us when it is saved.</p>
     <h3>d) Location</h3>
-    <p>Location is used in three cases:</p>
+    <p>Location is used in four cases:</p>
     <ul>
       <li><strong>Logging a job:</strong> Before the first request, the app explains what it is for. After that, the position is determined once when the job is opened (for at most about 20 seconds, until it is accurate enough) and stored as a GPS stamp. Location is then switched off again.</li>
       <li><strong>“Record round” (Pro):</strong> After you tap “Start”, the app records the route (positions with time and accuracy) until you end or discard the round — even when the screen is locked. During the recording, Android shows a persistent notification (foreground service), iOS the blue location indicator.</li>
       <li><strong>“You're at …” (property nearby):</strong> If you have already allowed the app precise location, it reads the position of the device once when the “Today” and “Properties” tabs are opened and when you return to the app (first the last known position, otherwise a new determination of at most about 8 seconds; at most every 20 seconds). If a property of your business that is still open today is nearby (up to about 150 m), the app shows it at the top for logging. The position is compared with the property addresses only on the device and is neither stored nor transmitted to us or third parties. Without location permission, the app does not ask for it for this purpose.</li>
+      <li><strong>Property location, route and map:</strong> If you use your current location for a property or start a route via several properties, the app determines your position once. When you open the map, it shows your position if you have allowed the app to access your location.</li>
     </ul>
-    <p>Outside these three cases, <strong>no location tracking</strong> takes place; the “Allow all the time” location permission is not used. Without location permission, the app remains usable (jobs are then logged without a GPS stamp). If team members of a business use the app, the business informs them about the GPS stamp; recording takes place only while the person is logging a job themselves or has started a round. Legal basis: Art. 6(1)(b) and (f) GDPR.</p>
+    <p>Outside these four cases, <strong>no location tracking</strong> takes place; the “Allow all the time” location permission is not used. Without location permission, the app remains usable (jobs are then logged without a GPS stamp). If team members of a business use the app, the business informs them about the GPS stamp; recording takes place only while the person is logging a job themselves or has started a round. Legal basis: Art. 6(1)(b) and (f) GDPR.</p>
     <h3>e) Client link (read-only link, Pro)</h3>
     <p>The owner can create a read-only link for each property and pass it on, e.g. to the property management. Anyone who opens the link sees, without an account: the name and address of the property, the business name, the jobs of the last few weeks (time, services, notes, photos, whether there is a GPS stamp and the distance from the property), planned vs. done per service, ticked checklists (check items with result and note) and the defects. <strong>People appear only with first name and initial</strong>; email addresses, coordinates and account identifiers are not displayed. Only a hash value of the link (not the link itself), the number of views and the time of the last view are stored. The owner can revoke any link at any time. Legal basis: Art. 6(1)(b) and (f) GDPR.</p>
     <h3>f) Reminders</h3>

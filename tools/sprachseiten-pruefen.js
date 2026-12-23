@@ -125,7 +125,7 @@ async function main() {
   }
 
   // deutsche Startseite: nur hreflang-Zeilen und der Abfuhrkalender (tools/abfuhrkalender.js) dazu
-  const ohneAbfuhr = (t) => t.replace(/[ \t]*<!-- abfuhr:start -->[\s\S]*?<!-- abfuhr:ende -->\n?/g, '').replace(/(<script type="application\/ld\+json">)(.*?"FAQPage".*?)(<\/script>)/, (_, a, j, z) => { const d = JSON.parse(j); d.mainEntity = d.mainEntity.filter((q) => !q.name.includes('Abfuhrkalender')); return a + JSON.stringify(d) + z; });
+  const ohneAbfuhr = (t) => t.replace('<a href="ratgeber-abfuhrkalender-hausmeister.html">Abfuhrkalender 2027</a>', '').replace(/[ \t]*<!-- abfuhr:start -->[\s\S]*?<!-- abfuhr:ende -->\n?/g, '').replace(/(<script type="application\/ld\+json">)(.*?"FAQPage".*?)(<\/script>)/, (_, a, j, z) => { const d = JSON.parse(j); d.mainEntity = d.mainEntity.filter((q) => !q.name.includes('Abfuhrkalender')); return a + JSON.stringify(d) + z; });
   const ohneHl = (t) => ohneAbfuhr(t.replace(/\r\n/g, '\n')).replace(/  <link rel="alternate" hreflang="[a-z-]+" href="[^"]+" \/>\n/g, '');
   const de = lies(path.join(ROOT, 'index.html'));
   const git = execFileSync('git', ['-C', ROOT, 'show', `${BASIS}:index.html`], { encoding: 'utf8' });

@@ -239,7 +239,7 @@ function sitemap() {
 }
 function llms(app) {
   const t = T.de, x = (s) => ohne(satz('de', app, s));
-  let s = lies('llms.txt').split('\n').filter((z) => !z.includes('bfuhrkalender')).join('\n');
+  let s = lies('llms.txt').split('\n').filter((z) => !z.includes('bfuhrkalender') || z.includes('ratgeber-abfuhrkalender')).join('\n');
   s = einmal(s, '- Was sieht die Hausverwaltung über den Link?', `- ${x(t.frage)} ${x(t.antwort)}\n- Was sieht die Hausverwaltung über den Link?`, 'llms.txt');
   return einmal(s, '## Ratgeber\n', `## Ratgeber\n- [Abfuhrkalender übernehmen (Anleitung)](${BASIS}/abfuhrkalender.html): Abfuhrtermine aus der Kalenderdatei (.ics) des Entsorgers übernehmen oder im Monatskalender antippen, in 14 Sprachen (/<code>/collection-calendar.html).\n`, 'llms.txt');
 }

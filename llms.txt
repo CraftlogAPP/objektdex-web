@@ -69,6 +69,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 - [Leistungsverzeichnis Hausmeister mit Muster](https://objektdex.dexware.app/ratgeber-leistungsverzeichnis-hausmeister.html): Welche Positionen ins Leistungsverzeichnis für Hausmeister und Hausbetreuung gehören, übliche Turnusse als Muster-Tabelle.
 - [Unkraut auf dem Gehweg: wer muss es entfernen?](https://objektdex.dexware.app/ratgeber-unkraut-gehweg-entfernen.html): Wer laut Satzung reinigen muss, Verbot von Unkrautvernichtern auf Pflaster (§ 12 PflSchG), erlaubte Methoden und Nachweis.
 - [Hauswartkosten in der Betriebskostenabrechnung](https://objektdex.dexware.app/ratgeber-hauswart-betriebskosten.html): Was nach § 2 Nr. 14 BetrKV umlagefähig ist, keine Doppelabrechnung, Belegeinsicht und Leistungsnachweis.
+- [Abfuhrkalender für Hausmeister: viele Objekte, keine vergessene Tonne](https://objektdex.dexware.app/ratgeber-abfuhrkalender-hausmeister.html): Abfuhrkalender für viele Objekte: woher die Kalenderdatei kommt, was bei Feiertagen und Montagsabfuhr zu tun ist und wie du das Rausstellen belegst.
 
 ## Rechtliches
 

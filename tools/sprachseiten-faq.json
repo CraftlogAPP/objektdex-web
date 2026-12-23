@@ -12,6 +12,10 @@
     "No. The location is only saved at the moment a job is logged and during a round that you start yourself. Without location permission the app keeps working – jobs are then saved without a GPS stamp."
    ],
    [
+    "Can I use the collection calendar for the bins?",
+    "Yes. Choose the calendar file (.ics) from your waste collector and use the dates for several properties at once. Or tap the collection days in the month calendar. You decide whether the bins go out on collection day, the day before or the last working day before it. The app can’t read a calendar in PDF format."
+   ],
+   [
     "What does the property manager see?",
     "With Pro you share a read-only link per property: the latest jobs, planned vs. done and defects in the browser, without an account. People appear only with first name and initial, and you can revoke the link at any time."
    ],
@@ -51,6 +55,14 @@
    [
     "ObjektDex suit-il en permanence la position de mes équipes ?",
     "Non. La position n’est enregistrée qu’au moment où une intervention est enregistrée et pendant une ronde que vous lancez vous-même. Sans autorisation de localisation, l’application continue de fonctionner – les interventions sont alors enregistrées sans tampon GPS."
+   ],
+   [
+    "Puis-je utiliser le calendrier de collecte des poubelles ?",
+    "Oui. Choisissez le fichier calendrier (.ics) de votre service de collecte et appliquez les dates à plusieurs sites à la fois. Ou touchez les jours de collecte dans le calendrier du mois. Vous indiquez si les bacs sortent le jour de la collecte, la veille ou le dernier jour ouvré précédent. L’app ne peut pas lire un calendrier PDF."
+   ],
+   [
+    "Puis-je reprendre le calendrier de collecte des poubelles ?",
+    "Oui. Choisissez le fichier calendrier (.ics) de votre service de collecte et appliquez les dates à plusieurs sites à la fois. Ou touchez les jours de collecte dans le calendrier du mois. Vous indiquez si les bacs sortent le jour de la collecte, la veille ou le dernier jour ouvré précédent. L’app ne peut pas lire un calendrier PDF."
    ],
    [
     "Que voit le gestionnaire immobilier ?",
@@ -94,6 +106,10 @@
     "No. La posizione viene salvata solo nel momento in cui registri un intervento e durante un giro che avvii tu stesso. Senza autorizzazione alla posizione l’app continua a funzionare – gli interventi vengono salvati senza timbro GPS."
    ],
    [
+    "Posso usare il calendario della raccolta per i bidoni?",
+    "Sì. Scegli il file del calendario (.ics) del servizio rifiuti e usa le date per più immobili insieme. Oppure tocca i giorni di raccolta nel calendario del mese. Decidi tu se i bidoni vanno fuori il giorno della raccolta, il giorno prima o l’ultimo giorno lavorativo precedente. L’app non legge un calendario in PDF."
+   ],
+   [
     "Cosa vede l’amministratore di condominio?",
     "Con Pro condividi un link di sola lettura per ogni immobile: gli ultimi interventi, previsto / fatto e i difetti nel browser, senza account. Le persone compaiono solo con nome e iniziale, e puoi revocare il link in qualsiasi momento."
    ],
@@ -133,6 +149,10 @@
    [
     "Houdt ObjektDex voortdurend bij waar mijn medewerkers zijn?",
     "Nee. De locatie wordt alleen opgeslagen op het moment dat een inzet wordt vastgelegd en tijdens een ronde die je zelf start. Zonder locatietoestemming blijft de app werken – inzetten worden dan zonder GPS-stempel opgeslagen."
+   ],
+   [
+    "Kan ik de afvalkalender voor de containers overnemen?",
+    "Ja. Kies het kalenderbestand (.ics) van je afvalinzamelaar en neem de data voor meerdere objecten tegelijk over. Of tik de ophaaldagen aan in de maandkalender. Je bepaalt of de containers op de ophaaldag, de dag ervoor of de laatste werkdag ervoor buiten gaan. Een kalender als pdf kan de app niet lezen."
    ],
    [
     "Wat ziet de vastgoedbeheerder?",
@@ -176,6 +196,10 @@
     "Nie. Lokalizacja jest zapisywana tylko w chwili dokumentowania zlecenia i podczas obchodu, który sam uruchomisz. Bez zgody na lokalizację aplikacja działa dalej – zlecenia są wtedy zapisywane bez znacznika GPS."
    ],
    [
+    "Czy mogę użyć harmonogramu wywozu odpadów?",
+    "Tak. Wybierz plik kalendarza (.ics) od firmy odbierającej odpady i użyj terminów dla kilku obiektów naraz. Albo dotknij dni wywozu w kalendarzu miesiąca. Ustalasz, czy pojemniki są wystawiane w dniu wywozu, dzień wcześniej czy w ostatni dzień roboczy przed nim. Harmonogramu w PDF aplikacja nie odczyta."
+   ],
+   [
     "Co widzi zarządca nieruchomości?",
     "W Pro udostępniasz dla każdego obiektu link tylko do odczytu: ostatnie zlecenia, plan / wykonanie i usterki w przeglądarce, bez konta. Osoby widać tylko z imieniem i inicjałem, a link możesz w każdej chwili cofnąć."
    ],
@@ -215,6 +239,10 @@
    [
     "Sleduje ObjektDex neustále, kde jsou moji lidé?",
     "Ne. Poloha se ukládá jen v okamžiku zaznamenání zásahu a během obchůzky, kterou sami spustíte. Bez oprávnění k poloze aplikace funguje dál – zásahy se pak ukládají bez GPS razítka."
+   ],
+   [
+    "Mohu převzít kalendář svozu pro popelnice?",
+    "Ano. Vyberte soubor kalendáře (.ics) od svozové firmy a použijte termíny pro více objektů najednou. Nebo klepněte na dny svozu v měsíčním kalendáři. Určíte, zda popelnice půjdou ven v den svozu, den předem, nebo poslední pracovní den předtím. Aplikace nepřečte kalendář ve formátu PDF."
    ],
    [
     "Co vidí správce nemovitosti?",
@@ -258,6 +286,10 @@
     "Nem. A helyzetet csak egy munka rögzítésének pillanatában és egy általad elindított kör közben menti az alkalmazás. Helyhozzáférési engedély nélkül is működik – a munkák ekkor GPS-bélyegző nélkül kerülnek mentésre."
    ],
    [
+    "Átvehetem a hulladéknaptárt a kukákhoz?",
+    "Igen. Válaszd ki a hulladékszállító naptárfájlját (.ics), és használd az időpontokat egyszerre több ingatlanhoz. Vagy koppints az elszállítás napjaira a havi naptárban. Te adod meg, hogy a kukák az elszállítás napján, előző nap vagy az elszállítás előtti utolsó munkanapon kerüljenek ki. PDF-ben kapott naptárt az alkalmazás nem olvas be."
+   ],
+   [
     "Mit lát az ingatlankezelő?",
     "A Pro-val ingatlanonként csak olvasható linket osztasz meg: a legutóbbi munkákat, a terv / tény adatokat és a hibákat a böngészőben, fiók nélkül. A személyek csak keresztnévvel és kezdőbetűvel jelennek meg, a linket pedig bármikor visszavonhatod."
    ],
@@ -297,6 +329,10 @@
    [
     "Urmărește ObjektDex permanent unde se află oamenii mei?",
     "Nu. Locația este salvată doar în momentul înregistrării unei intervenții și în timpul unei ture pornite chiar de dumneavoastră. Fără permisiunea de localizare, aplicația funcționează în continuare – intervențiile sunt salvate atunci fără ștampilă GPS."
+   ],
+   [
+    "Pot prelua calendarul de colectare pentru pubele?",
+    "Da. Alegeți fișierul calendar (.ics) al firmei de salubritate și folosiți datele la mai multe obiective deodată. Sau atingeți zilele de colectare în calendarul lunii. Dumneavoastră stabiliți dacă pubelele se scot în ziua colectării, cu o zi înainte sau în ultima zi lucrătoare de dinainte. Aplicația nu poate citi un calendar în format PDF."
    ],
    [
     "Ce vede administratorul de imobil?",
@@ -340,6 +376,14 @@
     "Не. Местоположението се записва само в момента на документиране на обслужване и по време на обиколка, която стартирате сами. Без разрешение за местоположение приложението продължава да работи – обслужванията тогава се записват без GPS печат."
    ],
    [
+    "Мога ли да използвам графика за извозване на отпадъците?",
+    "Да. Изберете файла с календара (.ics) на фирмата за отпадъци и използвайте датите за няколко обекта наведнъж. Или докоснете дните за извозване в месечния календар. Вие определяте дали контейнерите се изкарват в деня на извозването, предния ден или в последния работен ден преди извозването. Приложението не чете календар в PDF."
+   ],
+   [
+    "Мога ли да използвам графика за извозване на контейнерите?",
+    "Да. Изберете файла с календара (.ics) на фирмата за отпадъци и използвайте датите за няколко обекта наведнъж. Или докоснете дните за извозване в месечния календар. Вие определяте дали контейнерите се изкарват в деня на извозването, предния ден или в последния работен ден преди това. Приложението не чете календар в PDF."
+   ],
+   [
     "Какво вижда домоуправителят?",
     "С Pro споделяте за всеки обект линк само за четене: последните обслужвания, планирано / изпълнено и дефектите в браузъра, без профил. Лицата се показват само с първо име и инициал, а линка можете да оттеглите по всяко време."
    ],
@@ -379,6 +423,10 @@
    [
     "Seuraako ObjektDex jatkuvasti, missä työntekijäni ovat?",
     "Ei. Sijainti tallennetaan vain käynnin kirjaamishetkellä ja itse käynnistämäsi kierroksen aikana. Ilman sijaintilupaa sovellus toimii edelleen – käynnit tallennetaan silloin ilman GPS-leimaa."
+   ],
+   [
+    "Voinko ottaa jäteastioiden tyhjennyskalenterin käyttöön?",
+    "Kyllä. Valitse jäteyhtiön kalenteritiedosto (.ics) ja ota päivät käyttöön usealle kohteelle kerralla. Tai napauta tyhjennyspäiviä kuukausikalenterissa. Sinä määrität, viedäänkö astiat ulos tyhjennyspäivänä, edellisenä päivänä vai viimeisenä työpäivänä ennen tyhjennystä. Sovellus ei lue PDF-muotoista kalenteria."
    ],
    [
     "Mitä isännöitsijä näkee?",
@@ -422,6 +470,10 @@
     "Nej. Platsen sparas bara i det ögonblick en insats dokumenteras och under en runda som du själv startar. Utan platsbehörighet fungerar appen ändå – insatserna sparas då utan GPS-stämpel."
    ],
    [
+    "Kan jag använda hämtningskalendern för sopkärlen?",
+    "Ja. Välj kalenderfilen (.ics) från renhållningsbolaget och använd datumen för flera fastigheter på en gång. Eller tryck på hämtningsdagarna i månadskalendern. Du bestämmer om kärlen ställs ut på hämtningsdagen, dagen innan eller sista arbetsdagen innan. Appen kan inte läsa en kalender i pdf-format."
+   ],
+   [
     "Vad ser fastighetsförvaltaren?",
     "Med Pro delar du en skrivskyddad länk per fastighet: de senaste insatserna, planerat / utfört och brister i webbläsaren, utan konto. Personer visas bara med förnamn och initial, och du kan när som helst återkalla länken."
    ],
@@ -463,6 +515,10 @@
     "Nei. Posisjonen lagres bare i det øyeblikket et oppdrag registreres, og under en runde du selv starter. Uten posisjonstillatelse fungerer appen fortsatt – oppdrag lagres da uten GPS-stempel."
    ],
    [
+    "Kan jeg bruke hentekalenderen for avfallsdunkene?",
+    "Ja. Velg kalenderfilen (.ics) fra renovasjonsselskapet og bruk datoene for flere eiendommer samtidig. Eller trykk på hentedagene i månedskalenderen. Du bestemmer om dunkene settes ut på hentedagen, dagen før eller siste arbeidsdag før. Appen kan ikke lese en kalender i PDF-format."
+   ],
+   [
     "Hva ser eiendomsforvalteren?",
     "Med Pro deler du en skrivebeskyttet lenke per eiendom: de siste oppdragene, planlagt / utført og avvik i nettleseren, uten konto. Personer vises bare med fornavn og initial, og du kan når som helst trekke tilbake lenken."
    ],
@@ -502,6 +558,10 @@
    [
     "Sporer ObjektDex hele tiden, hvor mine medarbejdere er?",
     "Nej. Positionen gemmes kun i det øjeblik, en opgave registreres, og under en runde, du selv starter. Uden placeringstilladelse fungerer appen stadig – opgaver gemmes så uden GPS-stempel."
+   ],
+   [
+    "Kan jeg bruge afhentningskalenderen til affaldsbeholderne?",
+    "Ja. Vælg kalenderfilen (.ics) fra renovationsselskabet, og brug datoerne til flere ejendomme på én gang. Eller tryk på afhentningsdagene i månedskalenderen. Du bestemmer, om beholderne sættes ud på afhentningsdagen, dagen før eller sidste arbejdsdag før. Appen kan ikke læse en kalender som PDF."
    ],
    [
     "Hvad ser ejendomsadministratoren?",

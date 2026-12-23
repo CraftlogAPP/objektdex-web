@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="cs" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kalendář svozu odpadu v ObjektDex | ObjektDex</title>
+  <meta name="description" content="Termíny svozu v ObjektDex: vyberte soubor kalendáře (.ics) od svozové firmy, nebo klepněte na dny v měsíčním kalendáři." />
+  <meta name="theme-color" content="#0A1615" />
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="canonical" href="https://objektdex.dexware.app/cs/collection-calendar.html" />
+  <link rel="alternate" hreflang="de" href="https://objektdex.dexware.app/abfuhrkalender.html" />
+  <link rel="alternate" hreflang="en" href="https://objektdex.dexware.app/en/collection-calendar.html" />
+  <link rel="alternate" hreflang="fr" href="https://objektdex.dexware.app/fr/collection-calendar.html" />
+  <link rel="alternate" hreflang="it" href="https://objektdex.dexware.app/it/collection-calendar.html" />
+  <link rel="alternate" hreflang="nl" href="https://objektdex.dexware.app/nl/collection-calendar.html" />
+  <link rel="alternate" hreflang="pl" href="https://objektdex.dexware.app/pl/collection-calendar.html" />
+  <link rel="alternate" hreflang="cs" href="https://objektdex.dexware.app/cs/collection-calendar.html" />
+  <link rel="alternate" hreflang="hu" href="https://objektdex.dexware.app/hu/collection-calendar.html" />
+  <link rel="alternate" hreflang="ro" href="https://objektdex.dexware.app/ro/collection-calendar.html" />
+  <link rel="alternate" hreflang="bg" href="https://objektdex.dexware.app/bg/collection-calendar.html" />
+  <link rel="alternate" hreflang="fi" href="https://objektdex.dexware.app/fi/collection-calendar.html" />
+  <link rel="alternate" hreflang="sv" href="https://objektdex.dexware.app/sv/collection-calendar.html" />
+  <link rel="alternate" hreflang="nb" href="https://objektdex.dexware.app/nb/collection-calendar.html" />
+  <link rel="alternate" hreflang="da" href="https://objektdex.dexware.app/da/collection-calendar.html" />
+  <link rel="alternate" hreflang="x-default" href="https://objektdex.dexware.app/en/collection-calendar.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ObjektDex" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:title" content="Jak převzít kalendář svozu" />
+  <meta property="og:description" content="Termíny svozu v ObjektDex: vyberte soubor kalendáře (.ics) od svozové firmy, nebo klepněte na dny v měsíčním kalendáři." />
+  <meta property="og:url" content="https://objektdex.dexware.app/cs/collection-calendar.html" />
+  <meta property="og:image" content="https://objektdex.dexware.app/cs/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://objektdex.dexware.app/cs/og-image.png" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Jak převzít kalendář svozu","description":"Termíny svozu v ObjektDex: vyberte soubor kalendáře (.ics) od svozové firmy, nebo klepněte na dny v měsíčním kalendáři.","inLanguage":"cs","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://objektdex.dexware.app/cs/collection-calendar.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ObjektDex","item":"https://objektdex.dexware.app/cs/"},{"@type":"ListItem","position":2,"name":"Kalendář svozu","item":"https://objektdex.dexware.app/cs/collection-calendar.html"}]}]}</script>
+  <style>
+    :root{--accent:#34D8A6;--on-accent:#04261D;--bg:#0A1615;--soft:#0d1c1b;--surface:#112321;--border:rgba(255,255,255,.085);--ink:#f6f5f7;--muted:#aab4b1;--accent-text:#7FE3C4;--wrap:1040px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:400 16px/1.6 system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    a{color:var(--accent-text);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+    .top{position:sticky;top:0;z-index:40;background:rgba(10,22,21,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+    .brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.02em}
+    .brand:hover{text-decoration:none}
+    .brand img{border-radius:8px}
+    .brand .wm span{color:var(--accent-text)}
+    .top .btn{margin-left:auto}
+    .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:15px;font-weight:600;font-size:15.5px;background:var(--accent);color:var(--on-accent)}
+    .btn:hover{text-decoration:none;filter:brightness(1.06)}
+    .btn.sm{height:38px;padding:0 16px;font-size:14px;border-radius:12px}
+    .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--border)}
+    .btn.ghost:hover{background:var(--soft)}
+    .btn svg{width:15px;height:15px;fill:currentColor}
+    .hero{position:relative;overflow:hidden}
+    .hero::before{content:'';position:absolute;inset:-20% -10% auto 40%;height:120%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(52,216,166,.18),transparent 75%)}
+    .hero .wrap{padding-top:56px;padding-bottom:48px}
+    .kicker{display:inline-block;font-size:13px;font-weight:600;color:var(--accent-text);background:rgba(52,216,166,.12);padding:6px 12px;border-radius:999px;margin-bottom:22px}
+    h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;font-weight:750;letter-spacing:-.03em;max-width:820px}
+    .sub{margin-top:20px;font-size:18px;color:var(--muted);max-width:720px}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    section{padding:60px 0}
+    section.soft{background:var(--soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+    h2{font-size:clamp(24px,3vw,34px);line-height:1.15;font-weight:650;letter-spacing:-.025em;max-width:780px}
+    .lead{margin-top:14px;font-size:17px;color:var(--muted);max-width:760px}
+    .karten{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px;margin-top:26px}
+    .karte{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px 22px}
+    .karte h3{font-size:16.5px;font-weight:650;line-height:1.3;margin-bottom:6px}
+    .karte h3 span{margin-right:8px}
+    .karte p{font-size:15px;color:var(--muted)}
+    ul.liste{list-style:none;margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:10px 28px}
+    ul.liste li{font-size:15.5px;padding-left:24px;position:relative;color:var(--muted)}
+    ul.liste li b{color:var(--ink);font-weight:600}
+    ul.liste li::before{content:'✓';position:absolute;left:0;color:var(--accent-text);font-weight:800}
+    .plan{background:var(--surface);border:1px solid rgba(52,216,166,.5);border-radius:20px;padding:20px 24px;margin-top:24px;max-width:860px;color:var(--muted)}
+    .faq{margin-top:22px;max-width:860px;display:grid;gap:10px}
+    .faq details{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px 18px}
+    .faq summary{cursor:pointer;font-weight:600;font-size:16px}
+    .faq details p{margin-top:8px;font-size:15px;color:var(--muted)}
+    .note{margin-top:22px;font-size:14px;color:var(--muted);max-width:860px}
+    footer{border-top:1px solid var(--border);padding:32px 0 44px;font-size:14px;color:var(--muted)}
+    footer .wrap{display:flex;flex-wrap:wrap;gap:18px 36px;justify-content:space-between}
+    footer nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+    footer a{color:var(--muted)}
+    footer a:hover{color:var(--ink)}
+    footer .langs{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 16px;padding-top:14px;border-top:1px solid var(--border)}
+    footer .langs span{color:var(--ink)}
+  </style>
+  <style>
+    .ak{max-width:760px;padding-top:44px;padding-bottom:72px}
+    .ak .krumen{font-size:14px;color:var(--muted);margin-bottom:18px}
+    .ak h2{margin:44px 0 12px;font-size:clamp(22px,2.6vw,28px)}
+    .ak :is(p,li){font-size:16.5px;line-height:1.7;color:color-mix(in oklab,var(--ink) 86%,transparent)}
+    .ak .sub{font-size:18px;color:var(--muted)}
+    .ak :is(ol,ul){padding-left:22px}
+    .ak li{margin-bottom:10px}
+    .ak-tipp{margin-top:18px;padding:14px 18px;background:var(--surface);border:1px solid var(--border);border-radius:14px}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/cs/" aria-label="ObjektDex"><img src="/assets/apps/objektdex.webp" alt="" width="32" height="32" /><span class="wm">Objekt<span>Dex</span></span></a>
+      <a class="btn sm" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;hl=cs&amp;referrer=utm_source%3Dobjektdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dcs-abfuhrkalender" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap ak">
+      <p class="krumen"><a href="/cs/">ObjektDex</a> › Kalendář svozu</p>
+      <h1>Jak převzít kalendář svozu</h1>
+      <p class="sub">Směsný odpad, bioodpad, papír, obaly: každá popelnice má své dny svozu a kolem svátků se posouvají. V ObjektDex termíny převezmete ze souboru kalendáře od svozové firmy, nebo je označíte sami. Obě cesty vedou ke stejnému výsledku.</p>
+
+      <h2>Se souborem kalendáře</h2>
+      <ol>
+        <li>Mnoho obcí a svozových firem nabízí na svém webu soubor kalendáře, často u kalendáře svozu pod názvem „iCal“ nebo „ICS“. Stáhněte si ho do telefonu. Název souboru končí na .ics.</li>
+        <li>V ObjektDex klepněte na „Více“, potom na „Kalendář svozu“ a „Zvolit soubor kalendáře“.</li>
+        <li>Uvidíte každou popelnici s nejbližšími termíny. Zrušte výběr těch, které nedáváte ven.</li>
+        <li>Určete, kdy popelnice dáváte ven: v den svozu, den předem, nebo poslední pracovní den předtím.</li>
+        <li>Vyberte objekty, pro které kalendář platí, a klepněte na „Převzít“.</li>
+      </ol>
+
+      <h2>Bez souboru kalendáře</h2>
+      <ol>
+        <li>Připravte si rozpis svozu, ať už na papíře, v PDF, nebo na webu.</li>
+        <li>V ObjektDex klepněte na „Více“, potom na „Kalendář svozu“ a „Vybrat dny klepnutím“.</li>
+        <li>Vyberte popelnici a v měsíčním kalendáři klepněte na její dny svozu. Pravidelné termíny aplikace doplní za vás.</li>
+        <li>Určete, kdy popelnice dáváte ven, vyberte objekty a klepněte na „Převzít“.</li>
+      </ol>
+      <p class="ak-tipp"><b>Máte jen PDF?</b> Kalendář ve formátu PDF ObjektDex nepřečte. Postupujte pak podle kroků bez souboru kalendáře.</p>
+
+      <h2>Kdy dát popelnice ven?</h2>
+      <ul>
+        <li><b>V den svozu:</b> práce se zobrazí v záložce „Dnes“ v den svozu.</li>
+        <li><b>Den předem:</b> zobrazí se tam o den dříve.</li>
+        <li><b>Poslední pracovní den předtím:</b> pokud se popelnice vyvážejí v pondělí, dáte je ven už v pátek. Pracovní dny jsou pondělí až pátek. Svátky ObjektDex nezohledňuje.</li>
+      </ul>
+
+      <h2>Ranní připomenutí</h2>
+      <p>Po převzetí klepněte na „Zapnout připomenutí“. V den, kdy se mají popelnice dát ven, se telefon ozve a řekne, které to jsou. Čas změníte v nastavení.</p>
+
+      <h2>Termín se posune</h2>
+      <p>Otevřete službu, v měsíčním kalendáři odeberte starý den a klepněte na nový. Minulé dny zůstávají beze změny, aby doklad odpovídal skutečnosti.</p>
+
+      <h2>Co ukazuje doklad</h2>
+      <p>Každý termín se počítá jako plánovaný. V PDF a v odkazu pro zákazníka je pak například „3 z 4“.</p>
+
+      <h2>Když kalendář končí</h2>
+      <p>Většina kalendářů platí do konce roku. 30 dní před posledním svozem vám „Dnes“ připomene nový kalendář. Převezmete ho stejným způsobem.</p>
+
+      <h2>Kdo kalendář svozu vidí</h2>
+      <p>Kalendář přebírají majitel a vedoucí, i v bezplatné verzi. Tým vidí v záložce „Dnes“, co má dát ven.</p>
+
+      <div class="cta"><a class="btn" href="https://play.google.com/store/apps/details?id=com.objektdex.app&amp;hl=cs&amp;referrer=utm_source%3Dobjektdex-landing%26utm_medium%3Dweb%26utm_campaign%3Dcs-abfuhrkalender" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>Google Play</a></div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>
+        <a class="brand" href="/cs/" aria-label="ObjektDex"><img src="/assets/apps/objektdex.webp" alt="" width="32" height="32" loading="lazy" /><span class="wm">Objekt<span>Dex</span></span></a>
+        <p style="margin-top:10px">© 2026 ObjektDex · <a href="https://dexware.app/">Dexware</a></p>
+      </div>
+      <nav aria-label="Právní informace"><a href="/cs/imprint.html" hreflang="cs">Provozovatel</a><a href="/cs/terms.html" hreflang="cs">Všeobecné obchodní podmínky (VOP)</a><a href="/cs/privacy.html" hreflang="cs">Zásady ochrany osobních údajů</a><a href="/cs/dpa.html" hreflang="cs">Smlouva o zpracování osobních údajů (AVV)</a><a href="/cs/delete-account.html" hreflang="cs">Smazat účet a údaje</a><a href="https://dexware.app/cs/kuendigen.html?app=objektdex" hreflang="cs">Vypovědět smlouvy zde</a><a href="https://dexware.app/cs/widerrufen.html?app=objektdex" hreflang="cs">Odstoupit od smlouvy</a><a href="mailto:support@dexware.app?subject=ObjektDex%20Support">support@dexware.app</a></nav>
+      <nav class="langs" aria-label="Jazyk"><a href="/abfuhrkalender.html" hreflang="de" lang="de">Deutsch</a><a href="/en/collection-calendar.html" hreflang="en" lang="en">English</a><a href="/fr/collection-calendar.html" hreflang="fr" lang="fr">Français</a><a href="/it/collection-calendar.html" hreflang="it" lang="it">Italiano</a><a href="/nl/collection-calendar.html" hreflang="nl" lang="nl">Nederlands</a><a href="/pl/collection-calendar.html" hreflang="pl" lang="pl">Polski</a><span lang="cs" aria-current="page">Čeština</span><a href="/hu/collection-calendar.html" hreflang="hu" lang="hu">Magyar</a><a href="/ro/collection-calendar.html" hreflang="ro" lang="ro">Română</a><a href="/bg/collection-calendar.html" hreflang="bg" lang="bg">Български</a><a href="/fi/collection-calendar.html" hreflang="fi" lang="fi">Suomi</a><a href="/sv/collection-calendar.html" hreflang="sv" lang="sv">Svenska</a><a href="/nb/collection-calendar.html" hreflang="nb" lang="nb">Norsk bokmål</a><a href="/da/collection-calendar.html" hreflang="da" lang="da">Dansk</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

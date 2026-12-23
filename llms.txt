@@ -37,6 +37,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 ## Kurz beantwortet
 
 - Wird mein Team geortet? Nein, es gibt keine Dauer-Ortung. Der Standort wird nur in dem Moment erfasst, in dem jemand einen Einsatz dokumentiert — und nur, wenn er das erlaubt.
+- Kann ich den Abfuhrkalender für die Mülltonnen übernehmen? Ja. Wähle die Kalenderdatei (.ics) deines Entsorgers und übernimm die Termine für mehrere Objekte auf einmal. Oder tippe die Abfuhrtage im Monatskalender an. Du legst fest, ob am Abfuhrtag, am Vortag oder am letzten Arbeitstag davor rausgestellt wird. Einen Kalender als PDF liest die App nicht ein.
 - Was sieht die Hausverwaltung über den Link? Die Einsätze der letzten 90 Tage mit Leistungen, Uhrzeit, Notiz, Fotos und abgehakten Checklisten, das Soll/Ist für diesen Monat und den Vormonat und die Mängel.
 - Bekommt die Hausverwaltung den Nachweis auch per Mail? Ja, mit Pro: Beim Objekt unter „Auftraggeber-Link“ „Nachweis automatisch per Mail“ einschalten – wöchentlich (Montag) oder nach jedem Tag mit Einsatz abends, mit Uhrzeit, erledigten Leistungen, GPS-Bestätigung, Mängeln und Link zu den Fotos; ohne Konto, ohne App, Abmelden mit einem Klick.
 - Wie leite ich einen Mangel an Hausverwaltung oder Handwerker weiter? Mangel öffnen und auf „Mangel weiterleiten“ tippen: Text, Fotos und Adresse gehen als PDF raus, per Mail oder Messenger, wie du willst. Das geht auch in der Gratis-Version.
@@ -56,6 +57,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
 ## Ratgeber
+- [Abfuhrkalender übernehmen (Anleitung)](https://objektdex.dexware.app/abfuhrkalender.html): Abfuhrtermine aus der Kalenderdatei (.ics) des Entsorgers übernehmen oder im Monatskalender antippen, in 14 Sprachen (/<code>/collection-calendar.html).
 - [Leistungsnachweis online ausfüllen (gratis)](https://objektdex.dexware.app/leistungsnachweis-online.html): Kostenloses Werkzeug ohne Konto: Einsätze mit Zeit und Leistungen eintragen, Monatsübersicht je Leistung, PDF oder Excel. Daten bleiben im Browser.
 - [ObjektDex-Einführung (PDF, 10 Seiten)](https://objektdex.dexware.app/assets/einfuehrung.pdf): Alles, was ObjektDex kann, zum Durchblättern mit Bildschirmen der App. In 14 Sprachen: /assets/einfuehrung-<code>.pdf (en, fr, it, nl, pl, cs, hu, ro, bg, fi, sv, nb, da).
 

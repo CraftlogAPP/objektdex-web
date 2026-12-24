@@ -29,7 +29,7 @@ module.exports = {
     wann: [
       '**{=tag}:** Die Arbeit steht am Tag der Abfuhr unter {heute}.',
       '**{=vortag}:** Sie steht schon am Tag davor dort.',
-      '**{=arbeitstag}:** Wird am Montag geleert, stellst du schon am Freitag raus. Arbeitstage sind Montag bis Freitag, außer am 25. Dezember und an Neujahr. Andere Feiertage rechnet die App nicht ein.',
+      '**{=arbeitstag}:** Wird am Montag geleert, stellst du schon am Freitag raus. Arbeitstage sind Montag bis Freitag, außer am 25. Dezember und an Neujahr. Für Deutschland (je Bundesland) und Österreich wählst du die gesetzlichen Feiertage dazu. In anderen Ländern rechnet die App keine weiteren Feiertage ein.',
     ],
     erinnernH: 'Erinnerung am Morgen',
     erinnern: 'Tippe nach dem Übernehmen auf {erinnerung}. Dein Handy meldet sich dann am Tag des Rausstellens und nennt die Tonnen. Die Uhrzeit änderst du in den Einstellungen.',
@@ -84,7 +84,7 @@ module.exports = {
     wann: [
       '**{=tag}:** the job appears under {heute} on the day of collection.',
       '**{=vortag}:** it appears there one day earlier.',
-      '**{=arbeitstag}:** if the bins are emptied on Monday, you put them out on the Friday before. Working days are Monday to Friday, except 25 December and New Year’s Day. The app does not account for other public holidays.',
+      '**{=arbeitstag}:** if the bins are emptied on Monday, you put them out on the Friday before. Working days are Monday to Friday, except 25 December and New Year’s Day. For Germany (by state) and Austria, you can add the public holidays. In other countries, the app does not account for any further public holidays.',
     ],
     erinnernH: 'Morning reminder',
     erinnern: 'After importing, tap {erinnerung}. On the day to put the bins out, your phone reminds you and names them. You can change the time in the settings.',
@@ -139,7 +139,7 @@ module.exports = {
     wann: [
       '**{=tag} :** la tâche apparaît ce jour-là sous {heute}.',
       '**{=vortag} :** elle y apparaît un jour plus tôt.',
-      '**{=arbeitstag} :** si la collecte a lieu le lundi, vous sortez les bacs le vendredi précédent. Les jours ouvrés vont du lundi au vendredi, sauf le 25 décembre et le jour de l’An. L’application ne tient pas compte des autres jours fériés.',
+      '**{=arbeitstag} :** si la collecte a lieu le lundi, vous sortez les bacs le vendredi précédent. Les jours ouvrés vont du lundi au vendredi, sauf le 25 décembre et le jour de l’An. Pour l’Allemagne (selon le Land) et l’Autriche, vous pouvez ajouter les jours fériés légaux. Dans les autres pays, l’application ne tient pas compte d’autres jours fériés.',
     ],
     erinnernH: 'Rappel du matin',
     erinnern: 'Une fois le calendrier importé, touchez {erinnerung}. Le jour où il faut sortir les bacs, votre téléphone vous prévient et indique lesquels. L’heure se change dans les paramètres.',
@@ -194,7 +194,7 @@ module.exports = {
     wann: [
       '**{=tag}:** il lavoro appare quel giorno in {heute}.',
       '**{=vortag}:** appare lì un giorno in anticipo.',
-      '**{=arbeitstag}:** se la raccolta è di lunedì, porti fuori i bidoni il venerdì precedente. I giorni lavorativi vanno dal lunedì al venerdì, tranne il 25 dicembre e Capodanno. L’app non considera gli altri giorni festivi.',
+      '**{=arbeitstag}:** se la raccolta è di lunedì, porti fuori i bidoni il venerdì precedente. I giorni lavorativi vanno dal lunedì al venerdì, tranne il 25 dicembre e Capodanno. Per la Germania (a seconda del Land) e l’Austria puoi aggiungere i giorni festivi ufficiali. Negli altri Paesi l’app non considera altri giorni festivi.',
     ],
     erinnernH: 'Promemoria del mattino',
     erinnern: 'Dopo aver importato il calendario tocca {erinnerung}. Il giorno in cui i bidoni vanno portati fuori, il telefono ti avvisa e indica quali. L’orario si cambia nelle impostazioni.',
@@ -249,7 +249,7 @@ module.exports = {
     wann: [
       '**{=tag}:** de taak staat op de dag zelf onder {heute}.',
       '**{=vortag}:** de taak staat daar een dag eerder.',
-      '**{=arbeitstag}:** wordt er op maandag geleegd, dan zet je de containers de vrijdag ervoor buiten. Werkdagen zijn maandag tot en met vrijdag, behalve 25 december en Nieuwjaarsdag. Met andere feestdagen houdt de app geen rekening.',
+      '**{=arbeitstag}:** wordt er op maandag geleegd, dan zet je de containers de vrijdag ervoor buiten. Werkdagen zijn maandag tot en met vrijdag, behalve 25 december en Nieuwjaarsdag. Voor Duitsland (per deelstaat) en Oostenrijk kun je de wettelijke feestdagen toevoegen. In andere landen houdt de app geen rekening met andere feestdagen.',
     ],
     erinnernH: 'Herinnering in de ochtend',
     erinnern: 'Tik na het overnemen op {erinnerung}. Op de dag van buitenzetten meldt je telefoon welke containers aan de beurt zijn. De tijd wijzig je in de instellingen.',
@@ -304,7 +304,7 @@ module.exports = {
     wann: [
       '**{=tag}:** zadanie pojawia się tego dnia w zakładce {heute}.',
       '**{=vortag}:** pojawia się tam o dzień wcześniej.',
-      '**{=arbeitstag}:** jeśli wywóz jest w poniedziałek, wystawiasz pojemniki w poprzedzający go piątek. Dni robocze to poniedziałek–piątek, z wyjątkiem 25 grudnia i Nowego Roku. Innych świąt aplikacja nie uwzględnia.',
+      '**{=arbeitstag}:** jeśli wywóz jest w poniedziałek, wystawiasz pojemniki w poprzedzający go piątek. Dni robocze to poniedziałek–piątek, z wyjątkiem 25 grudnia i Nowego Roku. Dla Niemiec (według kraju związkowego) i Austrii możesz dodać święta ustawowe. W innych krajach aplikacja nie uwzględnia dalszych świąt.',
     ],
     erinnernH: 'Poranne przypomnienie',
     erinnern: 'Po wczytaniu harmonogramu dotknij {erinnerung}. W dniu wystawienia telefon przypomni i poda, które pojemniki wystawić. Godzinę zmienisz w ustawieniach.',
@@ -359,7 +359,7 @@ module.exports = {
     wann: [
       '**{=tag}:** práce se zobrazí v záložce {heute} v den svozu.',
       '**{=vortag}:** zobrazí se tam o den dříve.',
-      '**{=arbeitstag}:** pokud se popelnice vyvážejí v pondělí, dáte je ven už v pátek. Pracovní dny jsou pondělí až pátek kromě 25. prosince a Nového roku. Jiné svátky aplikace nezohledňuje.',
+      '**{=arbeitstag}:** pokud se popelnice vyvážejí v pondělí, dáte je ven už v pátek. Pracovní dny jsou pondělí až pátek kromě 25. prosince a Nového roku. Pro Německo (podle spolkové země) a Rakousko můžete přidat státem uznané svátky. V ostatních zemích aplikace další svátky nezohledňuje.',
     ],
     erinnernH: 'Ranní připomenutí',
     erinnern: 'Po převzetí klepněte na {erinnerung}. V den, kdy se mají popelnice dát ven, se telefon ozve a řekne, které to jsou. Čas změníte v nastavení.',
@@ -414,7 +414,7 @@ module.exports = {
     wann: [
       '**{=tag}:** a feladat aznap jelenik meg itt: {heute}.',
       '**{=vortag}:** egy nappal korábban jelenik meg ott.',
-      '**{=arbeitstag}:** ha hétfőn ürítenek, már az előző pénteken kiteszed a kukákat. Munkanapnak a hétfőtől péntekig tartó napok számítanak, kivéve december 25-ét és újév napját. Más ünnepnapokkal az app nem számol.',
+      '**{=arbeitstag}:** ha hétfőn ürítenek, már az előző pénteken kiteszed a kukákat. Munkanapnak a hétfőtől péntekig tartó napok számítanak, kivéve december 25-ét és újév napját. Németországhoz (tartományonként) és Ausztriához hozzáadhatod a hivatalos ünnepnapokat. Más országokban az app további ünnepnapokkal nem számol.',
     ],
     erinnernH: 'Reggeli emlékeztető',
     erinnern: 'Az átvétel után koppints erre: {erinnerung}. A kihelyezés napján a telefon szól, és megnevezi a kukákat. Az időpontot a beállításokban módosíthatod.',
@@ -469,7 +469,7 @@ module.exports = {
     wann: [
       '**{=tag}:** lucrarea apare în ziua respectivă la {heute}.',
       '**{=vortag}:** apare acolo cu o zi mai devreme.',
-      '**{=arbeitstag}:** dacă se colectează luni, scoateți pubelele în vinerea dinainte. Zilele lucrătoare sunt de luni până vineri, cu excepția zilei de 25 decembrie și a Anului Nou. Aplicația nu ține cont de alte sărbători legale.',
+      '**{=arbeitstag}:** dacă se colectează luni, scoateți pubelele în vinerea dinainte. Zilele lucrătoare sunt de luni până vineri, cu excepția zilei de 25 decembrie și a Anului Nou. Pentru Germania (în funcție de land) și Austria puteți adăuga sărbătorile legale. În alte țări, aplicația nu ține cont de alte sărbători legale.',
     ],
     erinnernH: 'Memento de dimineață',
     erinnern: 'După preluare atingeți {erinnerung}. În ziua în care trebuie scoase pubelele, telefonul vă anunță și vă spune care. Ora se schimbă în setări.',
@@ -524,7 +524,7 @@ module.exports = {
     wann: [
       '**{=tag}:** задачата се появява в същия ден в {heute}.',
       '**{=vortag}:** появява се там един ден по-рано.',
-      '**{=arbeitstag}:** ако извозването е в понеделник, изкарвате контейнерите още предишния петък. Работните дни са от понеделник до петък, с изключение на 25 декември и Нова година. Приложението не отчита други празници.',
+      '**{=arbeitstag}:** ако извозването е в понеделник, изкарвате контейнерите още предишния петък. Работните дни са от понеделник до петък, с изключение на 25 декември и Нова година. За Германия (според провинцията) и Австрия можете да добавите официалните празници. В други държави приложението не отчита други празници.',
     ],
     erinnernH: 'Сутрешно напомняне',
     erinnern: 'След зареждането докоснете {erinnerung}. В деня на изкарване телефонът ви напомня и казва кои контейнери да изкарате. Часът се променя в настройките.',
@@ -579,7 +579,7 @@ module.exports = {
     wann: [
       '**{=tag}:** tehtävä näkyy tyhjennyspäivänä välilehdellä {heute}.',
       '**{=vortag}:** se näkyy siellä päivää aiemmin.',
-      '**{=arbeitstag}:** jos astiat tyhjennetään maanantaina, viet ne ulos jo edellisenä perjantaina. Työpäiviä ovat maanantai–perjantai, lukuun ottamatta 25. joulukuuta ja uudenvuodenpäivää. Muita pyhäpäiviä sovellus ei huomioi.',
+      '**{=arbeitstag}:** jos astiat tyhjennetään maanantaina, viet ne ulos jo edellisenä perjantaina. Työpäiviä ovat maanantai–perjantai, lukuun ottamatta 25. joulukuuta ja uudenvuodenpäivää. Saksassa (osavaltion mukaan) ja Itävallassa voit lisätä viralliset pyhäpäivät. Muissa maissa sovellus ei huomioi muita pyhäpäiviä.',
     ],
     erinnernH: 'Aamumuistutus',
     erinnern: 'Napauta käyttöönoton jälkeen {erinnerung}. Ulosvientipäivänä puhelin muistuttaa ja kertoo, mitkä astiat viedään ulos. Kellonaikaa voi muuttaa asetuksissa.',
@@ -634,7 +634,7 @@ module.exports = {
     wann: [
       '**{=tag}:** uppgiften syns under {heute} samma dag som hämtningen.',
       '**{=vortag}:** den syns där en dag tidigare.',
-      '**{=arbeitstag}:** töms kärlen på måndag ställer du ut dem fredagen innan. Arbetsdagar är måndag till fredag, utom den 25 december och nyårsdagen. Andra helgdagar tar appen inte hänsyn till.',
+      '**{=arbeitstag}:** töms kärlen på måndag ställer du ut dem fredagen innan. Arbetsdagar är måndag till fredag, utom den 25 december och nyårsdagen. För Tyskland (per delstat) och Österrike kan du lägga till de allmänna helgdagarna. I andra länder tar appen inte hänsyn till fler helgdagar.',
     ],
     erinnernH: 'Morgonpåminnelse',
     erinnern: 'Tryck på {erinnerung} när kalendern är inlagd. Den dag kärlen ska ställas ut påminner telefonen dig och säger vilka. Tiden ändrar du i inställningarna.',
@@ -689,7 +689,7 @@ module.exports = {
     wann: [
       '**{=tag}:** oppgaven vises under {heute} samme dag som hentingen.',
       '**{=vortag}:** den vises der en dag tidligere.',
-      '**{=arbeitstag}:** tømmes dunkene på mandag, setter du dem ut fredagen før. Arbeidsdager er mandag til fredag, unntatt 25. desember og første nyttårsdag. Appen tar ikke hensyn til andre helligdager.',
+      '**{=arbeitstag}:** tømmes dunkene på mandag, setter du dem ut fredagen før. Arbeidsdager er mandag til fredag, unntatt 25. desember og første nyttårsdag. For Tyskland (per delstat) og Østerrike kan du legge til de offentlige helligdagene. I andre land tar appen ikke hensyn til flere helligdager.',
     ],
     erinnernH: 'Morgenpåminnelse',
     erinnern: 'Trykk på {erinnerung} når kalenderen er lagt inn. Den dagen dunkene skal settes ut, sier telefonen fra og forteller hvilke. Klokkeslettet endrer du i innstillingene.',
@@ -744,7 +744,7 @@ module.exports = {
     wann: [
       '**{=tag}:** opgaven vises under {heute} samme dag som afhentningen.',
       '**{=vortag}:** den vises der en dag tidligere.',
-      '**{=arbeitstag}:** tømmes beholderne om mandagen, sætter du dem ud fredagen før. Arbejdsdage er mandag til fredag, undtagen den 25. december og nytårsdag. Appen tager ikke højde for andre helligdage.',
+      '**{=arbeitstag}:** tømmes beholderne om mandagen, sætter du dem ud fredagen før. Arbejdsdage er mandag til fredag, undtagen den 25. december og nytårsdag. For Tyskland (efter delstat) og Østrig kan du tilføje de officielle helligdage. I andre lande tager appen ikke højde for flere helligdage.',
     ],
     erinnernH: 'Morgenpåmindelse',
     erinnern: 'Tryk på {erinnerung}, når kalenderen er lagt ind. Den dag beholderne skal sættes ud, giver telefonen besked og siger hvilke. Tidspunktet ændrer du i indstillingerne.',

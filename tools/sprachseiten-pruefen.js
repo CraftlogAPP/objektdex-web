@@ -1,7 +1,7 @@
 /* Prüft die Sprach-Startseiten /<code>/index.html (tools/sprachseiten.js):
  *   - HTML (html-validate, wenn --hv <ordner mit node_modules/html-validate> angegeben)
  *   - hreflang-Gruppe (15 Zeilen) auf jeder Startseite und in index.html; alle Ziele vorhanden
- *   - interne Links und Anker vorhanden; 9 Fragen (seit 24.12.2026, Abfuhrkalender); Anschrift/Kontakt wie Impressum; Links auf alle Rechtsseiten
+ *   - interne Links und Anker vorhanden; 10 Fragen (seit 24.12.2026, Abfuhrkalender und Sprachen); Anschrift/Kontakt wie Impressum; Links auf alle Rechtsseiten
  *   - verbotene Wörter (alle Sprachen sinngemäß) und Auslands-Sperren (Wetter-Guide, Warnungen, Rechnungen, Pakete, Preise)
  *   - deutsche index.html: gegenüber Git-Stand (HEAD bzw. --basis <rev>) nur hreflang-Zeilen dazu
  *   - sitemap.xml: jede Startseite genau einmal, mit 15 Alternativen
@@ -118,7 +118,7 @@ async function main() {
       if (!fs.existsSync(ziel(p))) { melde(`${c}: Linkziel fehlt ${href}`); continue; }
       if (anker && !ids(ziel(p)).has(anker)) melde(`${c}: Anker fehlt ${href}`);
     }
-    if ((h.match(/<details>/g) || []).length !== 9) melde(`${c}: nicht 9 Fragen`);
+    if ((h.match(/<details>/g) || []).length !== 10) melde(`${c}: nicht 10 Fragen`);
     for (const x of ['Alexander Pfalz', 'Hofsatz 29', '7082 Donnerskirchen', 'info@dexware.app', 'tel:+436603741411', '+43&nbsp;660&nbsp;3741411', 'support@dexware.app']) if (!h.includes(x)) melde(`${c}: ${x} fehlt`);
     for (const x of ['imprint', 'terms', 'privacy', 'dpa', 'delete-account']) if (!h.includes(`href="/${c}/${x}.html"`)) melde(`${c}: Rechtslink ${x} fehlt`);
     woerter(c, sichtbar(h));

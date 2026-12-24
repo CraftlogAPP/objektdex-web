@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Afhentningskalender til affaldsbeholdere | ObjektDex</title>
-  <meta name="description" content="Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra renovationsselskabet, eller tryk på dagene i månedskalenderen." />
+  <meta name="description" content="Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra affaldsselskabet, eller tryk på dagene i månedskalenderen." />
   <meta name="theme-color" content="#0A1615" />
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
@@ -30,7 +30,7 @@
   <meta property="og:site_name" content="ObjektDex" />
   <meta property="og:locale" content="da_DK" />
   <meta property="og:title" content="Brug afhentningskalenderen" />
-  <meta property="og:description" content="Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra renovationsselskabet, eller tryk på dagene i månedskalenderen." />
+  <meta property="og:description" content="Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra affaldsselskabet, eller tryk på dagene i månedskalenderen." />
   <meta property="og:url" content="https://objektdex.dexware.app/da/collection-calendar.html" />
   <meta property="og:image" content="https://objektdex.dexware.app/da/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -38,7 +38,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://objektdex.dexware.app/da/og-image.png" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Brug afhentningskalenderen","description":"Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra renovationsselskabet, eller tryk på dagene i månedskalenderen.","inLanguage":"da","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://objektdex.dexware.app/da/collection-calendar.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ObjektDex","item":"https://objektdex.dexware.app/da/"},{"@type":"ListItem","position":2,"name":"Afhentningskalender","item":"https://objektdex.dexware.app/da/collection-calendar.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Brug afhentningskalenderen","description":"Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra affaldsselskabet, eller tryk på dagene i månedskalenderen.","inLanguage":"da","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"publisher":{"@type":"Organization","name":"Dexware","url":"https://dexware.app/"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://objektdex.dexware.app/da/collection-calendar.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ObjektDex","item":"https://objektdex.dexware.app/da/"},{"@type":"ListItem","position":2,"name":"Afhentningskalender","item":"https://objektdex.dexware.app/da/collection-calendar.html"}]}]}</script>
   <link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
   <style>
     @font-face{font-family:'Inter';src:url('/assets/inter-latin-var.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
@@ -118,16 +118,24 @@
     <div class="wrap ak">
       <p class="krumen"><a href="/da/">ObjektDex</a> › Afhentningskalender</p>
       <h1>Brug afhentningskalenderen</h1>
-      <p class="sub">Restaffald, madaffald, papir, emballage: hver beholder har sine egne afhentningsdage, og omkring helligdage flytter de sig. I ObjektDex henter du datoerne fra renovationsselskabets kalenderfil eller markerer dem selv. Begge måder giver samme resultat.</p>
+      <p class="sub">Restaffald, madaffald, papir, emballage: hver beholder har sine egne afhentningsdage, og omkring helligdage flytter de sig. I ObjektDex henter du datoerne fra affaldsselskabets kalenderfil eller markerer dem selv. Findes der et abonnementslink, kan du også bruge det.</p>
 
       <h2>Med kalenderfil</h2>
       <ol>
-        <li>Mange kommuner og renovationsselskaber tilbyder en kalenderfil på deres hjemmeside, ofte ved afhentningskalenderen under »iCal« eller »ICS«. Hent den ned på din telefon. Filnavnet slutter på .ics.</li>
+        <li>Mange kommuner og affaldsselskaber tilbyder en kalenderfil på deres hjemmeside, ofte ved afhentningskalenderen under »iCal« eller »ICS«. Hent den ned på din telefon. Filnavnet slutter på .ics.</li>
         <li>Tryk på »Mere« i ObjektDex, derefter på »Afhentningskalender« og »Vælg kalenderfil«.</li>
         <li>Du ser hver beholder med de næste datoer. Fravælg dem, du ikke sætter ud.</li>
         <li>Bestem, hvornår du sætter dem ud: på afhentningsdagen, dagen før eller sidste arbejdsdag før.</li>
         <li>Vælg de ejendomme, kalenderen gælder for, og tryk på »Anvend«.</li>
       </ol>
+
+      <h2>Med et abonnementslink</h2>
+      <ol>
+        <li>Nogle affaldsselskaber tilbyder et abonnementslink i stedet for en fil. Det begynder med https:// eller webcal://. Kopiér det fra deres hjemmeside.</li>
+        <li>Tryk på »Mere« i ObjektDex, derefter på »Afhentningskalender« og »Indsæt et link«. Indsæt linket, og tryk på »Hent datoer«.</li>
+        <li>Fortsæt derefter som med kalenderfilen.</li>
+      </ol>
+      <p>Når du åbner »I dag«, tjekker appen linket én gang om ugen. Den indsætter selv flyttede og nye datoer og viser dig dem. Falder datoer væk, spørger den, før den fjerner noget.</p>
 
       <h2>Uden kalenderfil</h2>
       <ol>
@@ -155,7 +163,7 @@
       <p>Hver dato tæller som planlagt. I PDF’en og i linket til din kunde står der så for eksempel »3 af 4«.</p>
 
       <h2>Når kalenderen slutter</h2>
-      <p>De fleste kalendere gælder året ud. 30 dage før den sidste afhentning minder »I dag« dig om den nye kalender. Den lægger du ind på samme måde.</p>
+      <p>De fleste kalendere gælder året ud. 30 dage før den sidste afhentning minder »I dag« dig om den nye kalender. Den lægger du ind på samme måde. Med et link indsætter appen selv nye datoer og minder dig som regel først om det, når der ikke er flere datoer tilbage.</p>
 
       <h2>Hvem ser afhentningskalenderen</h2>
       <p>Ejeren og administratorerne lægger kalenderen ind, også i gratisversionen. Teamet ser under »I dag«, hvad der skal sættes ud.</p>

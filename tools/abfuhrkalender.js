@@ -22,7 +22,7 @@ const CODES = ['de', 'en', 'fr', 'it', 'nl', 'pl', 'cs', 'hu', 'ro', 'bg', 'fi',
 const NAME = { de: 'Deutsch', en: 'English', fr: 'Français', it: 'Italiano', nl: 'Nederlands', pl: 'Polski', cs: 'Čeština', hu: 'Magyar', ro: 'Română', bg: 'Български', fi: 'Suomi', sv: 'Svenska', nb: 'Norsk bokmål', da: 'Dansk' };
 /** Platzhalter → Schlüssel im Wörterbuch der App */
 const SCHLUESSEL = {
-  mehr: 'app.tab.mehr', heute: 'app.tab.heute', titel: 'abfuhr.titel', datei: 'abfuhr.start.datei', tippen: 'abfuhr.start.tippen',
+  mehr: 'app.tab.mehr', heute: 'app.tab.heute', titel: 'abfuhr.titel', datei: 'abfuhr.start.datei', tippen: 'abfuhr.start.tippen', link: 'abfuhr.link.titel', holen: 'abfuhr.link.holen',
   tag: 'abfuhr.raus.tag', vortag: 'abfuhr.raus.vortag', arbeitstag: 'abfuhr.raus.arbeitstag', uebernehmen: 'abfuhr.uebernehmen', erinnerung: 'abfuhr.erinnerung.ein',
 };
 const datei = (c) => (c === 'de' ? 'abfuhrkalender.html' : `${c}/collection-calendar.html`);
@@ -77,6 +77,10 @@ function anleitung(c, app, t) {
   const h = (s) => `<h2>${x(s)}</h2>`;
   return `${h(t.dateiH)}
       ${ol(t.datei)}
+
+      ${h(t.linkH)}
+      ${ol(t.link)}
+      <p>${x(t.linkInfo)}</p>
 
       ${h(t.handH)}
       ${ol(t.hand)}

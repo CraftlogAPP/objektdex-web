@@ -7,6 +7,9 @@
  *
  *   node tools/gen-ratgeber-1912.js
  */
+// 24.12.2026: Zwei der drei Seiten liegen jetzt unter dexware.app/objektdex/ (Repo dexware.github.io). Nicht mehr laufen lassen,
+// sonst überschreibt das Skript die Weiterleitungen und die von Hand gepflegten Seiten.
+throw new Error('Einmal-Erzeuger: die Seiten selbst sind die Quelle, zwei davon liegen unter dexware.app/objektdex/');
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');

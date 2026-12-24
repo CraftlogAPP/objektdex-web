@@ -311,7 +311,7 @@
   // mitHinweis (20.12.2026): ruhiger Satz an Auftraggeber (Hausverwaltung), nur unter einem angezeigten Nachweis
   function foot(mitHinweis) {
     const de = L === 'de';
-    const auftr = mitHinweis ? `<span class="auftr"><strong>${esc(t('auftrFrage'))}</strong> ${esc(t('auftrSatz'))} <a href="${de ? '/ratgeber-leistungsverzeichnis-hausmeister.html' : `https://objektdex.dexware.app/${L}/`}" rel="noopener">${esc(t('auftrLink'))} →</a></span>` : '';
+    const auftr = mitHinweis ? `<span class="auftr"><strong>${esc(t('auftrFrage'))}</strong> ${esc(t('auftrSatz'))} <a href="${de ? 'https://dexware.app/objektdex/ratgeber-leistungsverzeichnis-hausmeister.html' : `https://objektdex.dexware.app/${L}/`}" rel="noopener">${esc(t('auftrLink'))} →</a></span>` : '';
     const [vor, nach = ''] = String(T.fussErstellt).split('{app}');
     return `<p class="foot">${auftr}${esc(vor)}<a href="${de ? 'https://objektdex.dexware.app/' : `https://objektdex.dexware.app/${L}/`}" rel="noopener">ObjektDex</a>${esc(nach)}<br>
       ${esc(t('fussSiegel'))}<br>

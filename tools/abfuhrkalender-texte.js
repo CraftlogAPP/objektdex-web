@@ -68,13 +68,13 @@ module.exports = {
   },
   en: {
     title: 'Use your waste collection calendar',
-    desc: 'Bring collection dates into ObjektDex: choose the calendar file (.ics) from your waste collector or tap the days in the month calendar.',
+    desc: 'Bring collection dates into ObjektDex: choose the calendar file (.ics) from your waste company or tap the days in the month calendar.',
     h1: 'Use your waste collection calendar',
     krumen: 'Collection calendar',
-    lead: 'General waste, organic waste, paper, packaging: every bin has its own collection days, and they shift around public holidays. In ObjektDex you take the dates from your waste collector’s calendar file or tap them in yourself. If they offer a subscription link, you can use that too.',
+    lead: 'General waste, organic waste, paper, packaging: every bin has its own collection days, and they shift around public holidays. In ObjektDex you take the dates from your waste company’s calendar file or tap them in yourself. If they offer a subscription link, you can use that too.',
     dateiH: 'With a calendar file',
     datei: [
-      'Many councils and waste collectors offer a calendar file on their website, often next to the collection calendar and labelled “iCal” or “ICS”. Download it to your phone. The file name ends in .ics.',
+      'Many councils and waste companys offer a calendar file on their website, often next to the collection calendar and labelled “iCal” or “ICS”. Download it to your phone. The file name ends in .ics.',
       'In ObjektDex, tap {mehr}, then {titel} and {datei}.',
       'You see every bin with its next dates. Deselect the ones you don’t put out.',
       'Decide when you put them out: on collection day, the day before or the last working day before it.',
@@ -82,11 +82,11 @@ module.exports = {
     ],
     linkH: 'With a subscription link',
     link: [
-      'Some waste collectors offer a subscription link instead of a file. It starts with https:// or webcal://. Copy it from their website.',
+      'Some waste companys offer a subscription link instead of a file. It starts with https:// or webcal://. Copy it from their website.',
       'In ObjektDex, tap {mehr}, then {titel} and {link}. Paste the link and tap {holen}.',
       'From there, continue as with the calendar file.',
     ],
-    linkInfo: 'When you open {heute}, the app checks the link once a week. It enters moved and new dates by itself and shows them to you. If dates are dropped, it asks you before removing anything.',
+    linkInfo: 'When you open {heute}, the app checks the link once a week. It adds new and moved dates itself and shows them to you. If any dates disappear, it asks you before removing anything.',
     handH: 'Without a calendar file',
     hand: [
       'Have the collection schedule at hand, on paper, as a PDF or on the website.',
@@ -112,7 +112,7 @@ module.exports = {
     werH: 'Who sees the collection calendar',
     wer: 'Owners and managers import the calendar, in the free version too. The team sees under {heute} what needs putting out.',
     kurzH: 'The collection calendar for your bins',
-    kurz: 'Collections don’t follow a fixed rhythm? Use the dates from your waste collector.',
+    kurz: 'Collections don’t follow a fixed rhythm? Use the dates from your waste company.',
     punkte: [
       '**Choose the calendar file (.ics):** check the bins, deselect any you don’t need, use it for several properties at once',
       '**Or tap the days:** in the month calendar, no file needed',
@@ -121,7 +121,7 @@ module.exports = {
     pdfKurz: 'The app can’t read a calendar in PDF format.',
     knopf: 'Open the guide',
     frage: 'Can I use the collection calendar for the bins?',
-    antwort: 'Yes. Choose the calendar file (.ics) from your waste collector and use the dates for several properties at once. Or tap the collection days in the month calendar. You decide whether the bins go out on collection day, the day before or the last working day before it. The app can’t read a calendar in PDF format.',
+    antwort: 'Yes. Choose the calendar file (.ics) from your waste company and use the dates for several properties at once. Or tap the collection days in the month calendar. You decide whether the bins go out on collection day, the day before or the last working day before it. The app can’t read a calendar in PDF format.',
     hilfe: [
       '**With a calendar file:** {mehr} → {titel} → {datei}.',
       '**With a subscription link:** {mehr} → {titel} → {link}.',
@@ -134,7 +134,7 @@ module.exports = {
     desc: 'Dates de collecte dans ObjektDex : choisissez le fichier calendrier (.ics) du service de collecte ou touchez les jours dans le calendrier du mois.',
     h1: 'Utiliser le calendrier de collecte',
     krumen: 'Calendrier de collecte',
-    lead: 'Ordures ménagères, biodéchets, papier, emballages : chaque bac a ses propres jours de collecte, et ils changent autour des jours fériés. Dans ObjektDex, vous reprenez les dates du fichier calendrier de votre service de collecte ou vous les touchez vous-même. S’il propose un lien d’abonnement, vous pouvez aussi l’utiliser.',
+    lead: 'Ordures ménagères, biodéchets, papier, emballages : chaque bac a ses propres jours de collecte, et ils changent autour des jours fériés. Dans ObjektDex, vous reprenez les dates du fichier calendrier de votre service de collecte ou vous touchez vous-même les jours de collecte. S’il propose un lien d’abonnement, vous pouvez aussi l’utiliser.',
     dateiH: 'Avec un fichier calendrier',
     datei: [
       'De nombreuses communes et de nombreux services de collecte proposent un fichier calendrier sur leur site web, souvent à côté du calendrier de collecte, sous le nom « iCal » ou « ICS ». Téléchargez-le sur votre téléphone. Son nom se termine par .ics.',
@@ -194,10 +194,10 @@ module.exports = {
   },
   it: {
     title: 'Importare il calendario della raccolta rifiuti',
-    desc: 'Date della raccolta in ObjektDex: scegli il file del calendario (.ics) del servizio rifiuti o tocca i giorni nel calendario del mese.',
+    desc: 'Date della raccolta in ObjektDex: scegli il file del calendario (.ics) della tua azienda dei rifiuti o tocca i giorni nel calendario del mese.',
     h1: 'Importare il calendario della raccolta',
     krumen: 'Calendario della raccolta',
-    lead: 'Indifferenziato, organico, carta, imballaggi: ogni bidone ha i suoi giorni di raccolta, e intorno alle festività cambiano. In ObjektDex prendi le date dal file del calendario del servizio rifiuti oppure le tocchi tu. Se offre un link di abbonamento, puoi usare anche quello.',
+    lead: 'Indifferenziato, organico, carta, imballaggi: ogni bidone ha i suoi giorni di raccolta, e intorno alle festività cambiano. In ObjektDex prendi le date dal file del calendario della tua azienda dei rifiuti oppure tocchi tu i giorni. Se offre un link di abbonamento, puoi usare anche quello.',
     dateiH: 'Con il file del calendario',
     datei: [
       'Molti comuni e gestori dei rifiuti offrono sul loro sito un file del calendario, spesso accanto al calendario della raccolta e con il nome “iCal” o “ICS”. Scaricalo sul telefono. Il nome del file finisce con .ics.',
@@ -208,7 +208,7 @@ module.exports = {
     ],
     linkH: 'Con un link di abbonamento',
     link: [
-      'Alcuni servizi rifiuti offrono un link di abbonamento al posto del file. Inizia con https:// o webcal://. Copialo dal loro sito.',
+      'Alcune aziende dei rifiuti offrono un link di abbonamento al posto del file. Inizia con https:// o webcal://. Copialo dal loro sito.',
       'In ObjektDex tocca {mehr}, poi {titel} e {link}. Incolla il link e tocca {holen}.',
       'Poi prosegui come con il file del calendario.',
     ],
@@ -238,7 +238,7 @@ module.exports = {
     werH: 'Chi vede il calendario della raccolta',
     wer: 'Il titolare e i responsabili importano il calendario, anche nella versione gratuita. Il team vede in {heute} che cosa portare fuori.',
     kurzH: 'Il calendario della raccolta per i bidoni',
-    kurz: 'La raccolta non segue un ritmo fisso? Usa le date del servizio rifiuti.',
+    kurz: 'La raccolta non segue un ritmo fisso? Usa le date della tua azienda dei rifiuti.',
     punkte: [
       '**Scegli il file del calendario (.ics):** controlla i bidoni, deseleziona quelli che non servono, usalo per più immobili insieme',
       '**Oppure tocca i giorni:** nel calendario del mese, senza file',
@@ -247,7 +247,7 @@ module.exports = {
     pdfKurz: 'L’app non legge un calendario in PDF.',
     knopf: 'Apri la guida',
     frage: 'Posso usare il calendario della raccolta per i bidoni?',
-    antwort: 'Sì. Scegli il file del calendario (.ics) del servizio rifiuti e usa le date per più immobili insieme. Oppure tocca i giorni di raccolta nel calendario del mese. Decidi tu se i bidoni vanno fuori il giorno della raccolta, il giorno prima o l’ultimo giorno lavorativo precedente. L’app non legge un calendario in PDF.',
+    antwort: 'Sì. Scegli il file del calendario (.ics) della tua azienda dei rifiuti e usa le date per più immobili insieme. Oppure tocca i giorni di raccolta nel calendario del mese. Decidi tu se i bidoni vanno fuori il giorno della raccolta, il giorno prima o l’ultimo giorno lavorativo precedente. L’app non legge un calendario in PDF.',
     hilfe: [
       '**Con il file del calendario:** {mehr} → {titel} → {datei}.',
       '**Con un link di abbonamento:** {mehr} → {titel} → {link}.',
@@ -323,7 +323,7 @@ module.exports = {
     desc: 'Terminy wywozu w ObjektDex: wybierz plik kalendarza (.ics) od firmy odbierającej odpady albo dotknij dni w kalendarzu miesiąca.',
     h1: 'Jak dodać harmonogram wywozu odpadów',
     krumen: 'Harmonogram wywozu',
-    lead: 'Odpady zmieszane, bioodpady, papier, opakowania: każdy pojemnik ma własne dni wywozu, a w okolicach świąt przesuwają się. W ObjektDex pobierasz terminy z pliku kalendarza firmy odbierającej odpady albo zaznaczasz je samodzielnie. Jeśli udostępnia link do subskrypcji, też możesz go użyć.',
+    lead: 'Odpady zmieszane, bioodpady, papier, opakowania: każdy pojemnik ma własne dni wywozu, a w okolicach świąt się przesuwają. W ObjektDex pobierasz terminy z pliku kalendarza firmy odbierającej odpady albo zaznaczasz je samodzielnie. Jeśli udostępnia link do subskrypcji, też możesz go użyć.',
     dateiH: 'Z plikiem kalendarza',
     datei: [
       'Wiele gmin i firm odbierających odpady udostępnia na swojej stronie plik kalendarza, często przy harmonogramie wywozu, pod nazwą „iCal” lub „ICS”. Pobierz go na telefon. Nazwa pliku kończy się na .ics.',
@@ -527,7 +527,7 @@ module.exports = {
       'În ObjektDex atingeți {mehr}, apoi {titel} și {link}. Lipiți linkul și atingeți {holen}.',
       'Mai departe continuați ca în cazul fișierului calendar.',
     ],
-    linkInfo: 'Când deschideți {heute}, aplicația verifică linkul o dată pe săptămână. Trece singură datele mutate și pe cele noi și vi le arată. Dacă unele date dispar, vă întreabă înainte de a elimina ceva.',
+    linkInfo: 'Când deschideți {heute}, aplicația verifică linkul o dată pe săptămână. Introduce singură datele mutate și pe cele noi și vi le arată. Dacă unele date dispar, vă întreabă înainte de a elimina ceva.',
     handH: 'Fără fișier calendar',
     hand: [
       'Țineți la îndemână programul de colectare, pe hârtie, în PDF sau pe site.',
@@ -572,13 +572,13 @@ module.exports = {
   },
   bg: {
     title: 'График за извозване на отпадъците',
-    desc: 'Дните за извозване в ObjektDex: изберете файла с календара (.ics) на фирмата за отпадъци или докоснете дните в месечния календар.',
+    desc: 'Дните за извозване в ObjektDex: изберете файла с календара (.ics) на сметоизвозващата фирма или докоснете дните в месечния календар.',
     h1: 'Как да добавите графика за извозване',
     krumen: 'График за извозване',
-    lead: 'Смесени отпадъци, биоотпадъци, хартия, опаковки: всеки контейнер си има свои дни за извозване, а около празниците те се местят. В ObjektDex взимате датите от файла с календара на фирмата за отпадъци или ги отбелязвате сами. Ако тя предлага линк за абониране, можете да използвате и него.',
+    lead: 'Смесени отпадъци, биоотпадъци, хартия, опаковки: всеки контейнер си има свои дни за извозване, а около празниците те се местят. В ObjektDex вземате датите от файла с календара на сметоизвозващата фирма или ги отбелязвате сами. Ако тя предлага линк за абониране, можете да използвате и него.',
     dateiH: 'С файл с календар',
     datei: [
-      'Много общини и фирми за отпадъци предлагат на сайта си файл с календар, често до графика за извозване и с името „iCal“ или „ICS“. Изтеглете го на телефона си. Името на файла завършва на .ics.',
+      'Много общини и сметоизвозващи фирми предлагат на сайта си файл с календар, често до графика за извозване и с името „iCal“ или „ICS“. Изтеглете го на телефона си. Името на файла завършва на .ics.',
       'В ObjektDex докоснете {mehr}, после {titel} и {datei}.',
       'Виждате всеки контейнер със следващите дати. Махнете отметката от тези, които не изкарвате.',
       'Определете кога ги изкарвате: в деня на извозването, предния ден или в последния работен ден преди извозването.',
@@ -586,7 +586,7 @@ module.exports = {
     ],
     linkH: 'С линк за абониране',
     link: [
-      'Някои фирми за отпадъци предлагат линк за абониране вместо файл. Той започва с https:// или webcal://. Копирайте го от сайта им.',
+      'Някои сметоизвозващи фирми предлагат линк за абониране вместо файл. Той започва с https:// или webcal://. Копирайте го от сайта им.',
       'В ObjektDex докоснете {mehr}, после {titel} и {link}. Поставете линка и докоснете {holen}.',
       'Оттам продължете както с календарния файл.',
     ],
@@ -616,7 +616,7 @@ module.exports = {
     werH: 'Кой вижда графика за извозване',
     wer: 'Графика зареждат собственикът и ръководителите, и в безплатната версия. Екипът вижда в {heute} какво трябва да се изкара.',
     kurzH: 'Графикът за извозване на отпадъците',
-    kurz: 'Извозването няма постоянен ритъм? Използвайте датите на фирмата за отпадъци.',
+    kurz: 'Извозването няма постоянен ритъм? Използвайте датите на сметоизвозващата фирма.',
     punkte: [
       '**Изберете файла с календара (.ics):** прегледайте контейнерите, махнете отметката от ненужните, приложете го за няколко обекта наведнъж',
       '**Или докоснете дните:** в месечния календар, без файл',
@@ -625,7 +625,7 @@ module.exports = {
     pdfKurz: 'Приложението не чете календар в PDF.',
     knopf: 'Към ръководството',
     frage: 'Мога ли да използвам графика за извозване на отпадъците?',
-    antwort: 'Да. Изберете файла с календара (.ics) на фирмата за отпадъци и използвайте датите за няколко обекта наведнъж. Или докоснете дните за извозване в месечния календар. Вие определяте дали контейнерите се изкарват в деня на извозването, предния ден или в последния работен ден преди извозването. Приложението не чете календар в PDF.',
+    antwort: 'Да. Изберете файла с календара (.ics) на сметоизвозващата фирма и използвайте датите за няколко обекта наведнъж. Или докоснете дните за извозване в месечния календар. Вие определяте дали контейнерите се изкарват в деня на извозването, предния ден или в последния работен ден преди извозването. Приложението не чете календар в PDF.',
     hilfe: [
       '**С календарен файл:** {mehr} → {titel} → {datei}.',
       '**С линк за абониране:** {mehr} → {titel} → {link}.',
@@ -635,13 +635,13 @@ module.exports = {
   },
   fi: {
     title: 'Jäteastioiden tyhjennyskalenteri',
-    desc: 'Tyhjennyspäivät ObjektDexiin: valitse jäteyhtiön kalenteritiedosto (.ics) tai napauta päiviä kuukausikalenterissa.',
+    desc: 'Tyhjennyspäivät ObjektDexiin: valitse jätehuoltoyhtiön kalenteritiedosto (.ics) tai napauta päiviä kuukausikalenterissa.',
     h1: 'Tyhjennyskalenterin käyttöönotto',
     krumen: 'Tyhjennyskalenteri',
-    lead: 'Sekajäte, biojäte, paperi, pakkaukset: jokaisella astialla on omat tyhjennyspäivänsä, ja pyhien aikaan ne siirtyvät. ObjektDexissä otat päivät jäteyhtiön kalenteritiedostosta tai merkitset ne itse. Jos tarjolla on tilauslinkki, voit käyttää myös sitä.',
+    lead: 'Sekajäte, biojäte, paperi, pakkaukset: jokaisella astialla on omat tyhjennyspäivänsä, ja pyhien aikaan ne siirtyvät. ObjektDexissä otat päivät jätehuoltoyhtiön kalenteritiedostosta tai merkitset ne itse. Jos tarjolla on tilauslinkki, voit käyttää myös sitä.',
     dateiH: 'Kalenteritiedoston kanssa',
     datei: [
-      'Monet kunnat ja jäteyhtiöt tarjoavat verkkosivuillaan kalenteritiedoston, usein tyhjennyskalenterin yhteydessä nimellä ”iCal” tai ”ICS”. Lataa se puhelimeesi. Tiedoston nimen lopussa on .ics.',
+      'Monet kunnat ja jätehuoltoyhtiöt tarjoavat verkkosivuillaan kalenteritiedoston, usein tyhjennyskalenterin yhteydessä nimellä ”iCal” tai ”ICS”. Lataa se puhelimeesi. Tiedoston nimen lopussa on .ics.',
       'Napauta ObjektDexissä {mehr}, sitten {titel} ja {datei}.',
       'Näet jokaisen astian ja sen seuraavat päivät. Poista niiden valinta, joita et vie ulos.',
       'Määritä, milloin viet astiat ulos: tyhjennyspäivänä, edellisenä päivänä vai viimeisenä työpäivänä ennen tyhjennystä.',
@@ -649,7 +649,7 @@ module.exports = {
     ],
     linkH: 'Tilauslinkillä',
     link: [
-      'Jotkin jäteyhtiöt tarjoavat tiedoston sijaan tilauslinkin. Sen alussa on https:// tai webcal://. Kopioi se yhtiön verkkosivulta.',
+      'Jotkin jätehuoltoyhtiöt tarjoavat tiedoston sijaan tilauslinkin. Sen alussa on https:// tai webcal://. Kopioi se yhtiön verkkosivulta.',
       'Napauta ObjektDexissä {mehr}, sitten {titel} ja {link}. Liitä linkki ja napauta {holen}.',
       'Siitä jatketaan samoin kuin kalenteritiedoston kanssa.',
     ],
@@ -679,7 +679,7 @@ module.exports = {
     werH: 'Kuka näkee tyhjennyskalenterin',
     wer: 'Omistaja ja esihenkilöt ottavat kalenterin käyttöön, myös ilmaisversiossa. Tiimi näkee välilehdellä {heute}, mitä pitää viedä ulos.',
     kurzH: 'Tyhjennyskalenteri jäteastioille',
-    kurz: 'Eikö tyhjennyksillä ole tasaista rytmiä? Ota käyttöön jäteyhtiön päivät.',
+    kurz: 'Eikö tyhjennyksillä ole tasaista rytmiä? Ota käyttöön jätehuoltoyhtiön päivät.',
     punkte: [
       '**Valitse kalenteritiedosto (.ics):** tarkista astiat, poista turhien valinta, ota käyttöön usealle kohteelle kerralla',
       '**Tai napauta päiviä:** kuukausikalenterissa, ilman tiedostoa',
@@ -688,7 +688,7 @@ module.exports = {
     pdfKurz: 'Sovellus ei lue PDF-muotoista kalenteria.',
     knopf: 'Avaa ohje',
     frage: 'Voinko ottaa jäteastioiden tyhjennyskalenterin käyttöön?',
-    antwort: 'Kyllä. Valitse jäteyhtiön kalenteritiedosto (.ics) ja ota päivät käyttöön usealle kohteelle kerralla. Tai napauta tyhjennyspäiviä kuukausikalenterissa. Sinä määrität, viedäänkö astiat ulos tyhjennyspäivänä, edellisenä päivänä vai viimeisenä työpäivänä ennen tyhjennystä. Sovellus ei lue PDF-muotoista kalenteria.',
+    antwort: 'Kyllä. Valitse jätehuoltoyhtiön kalenteritiedosto (.ics) ja ota päivät käyttöön usealle kohteelle kerralla. Tai napauta tyhjennyspäiviä kuukausikalenterissa. Sinä määrität, viedäänkö astiat ulos tyhjennyspäivänä, edellisenä päivänä vai viimeisenä työpäivänä ennen tyhjennystä. Sovellus ei lue PDF-muotoista kalenteria.',
     hilfe: [
       '**Kalenteritiedostolla:** {mehr} → {titel} → {datei}.',
       '**Tilauslinkillä:** {mehr} → {titel} → {link}.',
@@ -698,13 +698,13 @@ module.exports = {
   },
   sv: {
     title: 'Hämtningskalender för sopkärl',
-    desc: 'Hämtningsdagar i ObjektDex: välj kalenderfilen (.ics) från renhållningsbolaget eller tryck på dagarna i månadskalendern.',
+    desc: 'Hämtningsdagar i ObjektDex: välj kalenderfilen (.ics) från avfallsbolaget eller tryck på dagarna i månadskalendern.',
     h1: 'Lägg in hämtningskalendern',
     krumen: 'Hämtningskalender',
-    lead: 'Restavfall, matavfall, papper, förpackningar: varje kärl har sina egna hämtningsdagar, och kring helgdagar flyttas de. I ObjektDex hämtar du datumen från renhållningsbolagets kalenderfil eller markerar dem själv. Om det finns en prenumerationslänk kan du använda den också.',
+    lead: 'Restavfall, matavfall, papper, förpackningar: varje kärl har sina egna hämtningsdagar, och kring helgdagar flyttas de. I ObjektDex hämtar du datumen från avfallsbolagets kalenderfil eller markerar dem själv. Om det finns en prenumerationslänk kan du använda den också.',
     dateiH: 'Med kalenderfil',
     datei: [
-      'Många kommuner och renhållningsbolag erbjuder en kalenderfil på sin webbplats, ofta vid hämtningskalendern under ”iCal” eller ”ICS”. Ladda ner den till din mobil. Filnamnet slutar på .ics.',
+      'Många kommuner och avfallsbolag erbjuder en kalenderfil på sin webbplats, ofta vid hämtningskalendern under ”iCal” eller ”ICS”. Ladda ner den till din mobil. Filnamnet slutar på .ics.',
       'Tryck på {mehr} i ObjektDex, sedan på {titel} och {datei}.',
       'Du ser varje kärl med de närmaste datumen. Välj bort dem du inte ställer ut.',
       'Bestäm när du ställer ut dem: på hämtningsdagen, dagen innan eller sista arbetsdagen innan.',
@@ -712,7 +712,7 @@ module.exports = {
     ],
     linkH: 'Med en prenumerationslänk',
     link: [
-      'Vissa renhållningsbolag erbjuder en prenumerationslänk i stället för en fil. Den börjar med https:// eller webcal://. Kopiera den från deras webbplats.',
+      'Vissa avfallsbolag erbjuder en prenumerationslänk i stället för en fil. Den börjar med https:// eller webcal://. Kopiera den från deras webbplats.',
       'Tryck på {mehr} i ObjektDex, sedan på {titel} och {link}. Klistra in länken och tryck på {holen}.',
       'Fortsätt sedan som med kalenderfilen.',
     ],
@@ -742,7 +742,7 @@ module.exports = {
     werH: 'Vem som ser hämtningskalendern',
     wer: 'Ägaren och arbetsledarna lägger in kalendern, även i gratisversionen. Teamet ser under {heute} vad som ska ställas ut.',
     kurzH: 'Hämtningskalendern för sopkärlen',
-    kurz: 'Kommer sopbilen inte i jämn takt? Använd datumen från renhållningsbolaget.',
+    kurz: 'Kommer sopbilen inte i jämn takt? Använd datumen från avfallsbolaget.',
     punkte: [
       '**Välj kalenderfilen (.ics):** gå igenom kärlen, välj bort det du inte behöver, använd den för flera fastigheter på en gång',
       '**Eller tryck på dagarna:** i månadskalendern, helt utan fil',
@@ -751,7 +751,7 @@ module.exports = {
     pdfKurz: 'Appen kan inte läsa en kalender i pdf-format.',
     knopf: 'Till guiden',
     frage: 'Kan jag använda hämtningskalendern för sopkärlen?',
-    antwort: 'Ja. Välj kalenderfilen (.ics) från renhållningsbolaget och använd datumen för flera fastigheter på en gång. Eller tryck på hämtningsdagarna i månadskalendern. Du bestämmer om kärlen ställs ut på hämtningsdagen, dagen innan eller sista arbetsdagen innan. Appen kan inte läsa en kalender i pdf-format.',
+    antwort: 'Ja. Välj kalenderfilen (.ics) från avfallsbolaget och använd datumen för flera fastigheter på en gång. Eller tryck på hämtningsdagarna i månadskalendern. Du bestämmer om kärlen ställs ut på hämtningsdagen, dagen innan eller sista arbetsdagen innan. Appen kan inte läsa en kalender i pdf-format.',
     hilfe: [
       '**Med kalenderfil:** {mehr} → {titel} → {datei}.',
       '**Med en prenumerationslänk:** {mehr} → {titel} → {link}.',
@@ -824,13 +824,13 @@ module.exports = {
   },
   da: {
     title: 'Afhentningskalender til affaldsbeholdere',
-    desc: 'Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra renovationsselskabet, eller tryk på dagene i månedskalenderen.',
+    desc: 'Afhentningsdage i ObjektDex: vælg kalenderfilen (.ics) fra affaldsselskabet, eller tryk på dagene i månedskalenderen.',
     h1: 'Brug afhentningskalenderen',
     krumen: 'Afhentningskalender',
-    lead: 'Restaffald, madaffald, papir, emballage: hver beholder har sine egne afhentningsdage, og omkring helligdage flytter de sig. I ObjektDex henter du datoerne fra renovationsselskabets kalenderfil eller markerer dem selv. Findes der et abonnementslink, kan du også bruge det.',
+    lead: 'Restaffald, madaffald, papir, emballage: hver beholder har sine egne afhentningsdage, og omkring helligdage flytter de sig. I ObjektDex henter du datoerne fra affaldsselskabets kalenderfil eller markerer dem selv. Findes der et abonnementslink, kan du også bruge det.',
     dateiH: 'Med kalenderfil',
     datei: [
-      'Mange kommuner og renovationsselskaber tilbyder en kalenderfil på deres hjemmeside, ofte ved afhentningskalenderen under »iCal« eller »ICS«. Hent den ned på din telefon. Filnavnet slutter på .ics.',
+      'Mange kommuner og affaldsselskaber tilbyder en kalenderfil på deres hjemmeside, ofte ved afhentningskalenderen under »iCal« eller »ICS«. Hent den ned på din telefon. Filnavnet slutter på .ics.',
       'Tryk på {mehr} i ObjektDex, derefter på {titel} og {datei}.',
       'Du ser hver beholder med de næste datoer. Fravælg dem, du ikke sætter ud.',
       'Bestem, hvornår du sætter dem ud: på afhentningsdagen, dagen før eller sidste arbejdsdag før.',
@@ -838,11 +838,11 @@ module.exports = {
     ],
     linkH: 'Med et abonnementslink',
     link: [
-      'Nogle renovationsselskaber tilbyder et abonnementslink i stedet for en fil. Det begynder med https:// eller webcal://. Kopiér det fra deres hjemmeside.',
+      'Nogle affaldsselskaber tilbyder et abonnementslink i stedet for en fil. Det begynder med https:// eller webcal://. Kopiér det fra deres hjemmeside.',
       'Tryk på {mehr} i ObjektDex, derefter på {titel} og {link}. Indsæt linket, og tryk på {holen}.',
       'Fortsæt derefter som med kalenderfilen.',
     ],
-    linkInfo: 'Når du åbner {heute}, tjekker appen linket en gang om ugen. Den indsætter selv flyttede og nye datoer og viser dig dem. Falder datoer væk, spørger den, før den fjerner noget.',
+    linkInfo: 'Når du åbner {heute}, tjekker appen linket én gang om ugen. Den indsætter selv flyttede og nye datoer og viser dig dem. Falder datoer væk, spørger den, før den fjerner noget.',
     handH: 'Uden kalenderfil',
     hand: [
       'Find afhentningsplanen frem, på papir, som PDF eller på hjemmesiden.',
@@ -868,7 +868,7 @@ module.exports = {
     werH: 'Hvem ser afhentningskalenderen',
     wer: 'Ejeren og administratorerne lægger kalenderen ind, også i gratisversionen. Teamet ser under {heute}, hvad der skal sættes ud.',
     kurzH: 'Afhentningskalenderen til affaldsbeholderne',
-    kurz: 'Kommer skraldebilen ikke i fast rytme? Brug datoerne fra renovationsselskabet.',
+    kurz: 'Kommer skraldebilen ikke i fast rytme? Brug datoerne fra affaldsselskabet.',
     punkte: [
       '**Vælg kalenderfilen (.ics):** se beholderne igennem, fravælg dem, du ikke skal bruge, brug den til flere ejendomme på én gang',
       '**Eller tryk på dagene:** i månedskalenderen, helt uden fil',
@@ -877,7 +877,7 @@ module.exports = {
     pdfKurz: 'Appen kan ikke læse en kalender som PDF.',
     knopf: 'Til vejledningen',
     frage: 'Kan jeg bruge afhentningskalenderen til affaldsbeholderne?',
-    antwort: 'Ja. Vælg kalenderfilen (.ics) fra renovationsselskabet, og brug datoerne til flere ejendomme på én gang. Eller tryk på afhentningsdagene i månedskalenderen. Du bestemmer, om beholderne sættes ud på afhentningsdagen, dagen før eller sidste arbejdsdag før. Appen kan ikke læse en kalender som PDF.',
+    antwort: 'Ja. Vælg kalenderfilen (.ics) fra affaldsselskabet, og brug datoerne til flere ejendomme på én gang. Eller tryk på afhentningsdagene i månedskalenderen. Du bestemmer, om beholderne sættes ud på afhentningsdagen, dagen før eller sidste arbejdsdag før. Appen kan ikke læse en kalender som PDF.',
     hilfe: [
       '**Med kalenderfil:** {mehr} → {titel} → {datei}.',
       '**Med et abonnementslink:** {mehr} → {titel} → {link}.',

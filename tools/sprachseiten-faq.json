@@ -13,7 +13,7 @@
    ],
    [
     "Can I use the collection calendar for the bins?",
-    "Yes. Choose the calendar file (.ics) from your waste collector and use the dates for several properties at once. Or tap the collection days in the month calendar. You decide whether the bins go out on collection day, the day before or the last working day before it. The app can’t read a calendar in PDF format."
+    "Yes. Choose the calendar file (.ics) from your waste company and use the dates for several properties at once. Or tap the collection days in the month calendar. You decide whether the bins go out on collection day, the day before or the last working day before it. The app can’t read a calendar in PDF format."
    ],
    [
     "What does the property manager see?",
@@ -61,10 +61,6 @@
     "Oui. Choisissez le fichier calendrier (.ics) de votre service de collecte et appliquez les dates à plusieurs sites à la fois. Ou touchez les jours de collecte dans le calendrier du mois. Vous indiquez si les bacs sortent le jour de la collecte, la veille ou le dernier jour ouvré précédent. L’app ne peut pas lire un calendrier PDF."
    ],
    [
-    "Puis-je reprendre le calendrier de collecte des poubelles ?",
-    "Oui. Choisissez le fichier calendrier (.ics) de votre service de collecte et appliquez les dates à plusieurs sites à la fois. Ou touchez les jours de collecte dans le calendrier du mois. Vous indiquez si les bacs sortent le jour de la collecte, la veille ou le dernier jour ouvré précédent. L’app ne peut pas lire un calendrier PDF."
-   ],
-   [
     "Que voit le gestionnaire immobilier ?",
     "Avec Pro, vous partagez un lien en lecture seule par site : les dernières interventions, le prévu / réalisé et les défauts dans le navigateur, sans compte. Les personnes n’apparaissent qu’avec leur prénom et leur initiale, et vous pouvez révoquer le lien à tout moment."
    ],
@@ -107,7 +103,7 @@
    ],
    [
     "Posso usare il calendario della raccolta per i bidoni?",
-    "Sì. Scegli il file del calendario (.ics) del servizio rifiuti e usa le date per più immobili insieme. Oppure tocca i giorni di raccolta nel calendario del mese. Decidi tu se i bidoni vanno fuori il giorno della raccolta, il giorno prima o l’ultimo giorno lavorativo precedente. L’app non legge un calendario in PDF."
+    "Sì. Scegli il file del calendario (.ics) della tua azienda dei rifiuti e usa le date per più immobili insieme. Oppure tocca i giorni di raccolta nel calendario del mese. Decidi tu se i bidoni vanno fuori il giorno della raccolta, il giorno prima o l’ultimo giorno lavorativo precedente. L’app non legge un calendario in PDF."
    ],
    [
     "Cosa vede l’amministratore di condominio?",
@@ -377,11 +373,7 @@
    ],
    [
     "Мога ли да използвам графика за извозване на отпадъците?",
-    "Да. Изберете файла с календара (.ics) на фирмата за отпадъци и използвайте датите за няколко обекта наведнъж. Или докоснете дните за извозване в месечния календар. Вие определяте дали контейнерите се изкарват в деня на извозването, предния ден или в последния работен ден преди извозването. Приложението не чете календар в PDF."
-   ],
-   [
-    "Мога ли да използвам графика за извозване на контейнерите?",
-    "Да. Изберете файла с календара (.ics) на фирмата за отпадъци и използвайте датите за няколко обекта наведнъж. Или докоснете дните за извозване в месечния календар. Вие определяте дали контейнерите се изкарват в деня на извозването, предния ден или в последния работен ден преди това. Приложението не чете календар в PDF."
+    "Да. Изберете файла с календара (.ics) на сметоизвозващата фирма и използвайте датите за няколко обекта наведнъж. Или докоснете дните за извозване в месечния календар. Вие определяте дали контейнерите се изкарват в деня на извозването, предния ден или в последния работен ден преди извозването. Приложението не чете календар в PDF."
    ],
    [
     "Какво вижда домоуправителят?",
@@ -426,7 +418,7 @@
    ],
    [
     "Voinko ottaa jäteastioiden tyhjennyskalenterin käyttöön?",
-    "Kyllä. Valitse jäteyhtiön kalenteritiedosto (.ics) ja ota päivät käyttöön usealle kohteelle kerralla. Tai napauta tyhjennyspäiviä kuukausikalenterissa. Sinä määrität, viedäänkö astiat ulos tyhjennyspäivänä, edellisenä päivänä vai viimeisenä työpäivänä ennen tyhjennystä. Sovellus ei lue PDF-muotoista kalenteria."
+    "Kyllä. Valitse jätehuoltoyhtiön kalenteritiedosto (.ics) ja ota päivät käyttöön usealle kohteelle kerralla. Tai napauta tyhjennyspäiviä kuukausikalenterissa. Sinä määrität, viedäänkö astiat ulos tyhjennyspäivänä, edellisenä päivänä vai viimeisenä työpäivänä ennen tyhjennystä. Sovellus ei lue PDF-muotoista kalenteria."
    ],
    [
     "Mitä isännöitsijä näkee?",
@@ -471,7 +463,7 @@
    ],
    [
     "Kan jag använda hämtningskalendern för sopkärlen?",
-    "Ja. Välj kalenderfilen (.ics) från renhållningsbolaget och använd datumen för flera fastigheter på en gång. Eller tryck på hämtningsdagarna i månadskalendern. Du bestämmer om kärlen ställs ut på hämtningsdagen, dagen innan eller sista arbetsdagen innan. Appen kan inte läsa en kalender i pdf-format."
+    "Ja. Välj kalenderfilen (.ics) från avfallsbolaget och använd datumen för flera fastigheter på en gång. Eller tryck på hämtningsdagarna i månadskalendern. Du bestämmer om kärlen ställs ut på hämtningsdagen, dagen innan eller sista arbetsdagen innan. Appen kan inte läsa en kalender i pdf-format."
    ],
    [
     "Vad ser fastighetsförvaltaren?",
@@ -561,7 +553,7 @@
    ],
    [
     "Kan jeg bruge afhentningskalenderen til affaldsbeholderne?",
-    "Ja. Vælg kalenderfilen (.ics) fra renovationsselskabet, og brug datoerne til flere ejendomme på én gang. Eller tryk på afhentningsdagene i månedskalenderen. Du bestemmer, om beholderne sættes ud på afhentningsdagen, dagen før eller sidste arbejdsdag før. Appen kan ikke læse en kalender som PDF."
+    "Ja. Vælg kalenderfilen (.ics) fra affaldsselskabet, og brug datoerne til flere ejendomme på én gang. Eller tryk på afhentningsdagene i månedskalenderen. Du bestemmer, om beholderne sættes ud på afhentningsdagen, dagen før eller sidste arbejdsdag før. Appen kan ikke læse en kalender som PDF."
    ],
    [
     "Hvad ser ejendomsadministratoren?",

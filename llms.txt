@@ -45,6 +45,7 @@ Für Hausbetreuung, Reinigung & Grünpflege.
 - Ich nutze schon WinterDex. Muss ich alles neu anlegen? Nein. Im Dexware-Dashboard holt „Aus WinterDex übernehmen“ deine Objekte und Strecken nach ObjektDex: mit dem WinterDex-Konto anmelden, anhaken, anlegen.
 - Ich brauche WinterDex und ObjektDex – gibt es ein Paket? Ja: Das Ganzjahres-Paket schaltet WinterDex Pro und ObjektDex Pro mit einem Abo frei – 119,99 € im Jahr (einzeln zusammen 149,98 €) oder 27,99 € im Monat, als Team bis 50 Mitarbeiter je App 179,99 € im Jahr oder 43,99 € im Monat.
 - Ist das eine Zeiterfassung? Nein. ObjektDex belegt Leistungen am Objekt. Für die Lohnabrechnung ist es nicht gedacht. Mit Pro kannst du aus dem Leistungsnachweis eine Rechnung erstellen.
+- In welchen Sprachen gibt es ObjektDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch.
 - Alle Antworten: https://objektdex.dexware.app/#faq
 
 ## Seiten

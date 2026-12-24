@@ -193,7 +193,7 @@
   "fragen": [
    [
     "Czy ObjektDex cały czas śledzi, gdzie są moi pracownicy?",
-    "Nie. Lokalizacja jest zapisywana tylko w chwili dokumentowania zlecenia i podczas obchodu, który sam uruchomisz. Bez zgody na lokalizację aplikacja działa dalej – zlecenia są wtedy zapisywane bez znacznika GPS."
+    "Nie. Lokalizacja jest zapisywana tylko w chwili dokumentowania zlecenia i podczas obchodu, który sam uruchomisz. Bez zgody na lokalizację aplikacja działa dalej – zlecenia są wtedy zapisywane bez pieczątki GPS."
    ],
    [
     "Czy mogę użyć harmonogramu wywozu odpadów?",
@@ -238,7 +238,7 @@
   "fragen": [
    [
     "Sleduje ObjektDex neustále, kde jsou moji lidé?",
-    "Ne. Poloha se ukládá jen v okamžiku zaznamenání zásahu a během obchůzky, kterou sami spustíte. Bez oprávnění k poloze aplikace funguje dál – zásahy se pak ukládají bez GPS razítka."
+    "Ne. Poloha se ukládá jen v okamžiku zaznamenání zásahu a během obchůzky, kterou sami spustíte. Bez oprávnění k poloze aplikace funguje dál – zásahy se pak ukládají bez razítka GPS."
    ],
    [
     "Mohu převzít kalendář svozu pro popelnice?",

@@ -152,7 +152,7 @@ const SEITEN = [
     title: 'Hauswartkosten in der Betriebskostenabrechnung | ObjektDex',
     desc: 'Hauswartkosten umlegen: was nach § 2 Nr. 14 BetrKV umlagefähig ist, was herausgerechnet wird und wie ein Leistungsnachweis bei Rückfragen der Mieter hilft.',
     ogTitle: 'Hauswartkosten in der Betriebskostenabrechnung: was umlagefähig ist',
-    h1: 'Hauswartkosten in der Betriebskostenabrechnung: <em>Was umlagefähig ist</em>',
+    h1: 'Hauswartkosten in der Betriebskosten&shy;abrechnung: <em>Was umlagefähig ist</em>',
     land: '<strong>Gilt für welches Land?</strong> Dieser Ratgeber beschreibt die Regeln in <strong>Deutschland</strong> (Betriebskostenverordnung, BGB). In <strong>Österreich</strong> regelt das Mietrechtsgesetz Betriebskosten und Hausbetreuung (§§ 21 und 23 MRG), in der <strong>Schweiz</strong> gelten die Nebenkosten-Regeln des OR.',
     stand: 'Stand: Dezember 2026 · Lesezeit ca. 5 Minuten · Für Hausverwaltungen, Vermieter und Hausmeisterdienste',
     lead: 'Die Kosten für den Hausmeister gehören zu den Posten, über die in der Betriebskostenabrechnung am häufigsten gestritten wird. Was darf auf die Mieter umgelegt werden, was nicht, und wie hilft ein <strong>Leistungsnachweis</strong>, wenn ein Mieter fragt, ob überhaupt jemand da war?',
@@ -249,6 +249,7 @@ for (const S of SEITEN) {
       <p class="rg-crumb"><a href="index.html">Start</a> › Ratgeber › ${S.crumb}</p>
       <p class="rg-kicker">Ratgeber</p>
       <h1>${S.h1}</h1>
+      <p class="ki-hinweis" style="margin:10px 0 22px;color:inherit;font-size:15.5px;line-height:1.5">Mit KI erstellt. Die <a href="#quellen">Quellen</a> stehen weiter unten auf der Seite.</p>
       <p class="land-hinweis" ${KASTEN}>${S.land}</p>
       <p class="rg-stand">${S.stand}</p>
       <p class="rg-lead">${S.lead}</p>
@@ -258,7 +259,7 @@ for (const S of SEITEN) {
 ${S.kurz.map((k) => `    <li>${k}</li>`).join('\n')}
   </ul>
 </div>
-${S.body}
+${S.body.replace('<h2>Quellen</h2>', '<h2 id="quellen">Quellen</h2>')}
 
       <p class="rg-tipp" style="margin:22px 0;padding:14px 18px;border:1px solid var(--border);border-radius:14px"><strong>Gratis-Werkzeug:</strong> Den <a href="leistungsnachweis-online.html" class="ln-online">Leistungsnachweis online ausfüllen</a> und als PDF speichern, ohne Konto.</p>
 

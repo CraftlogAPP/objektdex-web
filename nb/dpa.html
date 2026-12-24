@@ -105,7 +105,7 @@
       <li>Posisjonsdata (ett enkelt GPS-stempel ved dokumentasjonen; registrering av ruten bare ved runder brukeren selv har startet)</li>
       <li>Bilder (kan vise personer eller kjennemerker)</li>
       <li>Data om eiendommer, oppdragsgivere og kontaktpersoner (navn, adresse, kontakt)</li>
-      <li>Dokumentasjon på e-post: e-postadressene til mottakerne brukeren har registrert per eiendom, statusen deres (aktiv, avmeldt, ikke leverbar, spammelding), avmeldingsnøkkel, antall og tidspunkt for e-postene, utsendelseslogg uten innhold (400 dager) og liste over meldte oppdrag og mangler (90 dager)</li>
+      <li>E-postrapport: e-postadressene til mottakerne brukeren har registrert per eiendom, statusen deres (aktiv, avmeldt, ikke leverbar, spammelding), avmeldingsnøkkel, antall og tidspunkt for e-postene, utsendelseslogg uten innhold (400 dager) og liste over meldte oppdrag og mangler (90 dager)</li>
     </ul>
     <p>Registrerte:</p>
     <ul>
@@ -136,8 +136,8 @@
       <li>Streng atskillelse av bedriftene på databasenivå (sikkerhetsregler på radnivå per organisasjon); roller
         (eier/medarbeider) med graderte rettigheter; innlogging med passord eller Google-/Apple-konto.</li>
       <li>Bilder i en privat lagring; tilgang bare via signerte, tidsbegrensede lenker.</li>
-      <li>Kundelenker: bare en kontrollverdi (SHA-256) av lenken lagres; personer vises bare med fornavn og forbokstav i etternavnet, uten koordinater; kan når som helst tilbakekalles. Unntak: lenken «Dokumentasjon på e-post» lagrer serveren selv, slik at den kan sette den inn i e-postene; bare serverfunksjonen for utsendingen kan lese den.</li>
-      <li>Dokumentasjon på e-post: uten navn på personer, koordinater, notater og begrunnelser for annulleringer; mangler bare med forkortet tekst; høyst én e-post per mottaker og dag; avmelding med ett klikk, deretter sperret for brukeren; adresser som ikke kan leveres til, stoppes; ingen analyse av åpninger og klikk (hos utsendingstjenesten bare anonyme totaltall).</li>
+      <li>Kundelenker: bare en kontrollverdi (SHA-256) av lenken lagres; personer vises bare med fornavn og forbokstav i etternavnet, uten koordinater; kan når som helst tilbakekalles. Unntak: lenken «E-postrapport» lagrer serveren selv, slik at den kan sette den inn i e-postene; bare serverfunksjonen for utsendingen kan lese den.</li>
+      <li>E-postrapport: uten navn på personer, koordinater, notater og begrunnelser for annulleringer; mangler bare med forkortet tekst; høyst én e-post per mottaker og dag; avmelding med ett klikk, deretter sperret for brukeren; adresser som ikke kan leveres til, stoppes; ingen analyse av åpninger og klikk (hos utsendingstjenesten bare anonyme totaltall).</li>
       <li>Uforanderlig dokumentasjon: rettelser bare som merkede annulleringer fra eieren; dokumentasjonen får en kontrollkode beregnet av serveren (SHA-256); endringer i ettertid er teknisk sperret.</li>
       <li>Dataminimering (f.eks. ingen posisjonsbestemmelse i bakgrunnen uten en startet runde).</li>
     </ul>

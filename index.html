@@ -82,7 +82,7 @@
 
   <main>
     <div class="hero staged mit-film">
-      <div class="film film-breit" data-film="assets/film/breit.mp4" data-halt="Film anhalten" data-spiel="Film abspielen" data-ton-an="Ton einschalten" data-ton-aus="Ton ausschalten"><div class="film-bild"><picture><source media="(max-width:900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="assets/film/breit.webp" width="1600" height="900" alt="ObjektDex auf dem Handy: Tagesübersicht am Morgen mit zwei offenen Objekten (Beispiel mit erfundenen Namen)" decoding="async" fetchpriority="high"></picture></div></div>
+      <div class="film film-breit" data-film="assets/film/breit.mp4" data-gross="12" data-halt="Film anhalten" data-spiel="Film abspielen" data-ton-an="Ton einschalten" data-ton-aus="Ton ausschalten"><div class="film-bild"><picture><source media="(max-width:900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="assets/film/breit-gross.webp" width="2560" height="1440" alt="ObjektDex auf dem Handy: Tagesübersicht am Morgen mit zwei offenen Objekten (Beispiel mit erfundenen Namen)" decoding="async" fetchpriority="high"></picture></div></div>
       <div class="wrap">
         <div>
           <span class="kicker">Für Hausbetreuung, Reinigung & Grünpflege</span>
@@ -94,7 +94,7 @@
             <a class="btn ghost" href="#ablauf">So startest du</a>
             <a class="kpreis" href="#preise"><b>2 Objekte gratis, ohne Zeitlimit</b><span>Pro 14,99&nbsp;€&nbsp;im&nbsp;Monat oder 79,99&nbsp;€&nbsp;im&nbsp;Jahr</span></a>
           </div>
-          <div class="film film-hoch" data-film="assets/film/hoch.mp4" data-halt="Film anhalten" data-spiel="Film abspielen" data-ton-an="Ton einschalten" data-ton-aus="Ton ausschalten"><div class="film-bild"><picture><source media="(min-width:901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="assets/film/hoch.webp" width="864" height="1080" alt="ObjektDex auf dem Handy: Tagesübersicht am Morgen mit zwei offenen Objekten (Beispiel mit erfundenen Namen)" decoding="async" fetchpriority="high"></picture></div></div>
+          <div class="film film-hoch" data-film="assets/film/hoch.mp4" data-gross="08" data-halt="Film anhalten" data-spiel="Film abspielen" data-ton-an="Ton einschalten" data-ton-aus="Ton ausschalten"><div class="film-bild"><picture><source media="(min-width:901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="assets/film/hoch-gross.webp" width="1296" height="1620" alt="ObjektDex auf dem Handy: Tagesübersicht am Morgen mit zwei offenen Objekten (Beispiel mit erfundenen Namen)" decoding="async" fetchpriority="high"></picture></div></div>
           <p class="film-text">Im Film: am Morgen zwei offene Objekte, dann die Checkliste mit einem Mangel samt Foto. Mittags sind beide Objekte erledigt, der Mangel bleibt als offen stehen. Beispiel mit erfundenen Daten.</p>
           <!-- Geschenkwoche: verschwindet nach dem 04.01.2027 von selbst -->
           <style>.gs{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;width:100%;max-width:470px;box-sizing:border-box;margin:18px 0 0;padding:10px 14px 10px 10px;border-radius:20px;text-align:left;text-decoration:none!important;color:#EAF0FA!important;background:linear-gradient(135deg,#1A2348,#0E1530);border:1px solid rgba(255,198,99,.42);box-shadow:0 18px 40px -26px rgba(255,180,70,.55);transition:border-color .2s,transform .2s}.gs[hidden],html[data-lang="en"] .gs{display:none}.gs:hover{border-color:rgba(255,198,99,.8);transform:translateY(-1px)}.gs:focus-visible{outline:3px solid #FFC663;outline-offset:3px}.gs img{flex:none;width:74px;height:74px;border-radius:14px}.gs span{flex:1;min-width:0}.gs b,.gs small{display:block}.gs b{font-size:17.5px;line-height:1.25;font-weight:700;color:#fff}.gs b em{font-style:normal;color:#FFC663}.gs small{margin-top:4px;font-size:14px;line-height:1.4;color:#C3CDE2}.gs i{flex:none;width:34px;height:34px;border-radius:50%;background:linear-gradient(180deg,#FFDf9A,#F6B14A);display:grid;place-items:center}.gs i::after{content:"";width:8px;height:8px;margin-left:-3px;border:solid #1B1304;border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}.gs::after{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:46px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.20) 30%,rgba(255,255,255,.20) 70%,rgba(255,255,255,0));transform:translateX(-90px) skewX(-22deg);animation:gsg 6s ease-in-out 1.2s infinite;pointer-events:none}@keyframes gsg{0%{transform:translateX(-90px) skewX(-22deg)}24%,100%{transform:translateX(560px) skewX(-22deg)}}@media (max-width:480px){.gs br{display:none}}@media (prefers-reduced-motion:reduce){.gs::after{display:none}.gs{transition:none}}</style>
@@ -475,39 +475,65 @@
   </script>
   <script>
     // Film im Kopf: Das Standbild steht sofort da, der Film lädt erst nach der Seite und nur, solange er im Bild ist.
-    // AV1 zuerst (schärfer bei gleicher Größe), sonst H.264. Bei „Bewegung reduzieren“, Datensparen oder langsamem Netz bleibt es beim Standbild. Startet der Film nicht von selbst, steht der Knopf zum Abspielen da.
+    // AV1 zuerst (schärfer bei gleicher Größe), sonst H.264. Mit data-gross gibt es beide auch in groß, bei langsamer Leitung oder schwachem Gerät laden die kleinen. Stockt oder ruckelt der große trotzdem, geht es an derselben Stelle mit dem kleinen weiter, einmal je Besuch und nie zurück. „Bewegung reduzieren“: nur das Standbild. Datensparen: Standbild, der Abspielknopf lädt die kleinen. Startet der Film nicht von selbst, steht der Knopf auch da.
     // Ton (nur mit data-ton-an): Der Film startet immer stumm. Der Knopf schaltet den Ton ein und beginnt von vorn. Außer Sicht, im Hintergrund oder wenn ein anderer Film tönt, ist er wieder stumm. Gemerkt wird nichts.
     (function () {
-      var ruhig = matchMedia('(prefers-reduced-motion: reduce)'), breit = matchMedia('(min-width:901px)'), netz = navigator.connection || {}, halt = false;
-      if (netz.saveData || /2g|3g/.test(netz.effectiveType || '') || matchMedia('(prefers-reduced-data: reduce)').matches) return;
+      var ruhig = matchMedia('(prefers-reduced-motion: reduce)'), breit = matchMedia('(min-width:901px)'), netz = navigator.connection || {};
+      var spar = netz.saveData || /2g/.test(netz.effectiveType || '') || matchMedia('(prefers-reduced-data: reduce)').matches, klein = spar || netz.effectiveType === '3g' || netz.downlink < 1.2 || navigator.deviceMemory < 3, halt = !!spar;
       function bau(f) {
-        var v = document.createElement('video'), q = f.getAttribute('data-film'), k = document.createElement('button'), sicht = !('IntersectionObserver' in window), wort = f.getAttribute('data-ton-an'), t = wort && document.createElement('button');
+        var v = document.createElement('video'), q = f.getAttribute('data-film'), k = document.createElement('button'), sicht = !('IntersectionObserver' in window), rest, stelle = 0, lief = 0, zahl = 0, zurueck = 0, wort = f.getAttribute('data-ton-an'), t = wort && document.createElement('button'), g = !klein && f.getAttribute('data-gross'), liste = [];
         v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto'; v.tabIndex = -1;
         ['muted', 'playsinline', 'disablepictureinpicture', 'disableremoteplayback'].forEach(function (a) { v.setAttribute(a, ''); }); v.setAttribute('aria-hidden', 'true');
+        function datei(ende, stufe) { if (!stufe || v.canPlayType('video/mp4; codecs="av01.0.' + stufe + 'M.08' + (t ? ', mp4a.40.2' : '') + '"')) liste.push(q.replace('.mp4', ende + '.mp4')); }
+        if (g) { datei('-gross-av1', g); datei('-gross'); } datei('-av1', '08'); datei('');
         k.type = 'button'; k.innerHTML = '<svg class="halt" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><svg class="spiel" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
         function zeigTon() { if (!t) return; var z = v.muted ? 'an' : 'aus', w = f.getAttribute('data-ton-' + z); t.className = 'film-ton' + (v.muted ? '' : ' toent'); t.lastChild.textContent = w; t.setAttribute('aria-label', f.getAttribute('data-ton-' + z + '-lang') || w); }
         function stumm() { if (!v.muted) { v.muted = true; zeigTon(); } }
         function zeig() { k.className = 'film-knopf' + (v.paused ? ' steht' : ''); k.setAttribute('aria-label', f.getAttribute(v.paused ? 'data-spiel' : 'data-halt')); if (!k.parentNode) { if (t) f.appendChild(t); f.appendChild(k); } }
-        function los() { if (halt || !sicht || ruhig.matches) return; if (!v.src) v.src = v.canPlayType('video/mp4; codecs="av01.0.08M.08' + (t ? ', mp4a.40.2' : '') + '"') ? q.replace('.mp4', '-av1.mp4') : q; var p = v.play(); if (p) p.catch(function (e) { if (e.name !== 'NotAllowedError') return; if (!v.muted) { stumm(); return los(); } zeig(); }); }
-        v.addEventListener('playing', function () { f.classList.add('laeuft'); zeig(); }); v.addEventListener('pause', zeig);
-        v.addEventListener('error', function () { if (/-av1/.test(v.src)) { v.src = q; return los(); } f.classList.remove('laeuft'); v.remove(); k.remove(); if (t) t.remove(); });
-        k.addEventListener('click', function () { if (v.paused) { halt = false; los(); } else { halt = true; v.pause(); } });
+        function los() { if (halt || !sicht || ruhig.matches) return; if (!v.src) v.src = liste[0]; var p = v.play(); if (p) p.catch(function (e) { if (e.name !== 'NotAllowedError') return; if (!v.muted) { stumm(); return los(); } zeig(); }); }
+        // Umschalten: Das letzte Bild bleibt stehen, bis der kleine an derselben Stelle ist. Ton und Pause bleiben, wie sie sind
+        function wechsel() {
+          if (!/-gross/.test(liste[0])) return;
+          klein = true; stelle = v.currentTime; liste = liste.filter(function (d) { return !/-gross/.test(d); });
+          rest = document.createElement('canvas'); rest.className = 'film-rest'; rest.style.cssText = 'position:absolute;object-fit:cover;' + ['left', 'top', 'width', 'height'].map(function (a) { return a + ':' + getComputedStyle(v)[a]; }).join(';');
+          try { rest.width = v.videoWidth; rest.height = v.videoHeight; rest.getContext('2d').drawImage(v, 0, 0); v.after(rest); } catch (x) {}
+          v.addEventListener('loadedmetadata', function () { v.addEventListener('seeked', function () { setTimeout(function () { rest.remove(); }, 80); }, { once: true }); v.currentTime = stelle; }, { once: true });
+          v.src = liste[0]; los();
+        }
+        // Nicht umschalten, wenn der Film nur angehalten war: Pause gedrückt, außer Sicht, Seite im Hintergrund oder eben erst zurück
+        function da() { return !v.paused && sicht && !document.hidden; }
+        function stockt() { if (!da() || v.readyState > 2) return; if (Date.now() - zurueck < 2000) setTimeout(stockt, 500); else wechsel(); }
+        v.addEventListener('waiting', function () { if (lief && !v.seeking) setTimeout(stockt, ++zahl > 2 ? 0 : 500); });
+        document.addEventListener('visibilitychange', function () { zurueck = Date.now(); });
+        // Schwaches Gerät: Fehlt nach den ersten Sekunden fast jedes dritte Bild, war der große zu viel
+        function ruckelt() { var b = v.getVideoPlaybackQuality && v.getVideoPlaybackQuality(); if (b && da() && zurueck < lief && b.totalVideoFrames > 30 && b.droppedVideoFrames > b.totalVideoFrames * .3) wechsel(); }
+        v.addEventListener('playing', function () { if (!lief) { lief = Date.now(); setTimeout(ruckelt, 3500); } f.classList.add('laeuft'); zeig(); }); v.addEventListener('pause', zeig);
+        v.addEventListener('error', function () { liste.shift(); if (liste.length) { v.src = liste[0]; return los(); } f.classList.remove('laeuft'); v.remove(); if (rest) rest.remove(); k.remove(); if (t) t.remove(); });
+        k.addEventListener('click', function () { if (v.paused) { halt = false; zurueck = Date.now(); los(); } else { halt = true; v.pause(); } });
         if (t) {
           t.type = 'button'; t.innerHTML = '<svg class="aus" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="strich" d="M15.5 9.5l5 5m0-5l-5 5"/></svg><svg class="an" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5z"/><path class="strich" d="M15.2 9a4.2 4.2 0 0 1 0 6m2.6-8.6a8 8 0 0 1 0 11.2"/></svg><span></span>'; zeigTon();
           t.addEventListener('click', function () {
             if (!v.muted) return stumm();
             document.dispatchEvent(new CustomEvent('film-ton', { detail: v }));
-            v.muted = false; halt = false; try { v.currentTime = 0; } catch (e) {} zeigTon(); if (sicht) los(); else stumm();
+            v.muted = false; halt = false; stelle = 0; try { v.currentTime = 0; } catch (e) {} zeigTon(); if (sicht) los(); else stumm();
           });
           v.addEventListener('volumechange', zeigTon);
           document.addEventListener('film-ton', function (e) { if (e.detail !== v) stumm(); });
           document.addEventListener('visibilitychange', function () { if (document.hidden) stumm(); else los(); }); addEventListener('pagehide', stumm);
         }
-        f.querySelector('.film-bild').appendChild(v); f.film = los;
-        if (sicht) los(); else new IntersectionObserver(function (es) { sicht = es[es.length - 1].isIntersecting; if (sicht) los(); else { stumm(); if (!v.paused) v.pause(); } }, { threshold: .1 }).observe(f);
+        f.querySelector('.film-bild').appendChild(v); f.film = los; if (spar) zeig();
+        if (sicht) los(); else new IntersectionObserver(function (es) { sicht = es[es.length - 1].isIntersecting; zurueck = Date.now(); if (sicht) los(); else { stumm(); if (!v.paused) v.pause(); } }, { threshold: .1 }).observe(f);
         ruhig.addEventListener('change', function () { if (ruhig.matches) { stumm(); v.pause(); f.classList.remove('laeuft'); } else los(); });
       }
-      function start() { var f = document.querySelector(breit.matches ? '.film-breit,.film-karte' : '.film-hoch,.film-karte'); if (f && !ruhig.matches) { if (f.film) f.film(); else bau(f); } }
+      // Fragt den Browser, ob das Gerät den großen flüssig abspielt. Keine Antwort nach 0,4 s: Dann zählt nur die Leitung
+      function frage(f, dann) {
+        var m = navigator.mediaCapabilities, g = f.getAttribute('data-gross'), q = f.classList.contains('film-breit'), av = g && 'av01.0.' + g + 'M.08', fertig = function () { if (dann) dann(); dann = null; };
+        if (klein || !g || !m || !m.decodingInfo) return fertig();
+        if (!document.createElement('video').canPlayType('video/mp4; codecs="' + av + '"')) av = '';
+        try { m.decodingInfo({ type: 'file', video: { contentType: 'video/mp4; codecs="' + (av || 'avc1.640028') + '"', width: av ? q ? 2560 : 1296 : q ? 1920 : 1080, height: av ? q ? 1440 : 1620 : q ? 1080 : 1350, bitrate: 1700000, framerate: 30 } }).then(function (a) { if (dann && a.supported && !a.smooth) klein = true; fertig(); }, fertig); } catch (x) { return fertig(); }
+        setTimeout(fertig, 400);
+      }
+      function start() { var f = document.querySelector(breit.matches ? '.film-breit,.film-karte' : '.film-hoch,.film-karte'); if (f && !ruhig.matches) { if (f.film) f.film(); else if (!f.fragt) { f.fragt = 1; frage(f, function () { bau(f); }); } } }
       function dann() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(start); }
       if (document.readyState === 'complete') dann(); else addEventListener('load', dann);
       breit.addEventListener('change', start); ruhig.addEventListener('change', start);

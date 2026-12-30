@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "ersatz": {
+  "en": "This video is not available in English yet. Here is the German version.",
+  "fr": "Cette vidéo n’existe pas encore en français. Voici la version allemande.",
+  "it": "Questo video non è ancora disponibile in italiano. Ecco la versione tedesca.",
+  "nl": "Deze video is er nog niet in het Nederlands. Hier is de Duitse versie.",
+  "pl": "Tego filmu nie ma jeszcze po polsku. Oto wersja niemiecka.",
+  "cs": "Toto video zatím není v češtině. Tady je německá verze.",
+  "hu": "Ez a videó magyarul még nem érhető el. Itt van a német változat.",
+  "ro": "Acest videoclip nu este încă disponibil în română. Iată versiunea în germană.",
+  "bg": "Това видео още не е налично на български. Ето немската версия.",
+  "fi": "Tätä videota ei ole vielä suomeksi. Tässä on saksankielinen versio.",
+  "sv": "Den här videon finns inte på svenska ännu. Här är den tyska versionen.",
+  "nb": "Denne videoen finnes ikke på norsk ennå. Her er den tyske versjonen.",
+  "da": "Denne video findes ikke på dansk endnu. Her er den tyske version.",
+  "uk": "Цього відео ще немає українською. Ось німецька версія."
+ },
+ "fassungen": [
+  {
+   "sprache": "de",
+   "texte": {
+    "seite": "Einführungsvideo – ObjektDex",
+    "kapitel": "Kapitel",
+    "abspielen": "Abspielen",
+    "weiter": "Als Nächstes: {t}"
+   },
+   "kapitel": [
+    {
+     "id": "ueberblick",
+     "gruppe": "In der App",
+     "titel": "Überblick",
+     "hoch": {
+      "video": "de/ueberblick-75b65c-h.mp4",
+      "bild": "de/ueberblick-75b65c-h.webp",
+      "sekunden": 60,
+      "bytes": 3172930,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    },
+    {
+     "id": "objekt-anlegen",
+     "gruppe": "In der App",
+     "titel": "Objekt anlegen",
+     "hoch": {
+      "video": "de/objekt-anlegen-190261-h.mp4",
+      "bild": "de/objekt-anlegen-190261-h.webp",
+      "sekunden": 29,
+      "bytes": 2019308,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    },
+    {
+     "id": "leistung-anlegen",
+     "gruppe": "In der App",
+     "titel": "Sagen, was zu tun ist",
+     "hoch": {
+      "video": "de/leistung-anlegen-33c860-h.mp4",
+      "bild": "de/leistung-anlegen-33c860-h.webp",
+      "sekunden": 39,
+      "bytes": 2597231,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    },
+    {
+     "id": "einsatz-speichern",
+     "gruppe": "In der App",
+     "titel": "Einsatz dokumentieren",
+     "hoch": {
+      "video": "de/einsatz-speichern-9d9d36-h.mp4",
+      "bild": "de/einsatz-speichern-9d9d36-h.webp",
+      "sekunden": 41,
+      "bytes": 2455814,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    },
+    {
+     "id": "pdf-nachweis",
+     "gruppe": "In der App",
+     "titel": "Nachweis schicken",
+     "hoch": {
+      "video": "de/pdf-nachweis-9f787d-h.mp4",
+      "bild": "de/pdf-nachweis-9f787d-h.webp",
+      "sekunden": 43,
+      "bytes": 2859178,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    },
+    {
+     "id": "team-einladen",
+     "gruppe": "In der App",
+     "titel": "Mitarbeiter einladen",
+     "hoch": {
+      "video": "de/team-einladen-6750d1-h.mp4",
+      "bild": "de/team-einladen-6750d1-h.webp",
+      "sekunden": 34,
+      "bytes": 2261874,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    },
+    {
+     "id": "heute-liste",
+     "gruppe": "In der App",
+     "titel": "Heute: dein Tagesplan",
+     "hoch": {
+      "video": "de/heute-liste-db00f4-h.mp4",
+      "bild": "de/heute-liste-db00f4-h.webp",
+      "sekunden": 40,
+      "bytes": 2317376,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    },
+    {
+     "id": "einsaetze-ansehen",
+     "gruppe": "In der App",
+     "titel": "Einsätze und Mängel ansehen",
+     "hoch": {
+      "video": "de/einsaetze-ansehen-dab6ee-h.mp4",
+      "bild": "de/einsaetze-ansehen-dab6ee-h.webp",
+      "sekunden": 39,
+      "bytes": 2210113,
+      "breite": 1080,
+      "hoehe": 1350
+     }
+    }
+   ]
+  }
+ ]
+}

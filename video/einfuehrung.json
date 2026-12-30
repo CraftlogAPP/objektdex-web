@@ -1,0 +1,301 @@
+{
+ "v": 1,
+ "fassungen": [
+  {
+   "sprache": "de",
+   "land": "dach",
+   "breite": 1080,
+   "hoehe": 1350,
+   "kapitel": [
+    {
+     "gruppe": "In der App",
+     "titel": "Überblick",
+     "video": "de/ueberblick-982d6c-h.mp4",
+     "sekunden": 60,
+     "bytes": 3305102,
+     "bild": "de/ueberblick-bild-fbe6cd.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Objekt anlegen",
+     "video": "de/objekt-anlegen-2be4fe-h.mp4",
+     "sekunden": 35,
+     "bytes": 2424719,
+     "bild": "de/objekt-anlegen-bild-8dae01.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Sagen, was zu tun ist",
+     "video": "de/leistung-anlegen-33c860-h.mp4",
+     "sekunden": 39,
+     "bytes": 2597231,
+     "bild": "de/leistung-anlegen-bild-c8560b.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einmalige Arbeit eintragen",
+     "video": "de/einmalig-dd1ff3-h.mp4",
+     "sekunden": 39,
+     "bytes": 2588054,
+     "bild": "de/einmalig-bild-c96560.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Heute: dein Tagesplan",
+     "video": "de/heute-liste-db00f4-h.mp4",
+     "sekunden": 40,
+     "bytes": 2317376,
+     "bild": "de/heute-liste-bild-7bd9a2.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einsatz dokumentieren",
+     "video": "de/einsatz-speichern-9d9d36-h.mp4",
+     "sekunden": 41,
+     "bytes": 2455814,
+     "bild": "de/einsatz-speichern-bild-3db131.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Mangel melden",
+     "video": "de/mangel-melden-0f8fd2-h.mp4",
+     "sekunden": 40,
+     "bytes": 2875963,
+     "bild": "de/mangel-melden-bild-ab8c78.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Karte und Runden",
+     "video": "de/karte-runden-542e31-h.mp4",
+     "sekunden": 50,
+     "bytes": 3314682,
+     "bild": "de/karte-runden-bild-f2a53f.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Checkliste fürs Objekt",
+     "video": "de/checkliste-2877ea-h.mp4",
+     "sekunden": 45,
+     "bytes": 2974706,
+     "bild": "de/checkliste-bild-8ed946.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einsätze und Mängel ansehen",
+     "video": "de/einsaetze-ansehen-dab6ee-h.mp4",
+     "sekunden": 39,
+     "bytes": 2210113,
+     "bild": "de/einsaetze-ansehen-bild-a22bc8.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Müllabfuhr eintragen",
+     "video": "de/abfuhrkalender-461de0-h.mp4",
+     "sekunden": 42,
+     "bytes": 2786119,
+     "bild": "de/abfuhrkalender-bild-a0c56e.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Nachweis schicken",
+     "video": "de/pdf-nachweis-9f787d-h.mp4",
+     "sekunden": 43,
+     "bytes": 2859178,
+     "bild": "de/pdf-nachweis-bild-285140.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Mitarbeiter einladen",
+     "video": "de/team-einladen-31f91d-h.mp4",
+     "sekunden": 40,
+     "bytes": 2519017,
+     "bild": "de/team-einladen-bild-f8b938.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Rechnung schreiben",
+     "video": "de/rechnung-6507c2-h.mp4",
+     "sekunden": 39,
+     "bytes": 2865496,
+     "bild": "de/rechnung-bild-6514f7.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "So passt du die App an",
+     "video": "de/einstellen-cb4248-h.mp4",
+     "sekunden": 34,
+     "bytes": 2207281,
+     "bild": "de/einstellen-bild-4aa5f2.webp"
+    },
+    {
+     "gruppe": "Häufige Fragen",
+     "titel": "Wenn etwas nicht passt",
+     "video": "de/fragen-einsatz-0f56eb-h.mp4",
+     "sekunden": 47,
+     "bytes": 3124056,
+     "bild": "de/fragen-einsatz-bild-7cfc4d.webp"
+    },
+    {
+     "gruppe": "Häufige Fragen",
+     "titel": "Fragen zum Team",
+     "video": "de/fragen-team-6ab69d-h.mp4",
+     "sekunden": 39,
+     "bytes": 2453804,
+     "bild": "de/fragen-team-bild-34a3a9.webp"
+    },
+    {
+     "gruppe": "Häufige Fragen",
+     "titel": "Gratis, Pro und Hilfe",
+     "video": "de/fragen-ac506a-h.mp4",
+     "sekunden": 32,
+     "bytes": 2001872,
+     "bild": "de/fragen-bild-2ce444.webp"
+    }
+   ]
+  },
+  {
+   "sprache": "de",
+   "land": "ausland",
+   "breite": 1080,
+   "hoehe": 1350,
+   "kapitel": [
+    {
+     "gruppe": "In der App",
+     "titel": "Überblick",
+     "video": "de/ueberblick-982d6c-h.mp4",
+     "sekunden": 60,
+     "bytes": 3305102,
+     "bild": "de/ueberblick-bild-fbe6cd.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Objekt anlegen",
+     "video": "de/objekt-anlegen-2be4fe-h.mp4",
+     "sekunden": 35,
+     "bytes": 2424719,
+     "bild": "de/objekt-anlegen-bild-8dae01.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Sagen, was zu tun ist",
+     "video": "de/leistung-anlegen-33c860-h.mp4",
+     "sekunden": 39,
+     "bytes": 2597231,
+     "bild": "de/leistung-anlegen-bild-c8560b.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einmalige Arbeit eintragen",
+     "video": "de/einmalig-dd1ff3-h.mp4",
+     "sekunden": 39,
+     "bytes": 2588054,
+     "bild": "de/einmalig-bild-c96560.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Heute: dein Tagesplan",
+     "video": "de/heute-liste-db00f4-h.mp4",
+     "sekunden": 40,
+     "bytes": 2317376,
+     "bild": "de/heute-liste-bild-7bd9a2.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einsatz dokumentieren",
+     "video": "de/einsatz-speichern-9d9d36-h.mp4",
+     "sekunden": 41,
+     "bytes": 2455814,
+     "bild": "de/einsatz-speichern-bild-3db131.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Mangel melden",
+     "video": "de/mangel-melden-0f8fd2-h.mp4",
+     "sekunden": 40,
+     "bytes": 2875963,
+     "bild": "de/mangel-melden-bild-ab8c78.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Karte und Runden",
+     "video": "de/karte-runden-542e31-h.mp4",
+     "sekunden": 50,
+     "bytes": 3314682,
+     "bild": "de/karte-runden-bild-f2a53f.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Checkliste fürs Objekt",
+     "video": "de/checkliste-2877ea-h.mp4",
+     "sekunden": 45,
+     "bytes": 2974706,
+     "bild": "de/checkliste-bild-8ed946.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einsätze und Mängel ansehen",
+     "video": "de/einsaetze-ansehen-dab6ee-h.mp4",
+     "sekunden": 39,
+     "bytes": 2210113,
+     "bild": "de/einsaetze-ansehen-bild-a22bc8.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Müllabfuhr eintragen",
+     "video": "de/abfuhrkalender-461de0-h.mp4",
+     "sekunden": 42,
+     "bytes": 2786119,
+     "bild": "de/abfuhrkalender-bild-a0c56e.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Nachweis schicken",
+     "video": "de/pdf-nachweis-9f787d-h.mp4",
+     "sekunden": 43,
+     "bytes": 2859178,
+     "bild": "de/pdf-nachweis-bild-285140.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Mitarbeiter einladen",
+     "video": "de/team-einladen-31f91d-h.mp4",
+     "sekunden": 40,
+     "bytes": 2519017,
+     "bild": "de/team-einladen-bild-f8b938.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "So passt du die App an",
+     "video": "de/einstellen-cb4248-h.mp4",
+     "sekunden": 34,
+     "bytes": 2207281,
+     "bild": "de/einstellen-bild-4aa5f2.webp"
+    },
+    {
+     "gruppe": "Häufige Fragen",
+     "titel": "Wenn etwas nicht passt",
+     "video": "de/fragen-einsatz-0f56eb-h.mp4",
+     "sekunden": 47,
+     "bytes": 3124056,
+     "bild": "de/fragen-einsatz-bild-7cfc4d.webp"
+    },
+    {
+     "gruppe": "Häufige Fragen",
+     "titel": "Fragen zum Team",
+     "video": "de/fragen-team-6ab69d-h.mp4",
+     "sekunden": 39,
+     "bytes": 2453804,
+     "bild": "de/fragen-team-bild-34a3a9.webp"
+    },
+    {
+     "gruppe": "Häufige Fragen",
+     "titel": "Gratis, Pro und Hilfe",
+     "video": "de/fragen-ac506a-h.mp4",
+     "sekunden": 32,
+     "bytes": 2001872,
+     "bild": "de/fragen-bild-2ce444.webp"
+    }
+   ]
+  }
+ ]
+}

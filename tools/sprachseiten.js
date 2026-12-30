@@ -355,7 +355,7 @@ ${sp.latin1 ? `  <link rel="preload" href="/assets/inter-latin-var.woff2" as="fo
     <div class="wrap">
       <div>
         ${brand(true)}
-        <p style="margin-top:10px">© 2026 ObjektDex · <a href="https://dexware.app/">Dexware</a></p>
+        <p style="margin-top:10px">© ObjektDex · <a href="https://dexware.app/">Dexware</a></p>
       </div>
       <nav aria-label="${esc(f.rechtliches)}">${recht}<a href="mailto:support@dexware.app?subject=ObjektDex%20Support">support@dexware.app</a></nav>
       <nav class="langs" aria-label="${esc(f.sprachwahl)}">${sprachListe(c)}</nav>

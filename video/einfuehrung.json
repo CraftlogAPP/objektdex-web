@@ -1,0 +1,76 @@
+{
+ "v": 1,
+ "fassungen": [
+  {
+   "sprache": "de",
+   "breite": 1080,
+   "hoehe": 1350,
+   "kapitel": [
+    {
+     "gruppe": "In der App",
+     "titel": "Überblick",
+     "video": "de/ueberblick-75b65c-h.mp4",
+     "sekunden": 60,
+     "bytes": 3172930,
+     "bild": "de/ueberblick-75b65c-h.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Objekt anlegen",
+     "video": "de/objekt-anlegen-190261-h.mp4",
+     "sekunden": 29,
+     "bytes": 2019308,
+     "bild": "de/objekt-anlegen-190261-h.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Sagen, was zu tun ist",
+     "video": "de/leistung-anlegen-33c860-h.mp4",
+     "sekunden": 39,
+     "bytes": 2597231,
+     "bild": "de/leistung-anlegen-33c860-h.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einsatz dokumentieren",
+     "video": "de/einsatz-speichern-9d9d36-h.mp4",
+     "sekunden": 41,
+     "bytes": 2455814,
+     "bild": "de/einsatz-speichern-9d9d36-h.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Nachweis schicken",
+     "video": "de/pdf-nachweis-9f787d-h.mp4",
+     "sekunden": 43,
+     "bytes": 2859178,
+     "bild": "de/pdf-nachweis-9f787d-h.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Mitarbeiter einladen",
+     "video": "de/team-einladen-6750d1-h.mp4",
+     "sekunden": 34,
+     "bytes": 2261874,
+     "bild": "de/team-einladen-6750d1-h.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Heute: dein Tagesplan",
+     "video": "de/heute-liste-db00f4-h.mp4",
+     "sekunden": 40,
+     "bytes": 2317376,
+     "bild": "de/heute-liste-db00f4-h.webp"
+    },
+    {
+     "gruppe": "In der App",
+     "titel": "Einsätze und Mängel ansehen",
+     "video": "de/einsaetze-ansehen-dab6ee-h.mp4",
+     "sekunden": 39,
+     "bytes": 2210113,
+     "bild": "de/einsaetze-ansehen-dab6ee-h.webp"
+    }
+   ]
+  }
+ ]
+}

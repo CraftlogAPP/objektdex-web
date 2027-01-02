@@ -32,10 +32,10 @@
      "gruppe": "In der App",
      "titel": "Überblick",
      "hoch": {
-      "video": "de/ueberblick-982d6c-h.mp4",
+      "video": "de/ueberblick-726d91-h.mp4",
       "bild": "de/ueberblick-bild-fbe6cd.webp",
       "sekunden": 60,
-      "bytes": 3305102,
+      "bytes": 3324502,
       "breite": 1080,
       "hoehe": 1350
      }
@@ -45,10 +45,10 @@
      "gruppe": "In der App",
      "titel": "Objekt anlegen",
      "hoch": {
-      "video": "de/objekt-anlegen-2be4fe-h.mp4",
-      "bild": "de/objekt-anlegen-bild-8dae01.webp",
-      "sekunden": 35,
-      "bytes": 2424719,
+      "video": "de/objekt-anlegen-64cc6b-h.mp4",
+      "bild": "de/objekt-anlegen-bild-b9ba92.webp",
+      "sekunden": 37,
+      "bytes": 2382469,
       "breite": 1080,
       "hoehe": 1350
      }
@@ -175,10 +175,10 @@
      "gruppe": "In der App",
      "titel": "Nachweis schicken",
      "hoch": {
-      "video": "de/pdf-nachweis-9f787d-h.mp4",
-      "bild": "de/pdf-nachweis-bild-285140.webp",
+      "video": "de/pdf-nachweis-52e020-h.mp4",
+      "bild": "de/pdf-nachweis-bild-dcafef.webp",
       "sekunden": 43,
-      "bytes": 2859178,
+      "bytes": 2848954,
       "breite": 1080,
       "hoehe": 1350
      }
@@ -255,10 +255,10 @@
      "gruppe": "Häufige Fragen",
      "titel": "Gratis, Pro und Hilfe",
      "hoch": {
-      "video": "de/fragen-ac506a-h.mp4",
+      "video": "de/fragen-392972-h.mp4",
       "bild": "de/fragen-bild-2ce444.webp",
       "sekunden": 32,
-      "bytes": 2001872,
+      "bytes": 2050881,
       "breite": 1080,
       "hoehe": 1350
      }
@@ -280,10 +280,10 @@
      "gruppe": "In der App",
      "titel": "Überblick",
      "hoch": {
-      "video": "de/ueberblick-982d6c-h.mp4",
+      "video": "de/ueberblick-726d91-h.mp4",
       "bild": "de/ueberblick-bild-fbe6cd.webp",
       "sekunden": 60,
-      "bytes": 3305102,
+      "bytes": 3324502,
       "breite": 1080,
       "hoehe": 1350
      }
@@ -293,10 +293,10 @@
      "gruppe": "In der App",
      "titel": "Objekt anlegen",
      "hoch": {
-      "video": "de/objekt-anlegen-2be4fe-h.mp4",
-      "bild": "de/objekt-anlegen-bild-8dae01.webp",
-      "sekunden": 35,
-      "bytes": 2424719,
+      "video": "de/objekt-anlegen-64cc6b-h.mp4",
+      "bild": "de/objekt-anlegen-bild-b9ba92.webp",
+      "sekunden": 37,
+      "bytes": 2382469,
       "breite": 1080,
       "hoehe": 1350
      }
@@ -423,10 +423,10 @@
      "gruppe": "In der App",
      "titel": "Nachweis schicken",
      "hoch": {
-      "video": "de/pdf-nachweis-9f787d-h.mp4",
-      "bild": "de/pdf-nachweis-bild-285140.webp",
+      "video": "de/pdf-nachweis-52e020-h.mp4",
+      "bild": "de/pdf-nachweis-bild-dcafef.webp",
       "sekunden": 43,
-      "bytes": 2859178,
+      "bytes": 2848954,
       "breite": 1080,
       "hoehe": 1350
      }
@@ -488,10 +488,10 @@
      "gruppe": "Häufige Fragen",
      "titel": "Gratis, Pro und Hilfe",
      "hoch": {
-      "video": "de/fragen-ac506a-h.mp4",
+      "video": "de/fragen-392972-h.mp4",
       "bild": "de/fragen-bild-2ce444.webp",
       "sekunden": 32,
-      "bytes": 2001872,
+      "bytes": 2050881,
       "breite": 1080,
       "hoehe": 1350
      }

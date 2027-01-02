@@ -10,18 +10,18 @@
     {
      "gruppe": "In der App",
      "titel": "Überblick",
-     "video": "de/ueberblick-982d6c-h.mp4",
+     "video": "de/ueberblick-726d91-h.mp4",
      "sekunden": 60,
-     "bytes": 3305102,
+     "bytes": 3324502,
      "bild": "de/ueberblick-bild-fbe6cd.webp"
     },
     {
      "gruppe": "In der App",
      "titel": "Objekt anlegen",
-     "video": "de/objekt-anlegen-2be4fe-h.mp4",
-     "sekunden": 35,
-     "bytes": 2424719,
-     "bild": "de/objekt-anlegen-bild-8dae01.webp"
+     "video": "de/objekt-anlegen-64cc6b-h.mp4",
+     "sekunden": 37,
+     "bytes": 2382469,
+     "bild": "de/objekt-anlegen-bild-b9ba92.webp"
     },
     {
      "gruppe": "In der App",
@@ -98,10 +98,10 @@
     {
      "gruppe": "In der App",
      "titel": "Nachweis schicken",
-     "video": "de/pdf-nachweis-9f787d-h.mp4",
+     "video": "de/pdf-nachweis-52e020-h.mp4",
      "sekunden": 43,
-     "bytes": 2859178,
-     "bild": "de/pdf-nachweis-bild-285140.webp"
+     "bytes": 2848954,
+     "bild": "de/pdf-nachweis-bild-dcafef.webp"
     },
     {
      "gruppe": "In der App",
@@ -146,9 +146,9 @@
     {
      "gruppe": "Häufige Fragen",
      "titel": "Gratis, Pro und Hilfe",
-     "video": "de/fragen-ac506a-h.mp4",
+     "video": "de/fragen-392972-h.mp4",
      "sekunden": 32,
-     "bytes": 2001872,
+     "bytes": 2050881,
      "bild": "de/fragen-bild-2ce444.webp"
     }
    ]
@@ -162,18 +162,18 @@
     {
      "gruppe": "In der App",
      "titel": "Überblick",
-     "video": "de/ueberblick-982d6c-h.mp4",
+     "video": "de/ueberblick-726d91-h.mp4",
      "sekunden": 60,
-     "bytes": 3305102,
+     "bytes": 3324502,
      "bild": "de/ueberblick-bild-fbe6cd.webp"
     },
     {
      "gruppe": "In der App",
      "titel": "Objekt anlegen",
-     "video": "de/objekt-anlegen-2be4fe-h.mp4",
-     "sekunden": 35,
-     "bytes": 2424719,
-     "bild": "de/objekt-anlegen-bild-8dae01.webp"
+     "video": "de/objekt-anlegen-64cc6b-h.mp4",
+     "sekunden": 37,
+     "bytes": 2382469,
+     "bild": "de/objekt-anlegen-bild-b9ba92.webp"
     },
     {
      "gruppe": "In der App",
@@ -250,10 +250,10 @@
     {
      "gruppe": "In der App",
      "titel": "Nachweis schicken",
-     "video": "de/pdf-nachweis-9f787d-h.mp4",
+     "video": "de/pdf-nachweis-52e020-h.mp4",
      "sekunden": 43,
-     "bytes": 2859178,
-     "bild": "de/pdf-nachweis-bild-285140.webp"
+     "bytes": 2848954,
+     "bild": "de/pdf-nachweis-bild-dcafef.webp"
     },
     {
      "gruppe": "In der App",
@@ -290,9 +290,9 @@
     {
      "gruppe": "Häufige Fragen",
      "titel": "Gratis, Pro und Hilfe",
-     "video": "de/fragen-ac506a-h.mp4",
+     "video": "de/fragen-392972-h.mp4",
      "sekunden": 32,
-     "bytes": 2001872,
+     "bytes": 2050881,
      "bild": "de/fragen-bild-2ce444.webp"
     }
    ]
